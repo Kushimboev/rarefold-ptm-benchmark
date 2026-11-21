@@ -1,0 +1,42 @@
+=== SAYT darajasidagi ko'milganlik (buried + exposed = jami, aniq) ===
+clean saytlar: 316 · RSA hisoblangan 305 · RSA yo'q 11
+tasnif: saytning MEDIAN RSA si; < 0.20 = ko'milgan
+
+sinf              jami  komilgan  sirtda  medianRSA
+SeMet(control)     114        83      31      0.024
+methyl              77        22      55      0.303
+oxidation           41        29      12      0.077
+other               24        23       1      0.010
+phospho             23        17       6      0.058
+adduct              16         9       7      0.179
+carbamyl             6         4       2      0.009
+persulfide           3         2       1      0.054
+acetyl               1         1       0      0.036
+
+=== R14a: kodlararo median(RSA) vs floor_added ===
+kod     n_juft  n_sayt   medRSA  floor_added
+CME        160      12    0.324         0.85
+CSD         90       7    0.076         0.28
+CSO        231      29    0.077         0.32
+CSS         27       3    0.054         0.24
+KCX        128       6    0.009         0.36
+LLP         94      20    0.005         0.43
+M3L         25       3    0.353         1.25
+MHO         19       2    0.214         0.30
+MLY        273      49    0.294         0.81
+MLZ         67      25    0.303         0.56
+OCS         73       3    0.263         0.32
+PCA        116       4    0.041         0.19
+PTR         49       3    0.058         0.55
+SEP        130      15    0.083         0.44
+TPO         75       5    0.025         0.30
+YCM         35       4    0.112         1.48
+
+R14a: Spearman rho = 0.594, p = 0.0057, n_kod = 16 => TASDIQ
+  (chegara o'lchovdan oldin: rho >= 0.50 va p < 0.01)
+
+=== R14b: bitta kod ichida buried vs exposed floor_added ===
+⚠ Bu nazorat kimyoviy uzunlik effektini chiqaradi: bir xil kod ichida solishtiriladi.
+kod     buried n  bur med  exposed n  exp med  nisbat
+CSO            3     0.61          3     0.23    0.38x
+MLY            7     0.23         19     0.41    1.81x

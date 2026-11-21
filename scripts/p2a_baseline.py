@@ -166,6 +166,7 @@ with open(f"{BASE}/dataset/residues.tsv") as f:
 
 # kod bo'yicha eng yaxshi rezolyutsiyadan LIBCAP ta
 LIB = {}
+EXPECT = {}   # kod -> kutilgan atom to'plami
 for c in codes:
     _CUR_CODE[0] = c
     cand = sorted(pool.get(c, []))[: LIBCAP * 3]
@@ -185,8 +186,25 @@ for c in codes:
         L = local(res)
         if L and len(L) >= 2:
             conf.append(dict(pdb=pdb, chain=ch, rn=rn, resol=resol, loc=L, chi1=chi1_of(res)))
+    # ⚠ TO'LIQLIK FILTRI (2026-11-22 da topilgan xato): medoid "boshqalarga o'rtacha RMSD'si
+    # eng kichik a'zo" deb tanlanadi, RMSD esa UMUMIY atomlar bo'yicha hisoblanadi. Atomi
+    # yetishmaydigan konformatsiya kamroq atomda solishtiriladi, RMSD'si sun'iy kichik chiqadi
+    # va MEDOID BO'LIB G'OLIB KELADI. Natijada medoid baseline'i tizimli ravishda nuqsonli
+    # konformatsiyalarni tanlardi va qo'shilgan atomlar bo'yicha umuman o'lchab bo'lmasdi
+    # (CSO da 34/34 saytda n_added=0). Yechim: kodning kutilgan atom to'plamini a'zolarning
+    # >=70% ida uchraydigan atomlar deb olamiz va to'liq bo'lmagan a'zolarni chiqaramiz.
+    if conf:
+        cnt = collections.Counter(a for x in conf for a in x["loc"])
+        need = {a for a, n in cnt.items() if n >= 0.7 * len(conf)}
+        full = [x for x in conf if need <= set(x["loc"])]
+        dropped = len(conf) - len(full)
+        if full: conf = full
+        EXPECT[c] = need
+    else:
+        dropped = 0; EXPECT[c] = set()
     LIB[c] = conf
-    print(f"  kutubxona {c}: {len(conf)} konformatsiya ({len({x['pdb'] for x in conf})} PDB)", flush=True)
+    print(f"  kutubxona {c}: {len(conf)} konformatsiya ({len({x['pdb'] for x in conf})} PDB)"
+          f" · to'liqmas tashlandi {dropped} · kutilgan atomlar {sorted(EXPECT[c])}", flush=True)
 
 # ---------- medoid (kod bo'yicha, bir marta) ----------
 MEDOID = {}
@@ -289,6 +307,10 @@ for sid, t in sorted(targets.items()):
     # R6e: ota va qo'shilgan atomlar ALOHIDA (lokal ramkada CB deyarli qimirlamaydi va
     # umumiy RMSD ni sun'iy pasaytiradi; qo'shilgan atomlar yelkasi uzunroq)
     _par, _add = G.split_atoms(code, set(exp))
+    # nishonning o'zida qo'shilgan atom yetishmasa, uni qo'shilgan-atom metrikasida ishlatib
+    # bo'lmaydi — jim o'tkazib yubormasdan belgilab qo'yamiz
+    _exp_need = EXPECT.get(code, set())
+    _tgt_full = int(bool(_exp_need) and _exp_need <= set(exp))
     r_med_par, n_mp = rmsd(med["loc"], exp, _par)
     r_med_add, n_ma = rmsd(med["loc"], exp, _add)
     r_mod_add = rmsd(mod["loc"], exp, _add)[0] if mod else None
@@ -324,7 +346,7 @@ for sid, t in sorted(targets.items()):
                      rmsd_modal_added=(r_mod_add if r_mod_add is not None else ""),
                      rmsd_oracle_added=(r_orc_add if r_orc_add is not None else ""),
                      rmsd_medoid_parentonly=(r_med_par if r_med_par is not None else ""),
-                     n_added=n_ma, n_parent_at=n_mp,
+                     n_added=n_ma, n_parent_at=n_mp, tgt_full=_tgt_full,
                      rmsd_medoid=round(r_med, 3),
                      rmsd_medoid_parent=(round(r_medp, 3) if r_medp is not None else ""),
                      n_parent=n_medp,
@@ -337,7 +359,7 @@ for sid, t in sorted(targets.items()):
 cols = ("site code parent status n_lib n_atom_cmp rmsd_modal modal_bin modal_frac rmsd_medoid "
         "rmsd_medoid_parent n_parent rmsd_oracle medoid_src oracle_src chi1_exp chi1_medoid "
         "dchi1 dchi1_modal dchi1_oracle rmsd_modal_added rmsd_medoid_added rmsd_oracle_added "
-        "rmsd_medoid_parentonly n_added n_parent_at").split()
+        "rmsd_medoid_parentonly n_added n_parent_at tgt_full").split()
 with open(f"{OUT}/baseline_trivial.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
