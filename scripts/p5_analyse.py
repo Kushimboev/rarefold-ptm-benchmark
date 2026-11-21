@@ -84,17 +84,32 @@ def exp_res(pdb, chain, seq_id):
     return at.get((chain, seq_id)), comp.get((chain, seq_id))
 
 # ---------- bashoratlarni o'qish ----------
-def read_pdb_res(path, code):
-    """RareFold chiqishi: NCAA B zanjirida. Qaytaradi ({atom: xyz}, plddt) yoki (None, None)."""
-    at, pl = {}, []
+def read_pdb_res(path, code, resnum=None, chain=None):
+    """RareFold chiqishidan BITTA qoldiq. B-faktor ustunida plDDT.
+
+    ⚠ TUZATILDI (2026-11-22): avval fayldagi O'SHA NOMLI HAMMA qoldiq bitta dict ga yig'ilardi.
+    Ko'p NCAA li zanjirda (202 saytning 109 tasi) atomlar aralashib ketardi, `canon` da esa
+    parent='CYS' bilan chaqirilganda OQSILDAGI HAR BIR SISTEIN yig'ilardi — ya'ni
+    mod-vs-canon taqqoslovi butunlay ma'nosiz edi. Endi aniq (chain, resnum) talab qilinadi."""
+    byres = collections.defaultdict(dict)
+    plres = collections.defaultdict(list)
     for l in open(path):
         if not l.startswith(("ATOM", "HETATM")): continue
         if l[17:20].strip() != code: continue
         an = l[12:16].strip()
         if an[:1] in ("H", "D"): continue
-        at[an] = np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])])
-        pl.append(float(l[60:66]))
-    return (at, float(np.mean(pl))) if at else (None, None)
+        k = (l[21], int(l[22:26]))
+        byres[k][an] = np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])])
+        plres[k].append(float(l[60:66]))
+    if not byres: return None, None
+    if resnum is not None:
+        cands = [k for k in byres if k[1] == resnum and (chain is None or k[0] == chain)]
+        if not cands: return None, None
+        k = cands[0]
+    else:
+        if len(byres) > 1: return None, None      # noaniq — jim tanlamaymiz
+        k = next(iter(byres))
+    return byres[k], float(np.mean(plres[k]))
 
 def read_cif_res(path, code):
     at, idx = {}, None
@@ -113,3 +128,92 @@ for c in sorted(set(FLOOR_A) & set(MODAL_A)):
     print(f"  {c:5} floor_added {FLOOR_A[c]:.2f} · oracle {ORACLE_A.get(c, float('nan')):.2f}"
           f" · modal {MODAL_A[c]:.2f}", flush=True)
 print("ANALYSE_READY", flush=True)
+
+# ================= ASOSIY TAHLIL =================
+verify = {l.split("\t")[0]: l.split("\t")[1] for l in
+          open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:]}
+ann = load_tsv(f"{BASE}/dataset/holdout_sites_annot.tsv")
+meta = {}
+for r in ann:
+    meta[f'{r["code"]}_{r["pdb"]}_{r["chain"]}_{r["res_num"]}'] = r
+
+def exp_lookup(pdb, chain, seq_id, code, auth_chain=None):
+    """Eksperimental qoldiq. ⚠ CIF auth_asym_id bo'yicha kalitlanadi, bizdagi 'chain' esa
+    label asym bo'lishi mumkin — shuning uchun kod mos kelmasa auth_chain bilan qayta urinamiz."""
+    for ch in [chain, auth_chain]:
+        if not ch: continue
+        res, comp = exp_res(pdb, ch, seq_id)
+        if res and comp == code: return res
+    return None
+
+rows = []
+for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
+    s = os.path.basename(d.rstrip("/"))
+    if verify.get(s) != "1": continue
+    pm, pc = f"{d}mod/{s}_pred.pdb", f"{d}canon/{s}_pred.pdb"
+    if not (os.path.exists(pm) and os.path.exists(pc)): continue
+    code = s.split("_")[0]; m = meta.get(s)
+    if not m: continue
+    exp = exp_lookup(m["pdb"], m["chain"], int(m["res_num"]), code, m.get("auth_chain"))
+    if not exp: rows.append(dict(site=s, code=code, status="eksperimental qoldiq topilmadi")); continue
+    L_exp = G.local_sc(exp)
+    # nishonning 1-asosli pozitsiyasi: X-fasta va canonX-fasta farq qiladigan yagona joy
+    fx = f"{BASE}/benchmark/sites2/{s}/{s}_X.fasta"
+    fcx = f"{BASE}/benchmark/sites2/{s}/{s}_canonX.fasta"
+    try:
+        X = "".join(l.strip() for l in open(fx) if not l.startswith(">"))
+        CX = "".join(l.strip() for l in open(fcx) if not l.startswith(">"))
+        tgt_pos = next(i for i, (a, b) in enumerate(zip(X, CX)) if a != b) + 1
+    except Exception:
+        rows.append(dict(site=s, code=code, status="nishon pozitsiyasi aniqlanmadi")); continue
+    pred, pl_mod = read_pdb_res(pm, code, tgt_pos, "B")
+    if not pred or not L_exp: rows.append(dict(site=s, code=code, status="bashoratda qoldiq yo'q")); continue
+    L_pred = G.local_sc(pred)
+    if not L_pred: rows.append(dict(site=s, code=code, status="ramka yo'q")); continue
+
+    par_e, add_e = G.split_atoms(code, set(L_exp))
+    # R17: to'liqlik — bashoratda eksperimentdagi qo'shilgan atomlarning nechtasi bor
+    n_add_exp = len(add_e); n_add_pred = len(add_e & set(L_pred))
+    r_add, n_a = G.sym_rmsd(L_pred, L_exp, code, add_e)
+    r_par, n_p = G.sym_rmsd(L_pred, L_exp, code, par_e)
+    r_all, _ = G.sym_rmsd(L_pred, L_exp, code)
+
+    # canon: nishon kanonik ota-qoldiq sifatida A zanjirida
+    parent = G.PARENT.get(code, "")
+    cres, pl_can = read_pdb_res(pc, parent, tgt_pos, "A")
+    r_modcan = ""
+    if cres:
+        L_can = G.local_sc(cres)
+        if L_can:
+            v, _ = G.sym_rmsd(L_pred, L_can, parent, par_e)
+            r_modcan = v if v is not None else ""
+
+    fa, fp = FLOOR_A.get(code), FLOOR_P.get(code)
+    mo, orc = MODAL_A.get(code), ORACLE_A.get(code)
+    S = ""
+    if r_add is not None and mo and orc and (mo - orc) > 1e-6:
+        S = round((mo - r_add) / (mo - orc), 3)
+    rows.append(dict(site=s, code=code, status="OK", group=m["group"], chem=m["chem_class"],
+                     buried=m["buried"], chain_len=m["chain_len"], leak=m["leak"],
+                     rmsd_added=(r_add if r_add is not None else ""),
+                     rmsd_parent=(r_par if r_par is not None else ""),
+                     rmsd_all=(r_all if r_all is not None else ""),
+                     n_added_exp=n_add_exp, n_added_pred=n_add_pred,
+                     complete=int(n_add_pred == n_add_exp and n_add_exp > 0),
+                     mod_vs_canon_parent=r_modcan,
+                     plddt_mod=(round(pl_mod, 1) if pl_mod else ""),
+                     plddt_canon=(round(pl_can, 1) if pl_can else ""),
+                     dplddt=(round(pl_can - pl_mod, 1) if (pl_mod and pl_can) else ""),
+                     floor_added=fa, oracle_added=orc, modal_added=mo, skill=S))
+
+cols = ("site code status group chem buried chain_len leak rmsd_added rmsd_parent rmsd_all "
+        "n_added_exp n_added_pred complete mod_vs_canon_parent plddt_mod plddt_canon dplddt "
+        "floor_added oracle_added modal_added skill").split()
+with open(f"{BASE}/benchmark/results_rarefold.tsv", "w") as o:
+    o.write("\t".join(cols) + "\n")
+    for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
+ok = [r for r in rows if r["status"] == "OK"]
+print(f"\ntahlil qilindi: {len(ok)}/{len(rows)}", flush=True)
+bad = collections.Counter(r["status"] for r in rows if r["status"] != "OK")
+if bad: print("  tashlangan:", dict(bad), flush=True)
+print("ANALYSE_DONE", flush=True)
