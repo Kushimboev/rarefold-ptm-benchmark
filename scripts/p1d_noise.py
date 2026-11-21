@@ -5,7 +5,9 @@ Moslashtirish: UniProt pozitsiyasi -> har struktura uchun ALOHIDA, o'z SIFTS seg
 keyin modifikatsiyalangan qoldiqning umumiy yon-zanjir atomlari bo'yicha RMSD va |dchi1|.
 Natija: modelning shu poldan kichik xatosi ma'nosiz (R2/R3 chegaralari shu bilan solishtiriladi).
 """
-import os, gzip, math, collections, itertools
+import os, sys, gzip, math, collections, itertools
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import geom_common as G
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
@@ -127,12 +129,25 @@ for i, (acc, pos, code, pdbs) in enumerate(sites):
         d1 = ""
         if c1a is not None and c1b is not None:
             d = abs(c1a - c1b) % 360; d1 = round(min(d, 360 - d), 1)
+        # --- R6a/R6e: LOKAL ramka (nishon qoldiqning N,CA,C si) + SIMMETRIYA tuzatishi,
+        #     va ota / qo'shilgan atomlar ALOHIDA. Oyna konvensiyasidagi sc_rmsd sezgirlik
+        #     tekshiruvi sifatida qoladi; asosiy metrika — lokal.
+        LA, LB = G.local_sc(A), G.local_sc(B)
+        l_all = l_par = l_add = ""; n_par = n_add = 0
+        if LA and LB:
+            par, add = G.split_atoms(code, set(LA) & set(LB))
+            v, _ = G.sym_rmsd(LA, LB, code);            l_all = v if v is not None else ""
+            v, n_par = G.sym_rmsd(LA, LB, code, par);   l_par = v if v is not None else ""
+            v, n_add = G.sym_rmsd(LA, LB, code, add);   l_add = v if v is not None else ""
         res_rows.append(dict(acc=acc, pos=pos, code=code, a=pa, b=pb, n_shared=len(sh),
-                             bb_rmsd=round(bb, 3), sc_rmsd=round(sc, 3), dchi1=d1))
-cols = "acc pos code a b n_shared bb_rmsd sc_rmsd dchi1".split()
+                             bb_rmsd=round(bb, 3), sc_rmsd=round(sc, 3), dchi1=d1,
+                             loc_all=l_all, loc_parent=l_par, loc_added=l_add,
+                             n_parent=n_par, n_added=n_add))
+cols = ("acc pos code a b n_shared bb_rmsd sc_rmsd dchi1 "
+        "loc_all loc_parent loc_added n_parent n_added").split()
 with open(f"{OUT}/noise_floor.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
-    for r in res_rows: o.write("\t".join(str(r[c]) for c in cols) + "\n")
+    for r in res_rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
 
 def q(a, p): return a[min(int(len(a) * p), len(a) - 1)] if a else float("nan")
 bbv = sorted(r["bb_rmsd"] for r in res_rows)

@@ -30,7 +30,9 @@ USUL
 
 Chiqish: benchmark/baseline_trivial.tsv · benchmark/baseline_summary.txt
 """
-import os, gzip, math, collections, itertools, random
+import os, sys, gzip, math, collections, itertools, random
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import geom_common as G
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
@@ -102,21 +104,15 @@ def frame(res):
     return ca, np.vstack([e1, e2, e3])
 
 def local(res):
-    """Yon zanjir atomlari lokal ramkada: {atom: xyz_local}."""
-    fr = frame(res)
-    if fr is None: return None
-    ca, Bm = fr
-    return {a: Bm @ (xyz - ca) for a, xyz in res.items()
-            if a not in BB and not a[0] in "HD"}
+    """Yon zanjir atomlari lokal ramkada (umumiy moduldan)."""
+    return G.local_sc(res)
+
+_CUR_CODE = [None]   # joriy modifikatsiya kodi (simmetriya guruhini tanlash uchun)
 
 def rmsd(A, B, names=None):
-    """Ikki lokal konformatsiya orasidagi RMSD (umumiy atom nomlari bo'yicha)."""
-    sh = set(A) & set(B)
-    if names is not None: sh &= names
-    if not sh: return None, 0
-    sh = sorted(sh)
-    P = np.array([A[a] for a in sh]); Q = np.array([B[a] for a in sh])
-    return float(np.sqrt(((P - Q) ** 2).sum(1).mean())), len(sh)
+    """SIMMETRIYA-TUZATILGAN RMSD (R6a): kimyoviy ekvivalent atomlar bo'yicha minimal.
+    Busiz OD1/OD2 o'rni almashgan TO'G'RI konformatsiyaga 1.5-2.5 A soxta xato yoziladi."""
+    return G.sym_rmsd(A, B, _CUR_CODE[0] or "", names)
 
 def dihedral(p0, p1, p2, p3):
     b0, b1, b2 = p0 - p1, p2 - p1, p3 - p2
@@ -171,6 +167,7 @@ with open(f"{BASE}/dataset/residues.tsv") as f:
 # kod bo'yicha eng yaxshi rezolyutsiyadan LIBCAP ta
 LIB = {}
 for c in codes:
+    _CUR_CODE[0] = c
     cand = sorted(pool.get(c, []))[: LIBCAP * 3]
     random.shuffle(cand)
     seen_pdb = collections.Counter(); sel = []
@@ -194,6 +191,7 @@ for c in codes:
 # ---------- medoid (kod bo'yicha, bir marta) ----------
 MEDOID = {}
 for c, conf in LIB.items():
+    _CUR_CODE[0] = c
     if len(conf) < 3: MEDOID[c] = None; continue
     best, bi = None, None
     for i, a in enumerate(conf):
@@ -242,6 +240,7 @@ def pick_modal(conf):
 
 MODAL = {}
 for c, conf in LIB.items():
+    _CUR_CODE[0] = c
     m, bn, fr = pick_modal(conf)
     MODAL[c] = (m, bn, fr)
     if m: print(f"  modal {c}: bin {bn} (ulush {fr}) <- {m['pdb']}", flush=True)
@@ -250,6 +249,7 @@ for c, conf in LIB.items():
 rows = []
 for sid, t in sorted(targets.items()):
     code, parent = t["code"], t["parent"]
+    _CUR_CODE[0] = code
     g = get(t["mod_pdb"])
     rec = dict(site=sid, code=code, parent=parent)
     if not g: rows.append(dict(rec, status="CIF yo'q")); continue
@@ -286,10 +286,20 @@ for sid, t in sorted(targets.items()):
     c1mod = mod.get("chi1") if mod else None
 
     r_med, n_med = rmsd(med["loc"], exp)
+    # R6e: ota va qo'shilgan atomlar ALOHIDA (lokal ramkada CB deyarli qimirlamaydi va
+    # umumiy RMSD ni sun'iy pasaytiradi; qo'shilgan atomlar yelkasi uzunroq)
+    _par, _add = G.split_atoms(code, set(exp))
+    r_med_par, n_mp = rmsd(med["loc"], exp, _par)
+    r_med_add, n_ma = rmsd(med["loc"], exp, _add)
+    r_mod_add = rmsd(mod["loc"], exp, _add)[0] if mod else None
+    r_orc_add = None
     r_medp, n_medp = rmsd(med["loc"], exp, pset) if pset else (None, 0)
     allv = [(rmsd(x["loc"], exp)[0], x) for x in lib]
     allv = [(v, x) for v, x in allv if v is not None]
     r_orc, orc = min(allv, key=lambda z: z[0]) if allv else (None, None)
+    adv = [rmsd(x["loc"], exp, _add)[0] for x in lib]
+    adv = [v for v in adv if v is not None]
+    r_orc_add = min(adv) if adv else None
 
     c1e = chi1_of(res)
     # medoid chi1: lokal ramkada N/CA/CB ni qayta tiklash mumkin emas -> medoid manbasidan olinadi
@@ -310,6 +320,11 @@ for sid, t in sorted(targets.items()):
     rows.append(dict(rec, status="OK", n_lib=len(lib), n_atom_cmp=n_med,
                      rmsd_modal=(round(r_mod, 3) if r_mod is not None else ""),
                      modal_bin=mbin, modal_frac=mfrac, dchi1_modal=d1m, dchi1_oracle=d1o,
+                     rmsd_medoid_added=(r_med_add if r_med_add is not None else ""),
+                     rmsd_modal_added=(r_mod_add if r_mod_add is not None else ""),
+                     rmsd_oracle_added=(r_orc_add if r_orc_add is not None else ""),
+                     rmsd_medoid_parentonly=(r_med_par if r_med_par is not None else ""),
+                     n_added=n_ma, n_parent_at=n_mp,
                      rmsd_medoid=round(r_med, 3),
                      rmsd_medoid_parent=(round(r_medp, 3) if r_medp is not None else ""),
                      n_parent=n_medp,
@@ -321,7 +336,8 @@ for sid, t in sorted(targets.items()):
 
 cols = ("site code parent status n_lib n_atom_cmp rmsd_modal modal_bin modal_frac rmsd_medoid "
         "rmsd_medoid_parent n_parent rmsd_oracle medoid_src oracle_src chi1_exp chi1_medoid "
-        "dchi1 dchi1_modal dchi1_oracle").split()
+        "dchi1 dchi1_modal dchi1_oracle rmsd_modal_added rmsd_medoid_added rmsd_oracle_added "
+        "rmsd_medoid_parentonly n_added n_parent_at").split()
 with open(f"{OUT}/baseline_trivial.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
