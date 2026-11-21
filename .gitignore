@@ -1,0 +1,19 @@
+# ── Katta / qayta yasaladigan narsalar repoga kirmaydi ──
+# Xom PDBe API javoblari (skriptlar qayta yuklab oladi)
+dataset/raw/
+dataset/raw2/
+dataset/raw3/
+# MSA (167 MB, ColabFold serveridan qayta olinadi; p1a2 resume qiladi)
+benchmark/msa/*.a3m
+benchmark/msa/*.hhlog
+benchmark/msa/*.tar.gz
+benchmark/msa/*.part
+benchmark/msa/ct_*.txt
+# Uchinchi tomon kodi va vaznlari (RareFold: Apache-2.0 kod, CC BY-NC vaznlar)
+tools/
+# Manba maqola PDF'i (mualliflik huquqi)
+adabiyot/*.pdf
+# Zaxira va vaqtinchalik
+.*.bak
+*.pyc
+__pycache__/

@@ -1,0 +1,39 @@
+juft	2130
+unikal sayt	1030
+tashlangan	{'<2 struktura': 10, 'oyna kichik': 8, "umumiy atom yo'q": 5}
+
+backbone RMSD (oyna, A): median 0.11 · p90 0.56  <- nazorat, kichik bo'lishi kerak
+YON ZANJIR RMSD (A) = SHOVQIN POLI: median 0.53 · p75 1.47 · p90 2.50
+|dchi1| (gradus): median 4.3 · p75 9.9 · p90 34.2
+
+guruh	juft	median sc_RMSD	p90
+oksidlangan Cys/Met	709	0.36	1.77
+fosfo	371	1.42	3.06
+
+kod	juft	median sc_RMSD
+MLY	285	0.82
+CSO	246	0.27
+SEP	195	1.56
+CME	161	0.63
+PCA	143	0.28
+KCX	129	0.31
+TPO	95	1.37
+LLP	94	0.27
+CSD	93	0.30
+PTR	81	1.17
+OCS	73	1.49
+MLZ	73	0.37
+HYP	62	0.38
+ALY	57	2.12
+CGU	51	1.29
+M3L	47	2.04
+CSX	43	0.32
+YCM	42	1.00
+CSS	32	0.20
+HIC	31	0.26
+CAS	26	1.04
+MHO	19	0.29
+FTR	18	0.21
+YOF	16	0.22
+PFF	12	0.38
+CAF	6	0.49

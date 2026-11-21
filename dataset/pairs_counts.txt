@@ -1,0 +1,28 @@
+juft (hamma kombinatsiya)	1703
+UNIKAL SAYT (acc+pozitsiya+kod) = R1b mezoni	222
+  shundan oksidlangan Cys/Met	87
+  shundan fosfo	29
+unikal modifikatsiyalangan struktura	141
+unikal WT struktura	509
+
+kod	unikal sayt	juft
+CSO	38	298
+MLY	32	308
+MLZ	30	307
+CME	22	160
+LLP	17	91
+KCX	11	51
+SEP	10	59
+CSD	10	76
+TPO	10	59
+PTR	9	66
+CSS	7	55
+M3L	5	39
+CAF	4	31
+OCS	4	29
+YCM	4	28
+CAS	3	12
+CSX	2	20
+ALY	2	9
+PCA	1	4
+HIC	1	1

@@ -1,0 +1,33 @@
+sayt (unikal)	212
+kirish yasalgan	212
+muammoli	0
+
+zanjir uzunligi: min 10 · median 364 · p75 537 · p90 570 · max 952
+<=300 qoldiq	61
+<=400	119
+<=600	207
+>600	5
+
+kod	sayt (kirish yasalgan)
+CSO	34
+MLY	32
+MLZ	30
+CME	22
+LLP	17
+SEP	10
+TPO	10
+CSD	9
+KCX	9
+PTR	9
+CSS	7
+M3L	5
+CAF	4
+YCM	4
+CAS	3
+OCS	3
+CSX	2
+ALY	1
+HIC	1
+
+zanjirida BOSHQA NCAA ham bor sayt	114
+qo'llab-quvvatlanmaydigan qoldiq (X) bor sayt	13

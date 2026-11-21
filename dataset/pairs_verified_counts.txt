@@ -1,0 +1,42 @@
+tekshirilgan juft	1703
+TASDIQLANGAN juft	1588
+TASDIQLANGAN UNIKAL SAYT	212
+  oksidlangan Cys/Met	81
+  fosfo	29
+unikal mod struktura	131
+unikal WT struktura	452
+
+kod	sayt
+CSO	34
+MLY	32
+MLZ	30
+CME	22
+LLP	17
+TPO	10
+SEP	10
+KCX	9
+CSD	9
+PTR	9
+CSS	7
+M3L	5
+YCM	4
+CAF	4
+OCS	3
+CAS	3
+CSX	2
+ALY	1
+HIC	1
+
+--- rad etish sabablari ---
+WT tomon CYS emas (SER)	30
+mod tomon CSO emas (CYS)	18
+WT tomon CYS emas (ALA)	17
+WT tomon CYS emas (ASP)	14
+mod tomon CSD emas (CYS)	12
+mod tomon KCX emas (LYS)	6
+WT tomon LYS emas (ALA)	4
+mod tomon PCA emas (SO4)	4
+WT tomon THR emas (GLU)	4
+WT tomon CYS emas (CSU)	2
+WT tomon LYS emas (VAL)	2
+WT tomon LYS emas (ARG)	1

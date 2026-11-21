@@ -1,0 +1,59 @@
+nomzod yozuv (in_pdb)	24150
+modified_AA_or_NA javob bergan yozuv	22791
+polimerdagi modifikatsiyalangan qoldiq (bizning 29 kod)	212022
+shundan unikal yozuv	22655
+
+guruh	filtr	sana	unikal yozuv	qoldiq soni
+oksidlangan Cys/Met	res<=2.0	hamma	2418	5098
+oksidlangan Cys/Met	res<=2.0	2025-07-01+	268	503
+oksidlangan Cys/Met	res<=2.0	2026-01-01+	204	392
+oksidlangan Cys/Met	res<=2.5	hamma	3373	7885
+oksidlangan Cys/Met	res<=2.5	2025-07-01+	303	560
+oksidlangan Cys/Met	res<=2.5	2026-01-01+	228	435
+fosfo	res<=2.0	hamma	1648	3262
+fosfo	res<=2.0	2025-07-01+	155	321
+fosfo	res<=2.0	2026-01-01+	77	130
+fosfo	res<=2.5	hamma	2779	6266
+fosfo	res<=2.5	2025-07-01+	226	520
+fosfo	res<=2.5	2026-01-01+	123	288
+metil/atsetil-Lys	res<=2.0	hamma	607	3236
+metil/atsetil-Lys	res<=2.0	2025-07-01+	48	306
+metil/atsetil-Lys	res<=2.0	2026-01-01+	31	94
+metil/atsetil-Lys	res<=2.5	hamma	906	5362
+metil/atsetil-Lys	res<=2.5	2025-07-01+	82	378
+metil/atsetil-Lys	res<=2.5	2026-01-01+	58	145
+hammasi (MSE siz)	res<=2.0	hamma	6221	17542
+hammasi (MSE siz)	res<=2.0	2025-07-01+	569	1569
+hammasi (MSE siz)	res<=2.0	2026-01-01+	374	986
+hammasi (MSE siz)	res<=2.5	hamma	9513	28788
+hammasi (MSE siz)	res<=2.5	2025-07-01+	765	2124
+hammasi (MSE siz)	res<=2.5	2026-01-01+	507	1380
+
+--- kod bo'yicha: unikal yozuv (res<=2.0A) / qoldiq soni ---
+MSE	4615	54883
+SEP	941	1647
+CSO	916	1495
+TPO	750	1066
+PCA	571	842
+KCX	515	1106
+CME	465	1033
+CSD	388	708
+LLP	347	721
+PTR	282	549
+CSS	242	445
+OCS	236	449
+ALY	230	419
+MLY	195	2232
+HYP	165	2447
+CSX	155	603
+M3L	150	299
+HIC	116	144
+MLZ	89	286
+YCM	73	291
+CAS	45	130
+MHO	40	74
+FTR	33	134
+CGU	28	274
+CAF	24	46
+YOF	7	74
+PFF	4	28

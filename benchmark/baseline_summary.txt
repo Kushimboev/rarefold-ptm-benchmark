@@ -1,0 +1,40 @@
+nishon sayt	212
+baseline hisoblangan	210
+tashlangan	{'kutubxona kichik': 2}
+kutubxona: res<=2.0 A, relize<20250701, kod bo'yicha <= 120 konformatsiya
+
+=== TRIVIAL BASELINE (yon zanjir RMSD, A) ===
+medoid (bitta rotamer):  median 2.26 · p75 3.47 · p90 4.47
+oracle (eng yaxshi a'zo): median 0.70 · p75 1.19 · p90 1.79
+medoid, faqat OTA atomlari: median 1.89 · p90 3.06
+|dchi1| medoid vs eksp:  median 98.4° · p90 129.5°
+
+guruh	sayt	medoid median	oracle median
+oksidlangan Cys/Met	86	1.98	0.37
+fosfo	29	2.69	0.70
+metil/atsetil-Lys	68	2.97	1.04
+
+kod	sayt	medoid median	oracle median	n_lib median
+CSO	34	1.99	0.24	76
+MLY	32	3.17	0.84	65
+MLZ	30	2.85	1.76	24
+CME	22	3.15	0.87	111
+LLP	17	3.12	0.98	115
+SEP	10	3.38	0.86	66
+TPO	10	1.89	0.53	99
+CSD	9	1.80	0.32	117
+KCX	9	4.34	0.39	101
+PTR	9	5.68	1.20	98
+CSS	7	0.34	0.21	72
+M3L	5	3.44	1.21	43
+YCM	4	1.86	0.52	74
+CAS	3	2.96	1.60	29
+OCS	3	1.87	0.57	106
+CAF	2	2.59	1.41	6
+CSX	2	0.69	0.50	94
+ALY	1	3.36	1.51	92
+HIC	1	4.41	0.25	41
+
+R2 uchun: modelning median yon zanjir RMSD'si bu medoid qiymatidan kamida 0.3 A
+kichik bo'lishi kerak, aks holda 'model NCAA uchun qo'shimcha qiymat bermaydi'.
+R2b uchun: shovqin poli benchmark/noise_floor_summary.txt da.
