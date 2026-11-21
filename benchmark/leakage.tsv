@@ -1,0 +1,213 @@
+site	code	acc	mod_pdb	mod_release	n_other	n_pre_cutoff	verdict	examples
+ALY_9hib_D_115	ALY	P14618	9hib	20251105	60	56	seen_exact	1t5a,1zjh,3bjf,3bjt
+CAF_11gh_B_45	CAF	P04049	11gh	20261007	86	61	seen_exact	1c1y,1faq,1far,1gua
+CAF_20xx_A_19	CAF	P12497	20xx	20251231	420	402	seen_exact	1a43,1a8o,1afv,1ak4
+CAF_20xx_A_84	CAF	P12497	20xx	20251231	420	402	seen_exact	1a43,1a8o,1afv,1ak4
+CAF_9iby_B_203	CAF	A0A140DLX4	9iby	20251203	4	1	seen_exact	5lc0
+CAS_9oin_B_98	CAS	Q15369	9oin	20250709	227	183	seen_exact	1lm8,1lqb,1vcb,2c9w
+CAS_9oin_J_89	CAS	Q15370	9oin	20250709	231	187	seen_exact	1lm8,1lqb,1vcb,2c9w
+CAS_9oio_L_44	CAS	P40337	9oio	20250709	142	117	seen_exact	1lm8,1lqb,1vcb,3zrc
+CME_10ga_A_49	CME	P09769	10ga	20260715	6	3	seen_exact	7jt9,7uy0,7uy3
+CME_29sl_B_15	CME	C3W5S0	29sl	20260415	112	104	seen_exact	4avg,4avl,4avq,4awf
+CME_31dg_A_91	CME	Q9NVS9	31dg	20260826	8	6	seen_exact	1nrg,3hy8,6h00,8qyt
+CME_44nr_A_72	CME	Q9D6Y7	44nr	20261028	4	2	seen_exact	2l90,6agv
+CME_9i4m_A_62	CME	P09382	9i4m	20260708	44	39	seen_exact	1gzw,1w6m,1w6n,1w6o
+CME_9i4m_B_132	CME	P09382	9i4m	20260708	44	39	seen_exact	1gzw,1w6m,1w6n,1w6o
+CME_9i4m_B_18	CME	P09382	9i4m	20260708	44	39	seen_exact	1gzw,1w6m,1w6n,1w6o
+CME_9i4m_B_90	CME	P09382	9i4m	20260708	44	39	seen_exact	1gzw,1w6m,1w6n,1w6o
+CME_9iae_A_158	CME	H0Y6T0	9iae	20260128	1	0	novel	
+CME_9ih9_A_264	CME	Q14145	9ih9	20260304	121	108	seen_exact	1u6d,1zgk,2flu,3vng
+CME_9iok_B_133	CME	Q47MA6	9iok	20250709	7	0	novel	
+CME_9qtg_B_33	CME	P63165	9qtg	20260408	67	63	seen_exact	1a5r,1tgz,1wyw,1y8r
+CME_9rff_A_108	CME	P63000	9rff	20251203	79	67	seen_exact	1e96,1foe,1g4u,1he1
+CME_9sxl_A_170	CME	P63086	9sxl	20261021	93	77	seen_exact	1gol,2erk,2fys,2gph
+CME_9sy0_A_131	CME	P63086	9sy0	20261021	93	77	seen_exact	1gol,2erk,2fys,2gph
+CME_9sy0_A_258	CME	P63086	9sy0	20261021	93	77	seen_exact	1gol,2erk,2fys,2gph
+CME_9sy2_A_165	CME	P63086	9sy2	20261021	93	77	seen_exact	1gol,2erk,2fys,2gph
+CME_9sym_A_142	CME	O14717	9sym	20261028	4	1	seen_exact	1g55
+CME_9sym_A_249	CME	O14717	9sym	20261028	4	1	seen_exact	1g55
+CME_9sym_A_26	CME	O14717	9sym	20261028	4	1	seen_exact	1g55
+CME_9ylh_A_162	CME	Q16539	9ylh	20251119	270	256	seen_exact	1a9u,1bl6,1bl7,1bmk
+CME_9yv3_A_13	CME	P24280	9yv3	20251105	8	7	seen_exact	1aua,6f0e,7zg9,7zga
+CSD_13ct_A_42	CSD	D5AT91	13ct	20260715	5	5	seen_exact	6o8k,6o8l,6o8m,6o8n
+CSD_21em_B_110	CSD	Q9X1H0	21em	20260617	25	19	seen_exact	1vj2,5wsd,5wse,5wsf
+CSD_45pc_A_152	CSD	P0ABQ4	45pc	20260930	163	158	seen_exact	1ddr,1dds,1dhi,1dhj
+CSD_9i5f_A_149	CSD	O25902	9i5f	20260218	4	4	seen_exact	9fl1,9fob,9fod,9fq4
+CSD_9kah_F_186	CSD	Q2VAZ3	9kah	20251029	3	1	seen_exact	6dx7
+CSD_9qcy_D_255	CSD	Q9RFN5	9qcy	20250716	4	0	novel	
+CSD_9rgu_D_225	CSD	P14604	9rgu	20260513	8	4	seen_exact	1dub,1ey3,1mj3,2dub
+CSD_9uua_B_174	CSD	A2ZEX7	9uua	20260527	7	1	seen_exact	4yjy
+CSD_9wtc_D_239	CSD	Q748R4	9wtc	20260722	4	0	novel	
+CSO_10qh_A_504	CSO	Q73QH2	10qh	20260225	3	0	novel	
+CSO_29im_A_7	CSO	Q6GWS2	29im	20261007	9	1	seen_exact	4miw
+CSO_29im_A_84	CSO	Q6GWS2	29im	20261007	9	1	seen_exact	4miw
+CSO_34cm_D_25	CSO	P07711	34cm	20261111	67	64	seen_exact	1cjl,1cs8,1icf,1mhw
+CSO_44nr_A_107	CSO	Q9D6Y7	44nr	20261028	4	2	seen_exact	2l90,6agv
+CSO_9g3w_A_131	CSO	P07320	9g3w	20250723	15	15	seen_exact	1h4a,1hk0,2g98,2kfb
+CSO_9gtw_A_938	CSO	P10253	9gtw	20251001	18	11	seen_exact	5kzw,5kzx,5nn3,5nn4
+CSO_9ih9_B_199	CSO	Q14145	9ih9	20260304	121	108	seen_exact	1u6d,1zgk,2flu,3vng
+CSO_9ih9_C_264	CSO	Q14145	9ih9	20260304	121	108	seen_exact	1u6d,1zgk,2flu,3vng
+CSO_9mlj_A_156	CSO	P0DTD1	9mlj	20251126	4201	2882	seen_exact	5r7y,5r7z,5r80,5r81
+CSO_9mlj_A_22	CSO	P0DTD1	9mlj	20251126	4201	2882	seen_exact	5r7y,5r7z,5r80,5r81
+CSO_9mvp_A_145	CSO	P0DTD1	9mvp	20250723	4201	2882	seen_exact	5r7y,5r7z,5r80,5r81
+CSO_9nm5_I_53	CSO	P15104	9nm5	20260311	11	4	seen_exact	2ojw,2qc8,7evt,8dnu
+CSO_9ou1_B_285	CSO	E9JVD4	9ou1	20250702	1	1	seen_exact	5jgw
+CSO_9q8g_A_11	CSO	Q86U44	9q8g	20260422	90	66	seen_exact	5il0,5il1,5il2,5k7m
+CSO_9qcz_D_255	CSO	Q9RFN5	9qcz	20250716	4	0	novel	
+CSO_9qw5_A_36	CSO	Q00511	9qw5	20260429	88	87	seen_exact	1r4s,1r4u,1r51,1r56
+CSO_9rgu_F_225	CSO	P14604	9rgu	20260513	8	4	seen_exact	1dub,1ey3,1mj3,2dub
+CSO_9rgu_F_62	CSO	P14604	9rgu	20260513	8	4	seen_exact	1dub,1ey3,1mj3,2dub
+CSO_9s2k_A_43	CSO	P31947	9s2k	20260422	574	481	seen_exact	1ywt,1yz5,3iqj,3iqu
+CSO_9s8y_A_52	CSO	B2UR15	9s8y	20260603	2	2	seen_exact	7ebp,7ebq
+CSO_9sak_B_356	CSO	P0DTD1	9sak	20260121	4201	2882	seen_exact	5r7y,5r7z,5r80,5r81
+CSO_9sak_B_39	CSO	P0DTD1	9sak	20260121	4201	2882	seen_exact	5r7y,5r7z,5r80,5r81
+CSO_9ssa_A_460	CSO	P12821	9ssa	20260218	96	82	seen_exact	1o86,1o8a,1uze,1uzf
+CSO_9syl_A_244	CSO	O14717	9syl	20261028	4	1	seen_exact	1g55
+CSO_9syl_A_249	CSO	O14717	9syl	20261028	4	1	seen_exact	1g55
+CSO_9syl_A_81	CSO	O14717	9syl	20261028	4	1	seen_exact	1g55
+CSO_9szn_A_108	CSO	Q93009	9szn	20260520	85	81	seen_exact	1nb8,1nbf,1yy6,1yze
+CSO_9szn_A_127	CSO	Q93009	9szn	20260520	85	81	seen_exact	1nb8,1nbf,1yy6,1yze
+CSO_9szn_A_16	CSO	Q93009	9szn	20260520	85	81	seen_exact	1nb8,1nbf,1yy6,1yze
+CSO_9szn_A_271	CSO	Q93009	9szn	20260520	85	81	seen_exact	1nb8,1nbf,1yy6,1yze
+CSO_9tc2_A_71	CSO	P01116	9tc2	20260422	580	403	seen_exact	1d8d,1d8e,1kzo,1kzp
+CSO_9tel_A_273	CSO	G0YYQ5	9tel	20251231	4	4	seen_exact	5jaj,5jb2,5jbg,5jbj
+CSO_9zqv_A_93	CSO	Q06187	9zqv	20260715	170	133	seen_exact	1aww,1awx,1b55,1btk
+CSS_28mt_B_21	CSS	G5ELA4	28mt	20261014	5	0	novel	
+CSS_9ddd_B_373	CSS	P9WQ69	9ddd	20250730	1	1	seen_exact	8odq
+CSS_9hy0_A_82	CSS	P11172	9hy0	20260121	124	62	seen_exact	2eaw,2jgy,2p1f,2qcc
+CSS_9ien_B_275	CSS	P49366	9ien	20260121	88	21	seen_exact	1dhs,1rlz,1roz,1rqd
+CSS_9iex_D_177	CSS	P49366	9iex	20260121	88	21	seen_exact	1dhs,1rlz,1roz,1rqd
+CSS_9qlt_A_131	CSS	Q70ET4	9qlt	20260408	9	3	seen_exact	5cvr,5e44,8qto
+CSS_9rey_C_322	CSS	P41020	9rey	20260617	36	33	seen_exact	1ie7,1s3t,1ubp,2ubp
+CSX_30eg_G_146	CSX	Q9I4X1	30eg	20261111	8	6	seen_exact	5dwz,6esz,6et0,6et1
+CSX_9huw_D_189	CSX	O76290	9huw	20251022	75	70	seen_exact	2c7v,2vz0,2wd7,2wd8
+HIC_9sul_Bf_248	HIC	Q581Q1	9sul	20261007	4	3	seen_exact	4v8m,8ova,8ove
+KCX_13ld_D_129	KCX	P10724	13ld	20260610	12	12	seen_exact	1bd0,1epv,1ftx,1l6f
+KCX_9h17_B_53	KCX	A0A0F6P2I5	9h17	20250903	3	1	seen_exact	5fdh
+KCX_9i27_B_191	KCX	Q2RRP5	9i27	20260204	4	2	seen_exact	7vwx,8baa
+KCX_9q0r_F_201	KCX	O03042	9q0r	20260826	12	1	seen_exact	5iu0
+KCX_9rzj_A_115	KCX	W1NXW4	9rzj	20260729	8	0	novel	
+KCX_9rzj_A_173	KCX	W1NXW4	9rzj	20260729	8	0	novel	
+KCX_9ti2_F_146	KCX	P0A434	9ti2	20260225	57	56	seen_exact	1dpm,1eyw,1ez2,1hzy
+KCX_9ueh_D_50	KCX	Q6XEC0	9ueh	20260715	110	102	seen_exact	3hbr,4s2j,4s2k,4s2n
+KCX_9win_A_101	KCX	P27708	9win	20260708	56	55	seen_exact	4by3,4c6b,4c6c,4c6d
+LLP_13ld_D_39	LLP	P10724	13ld	20260610	12	12	seen_exact	1bd0,1epv,1ftx,1l6f
+LLP_28fa_D_250	LLP	C7M8J6	28fa	20260826	1	0	novel	
+LLP_31jf_A_303	LLP	P20711	31jf	20261111	8	8	seen_exact	3rbf,3rbl,3rch,8or9
+LLP_9aub_A_337	LLP	A0ABZ1KN95	9aub	20250702	1	0	novel	
+LLP_9ddd_B_233	LLP	P9WQ69	9ddd	20250730	1	1	seen_exact	8odq
+LLP_9gh9_B_289	LLP	A0A7Y6F089	9gh9	20250827	1	0	novel	
+LLP_9j7q_A_196	LLP	Q2G0V3	9j7q	20250903	3	0	novel	
+LLP_9k35_A_181	LLP	Q0C8G1	9k35	20251022	6	6	seen_exact	4ce5,7xg5,7xg6,8x1f
+LLP_9lep_A_202	LLP	O15382	9lep	20260114	29	29	seen_exact	1ekf,1ekp,1ekv,1kt8
+LLP_9lkg_D_346	LLP	A0A7S7FPL3	9lkg	20251224	3	0	novel	
+LLP_9nq5_A_80	LLP	Q8ZNC4	9nq5	20260325	11	6	seen_exact	6n2h,8d2y,8d4i,8d5d
+LLP_9o50_B_224	LLP	A0AAD1KUU5	9o50	20260204	1	0	novel	
+LLP_9rwd_D_252	LLP	P34897	9rwd	20250813	32	26	seen_exact	4pvf,5v7i,5x3v,6dk3
+LLP_9wgl_D_227	LLP	O32164	9wgl	20260902	28	26	seen_exact	5j8q,5xt5,5xt6,5zs9
+LLP_9x5b_B_222	LLP	A0A1C3YKE0	9x5b	20260520	5	0	novel	
+LLP_9y7g_F_269	LLP	K4FW35	9y7g	20260408	3	2	seen_exact	6uxl,9cg8
+LLP_9ybz_F_269	LLP	K4FZF8	9ybz	20260408	3	1	seen_exact	9ce6
+M3L_9d1l_A_156	M3L	Q25252	9d1l	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+M3L_9d1l_A_537	M3L	Q25252	9d1l	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+M3L_9d1t_A_155	M3L	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+M3L_9htf_A_129	M3L	P12883	9htf	20251022	48	34	seen_exact	2fxm,2fxo,3dtp,4db1
+M3L_9m4s_P_4	M3L	P59226	9m4s	20251105	50	40	seen_exact	4ft4,4iur,4iut,4iuu
+MLY_9d1m_A_10	MLY	Q25252	9d1m	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1m_A_306	MLY	Q25252	9d1m	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1n_A_327	MLY	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1n_A_334	MLY	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1n_A_485	MLY	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1o_A_155	MLY	Q25252	9d1o	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1o_A_270	MLY	Q25252	9d1o	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1q_A_43	MLY	Q25252	9d1q	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1r_A_286	MLY	Q25252	9d1r	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1s_A_199	MLY	Q25252	9d1s	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1s_A_265	MLY	Q25252	9d1s	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1s_A_360	MLY	Q25252	9d1s	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1s_A_537	MLY	Q25252	9d1s	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_126	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_16	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_396	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_398	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_41	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_46	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_467	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_495	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_555	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_557	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_565	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9d1t_A_74	MLY	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLY_9htf_A_549	MLY	P12883	9htf	20251022	48	34	seen_exact	2fxm,2fxo,3dtp,4db1
+MLY_9wv8_A_124	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLY_9wv8_A_188	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLY_9wv8_A_57	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLY_9wv8_B_181	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLY_9wv8_B_183	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLY_9wv8_B_75	MLY	Q55199	9wv8	20260923	1	0	novel	
+MLZ_8ye8_C_7	MLZ	P62805	8ye8	20250716	680	514	seen_exact	1zkk,2cv5,2ig0,2kwn
+MLZ_9d1l_A_306	MLZ	Q25252	9d1l	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1m_A_360	MLZ	Q25252	9d1m	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_21	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_286	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_43	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_495	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_531	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1n_A_557	MLZ	Q25252	9d1n	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1o_A_399	MLZ	Q25252	9d1o	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1o_A_41	MLZ	Q25252	9d1o	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1o_A_74	MLZ	Q25252	9d1o	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1r_A_537	MLZ	Q25252	9d1r	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1t_A_10	MLZ	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1t_A_199	MLZ	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1t_A_334	MLZ	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9d1t_A_92	MLZ	Q25252	9d1t	20250813	37	29	seen_exact	4fng,4fnm,4qwm,4ubi
+MLZ_9gul_LC_333	MLZ	P36578	9gul	20250924	204	114	seen_exact	4ug0,4v6x,5a8l,5aj0
+MLZ_9rn8_B_154	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_174	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_180	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_207	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_308	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_310	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_432	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_446	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_467	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9rn8_B_68	MLZ	A9CI81	9rn8	20251008	14	14	seen_exact	6g1y,6g1z,6g20,8rjm
+MLZ_9xjh_Lb_4	MLZ	P47914	9xjh	20261111	174	90	seen_exact	4ug0,4v6x,5aj0,5t2c
+MLZ_9xjh_Lo_52	MLZ	P83881	9xjh	20261111	161	76	seen_exact	4ug0,4v6x,5aj0,5lks
+OCS_9pxd_A_152	OCS	P0ABQ4	9pxd	20260826	163	158	seen_exact	1ddr,1dds,1dhi,1dhj
+OCS_9rwx_A_86	OCS	A0A0D0G9C2	9rwx	20260722	2	0	novel	
+OCS_9sr5_A_200	OCS	O35010	9sr5	20261007	2	0	novel	
+PTR_12ww_A_130	PTR	P22607	12ww	20261021	16	12	seen_exact	1ry7,2lzl,4k33,6lvm
+PTR_12ww_A_200	PTR	P22607	12ww	20261021	16	12	seen_exact	1ry7,2lzl,4k33,6lvm
+PTR_12ww_A_201	PTR	P22607	12ww	20261021	16	12	seen_exact	1ry7,2lzl,4k33,6lvm
+PTR_9irl_A_445	PTR	P12931	9irl	20250716	77	75	seen_exact	1a07,1a08,1a09,1a1a
+PTR_9pe9_B_190	PTR	P49841	9pe9	20251217	122	107	seen_exact	1gng,1h8f,1i09,1j1b
+PTR_9vfl_X_10	PTR	P04629	9vfl	20260617	65	64	seen_exact	1he7,1shc,1wwa,1www
+PTR_9vfl_X_5	PTR	P04629	9vfl	20260617	65	64	seen_exact	1he7,1shc,1wwa,1www
+PTR_9vfl_X_9	PTR	P04629	9vfl	20260617	65	64	seen_exact	1he7,1shc,1wwa,1www
+PTR_9yub_A_171	PTR	P00519	9yub	20261028	86	84	seen_exact	1ab2,1awo,1bbz,1ju5
+SEP_31va_P_5	SEP	P68431	31va	20261118	575	487	seen_exact	1cs9,1ct6,1o9s,1peg
+SEP_9hi4_C_37	SEP	A0ABC9N7E0	9hi4	20251203	1	1	seen_exact	4iyj
+SEP_9qnl_B_5	SEP	Q92934	9qnl	20250903	5	2	seen_exact	1g5j,7q16
+SEP_9r9k_D_194	SEP	Q9NWZ3	9r9k	20251001	97	90	seen_exact	2nru,2nry,2o8y,2oib
+SEP_9rj4_B_248	SEP	O43683	9rj4	20260624	10	9	seen_exact	2lah,4a1g,4qpm,4r8q
+SEP_9t95_B_8	SEP	Q16236	9t95	20260408	22	21	seen_exact	2flu,2lz1,3zgc,4ifl
+SEP_9tec_A_128	SEP	P25321	9tec	20261028	159	123	seen_exact	4wih,5lcp,5lcq,5lcr
+SEP_9tu0_A_286	SEP	P27361	9tu0	20260225	9	3	seen_exact	2zoq,4qtb,6ges
+SEP_9twb_D_162	SEP	Q02750	9twb	20260805	101	79	seen_exact	1s9j,2p55,3dv3,3dy7
+SEP_9yki_A_261	SEP	P11309	9yki	20260325	191	190	seen_exact	1xqz,1xr1,1xws,1yhs
+TPO_11gy_A_180	TPO	P06493	11gy	20260708	13	12	seen_exact	4y72,4yc3,4yc6,5hq0
+TPO_28oq_A_175	TPO	Q13153	28oq	20260401	40	40	seen_exact	1f3m,1yhv,1yhw,1zsg
+TPO_36ez_T_11	TPO	P07471	36ez	20260923	93	83	seen_exact	1occ,1oco,1ocr,1ocz
+TPO_9et0_C_164	TPO	P24941	9et0	20250903	524	498	seen_exact	1aq1,1b38,1b39,1buh
+TPO_9fjj_U_42	TPO	Q71F23	9fjj	20250924	17	10	seen_exact	7pb8,7pkn,7qoo,7r5s
+TPO_9pst_D_186	TPO	Q9NWZ3	9pst	20260128	97	90	seen_exact	2nru,2nry,2o8y,2oib
+TPO_9se8_B_182	TPO	O75385	9se8	20260826	18	18	seen_exact	4wno,4wnp,5ci7,6hyo
+TPO_9siv_B_222	TPO	P48730	9siv	20260909	52	46	seen_exact	3uys,3uyt,3uzp,4hgt
+TPO_9ws3_A_179	TPO	Q13177	9ws3	20260916	8	2	seen_exact	3pcs,9d51
+TPO_9ylh_A_180	TPO	Q16539	9ylh	20251119	270	256	seen_exact	1a9u,1bl6,1bl7,1bmk
+YCM_29to_B_41	YCM	P05164	29to	20261007	51	36	seen_exact	1cxp,1d2v,1d5l,1d7w
+YCM_9g5o_B_252	YCM	Q4WAR0	9g5o	20250730	5	4	seen_exact	4bma,6g9v,6g9w,6tn3
+YCM_9rkh_A_365	YCM	P07550	9rkh	20260422	138	130	seen_exact	1gq4,2r4r,2r4s,2rh1
+YCM_9swy_B_252	YCM	A0A229XUD0	9swy	20260128	4	0	novel	

@@ -1,0 +1,35 @@
+=== DATA LEAKAGE: sana cutoff'i yetarlimi? ===
+nishon sayt: 212 · unikal UniProt: 117
+SIFTS orqali tekshirilgan PDB yozuvi: 11808 · relize sanasi topilgan: 11808
+
+Hukm: 'seen_exact' = o'SHA OQSILNING cutoff'dan oldingi PDB yozuvi BOR
+      (bu 40% identlik emas — aynan o'sha oqsil, eng yomon holat).
+
+  seen_exact : 187 (88%)
+  novel      : 25 (12%)
+
+guruh	sayt	seen_exact	novel
+oksidlangan Cys/Met	88	78	10
+fosfo	29	29	0
+metil/atsetil-Lys	68	62	6
+
+kod	sayt	seen_exact	novel
+CSO	34	32	2
+MLY	32	26	6
+MLZ	30	30	0
+CME	22	20	2
+LLP	17	10	7
+SEP	10	10	0
+TPO	10	10	0
+CSD	9	7	2
+KCX	9	7	2
+PTR	9	9	0
+CSS	7	6	1
+M3L	5	5	0
+CAF	4	4	0
+YCM	4	3	1
+CAS	3	3	0
+OCS	3	1	2
+CSX	2	2	0
+ALY	1	1	0
+HIC	1	1	0
