@@ -4,36 +4,45 @@ tashlangan	{'kutubxona kichik': 2}
 kutubxona: res<=2.0 A, relize<20250701, kod bo'yicha <= 120 konformatsiya
 
 === TRIVIAL BASELINE (yon zanjir RMSD, A) ===
-medoid (bitta rotamer):  median 2.26 · p75 3.47 · p90 4.47
-oracle (eng yaxshi a'zo): median 0.70 · p75 1.19 · p90 1.79
-medoid, faqat OTA atomlari: median 1.89 · p90 3.06
-|dchi1| medoid vs eksp:  median 98.4° · p90 129.5°
+Uch mos yozuv chizig'i — maqolaning markaziy ramkasi:
+  [1] modal rotamer (standart, modelsiz): median 2.94 · p75 3.94 · p90 5.27
+  [2] medoid (bitta markaziy rotamer):    median 2.26 · p75 3.47 · p90 4.47
+  [3] oracle (kutubxonadagi eng yaxshisi): median 0.70 · p75 1.19 · p90 1.79
+  medoid, faqat OTA qoldiq atomlari:      median 1.89 · p90 3.06
 
-guruh	sayt	medoid median	oracle median
-oksidlangan Cys/Met	86	1.98	0.37
-fosfo	29	2.69	0.70
-metil/atsetil-Lys	68	2.97	1.04
+|dchi1| (gradus):  modal median 46.6 · medoid 98.4 · oracle 6.5
+chi1 30° ichida (%): modal 49% · medoid 39% · oracle 88%
 
-kod	sayt	medoid median	oracle median	n_lib median
-CSO	34	1.99	0.24	76
-MLY	32	3.17	0.84	65
-MLZ	30	2.85	1.76	24
-CME	22	3.15	0.87	111
-LLP	17	3.12	0.98	115
-SEP	10	3.38	0.86	66
-TPO	10	1.89	0.53	99
-CSD	9	1.80	0.32	117
-KCX	9	4.34	0.39	101
-PTR	9	5.68	1.20	98
-CSS	7	0.34	0.21	72
-M3L	5	3.44	1.21	43
-YCM	4	1.86	0.52	74
-CAS	3	2.96	1.60	29
-OCS	3	1.87	0.57	106
-CAF	2	2.59	1.41	6
-CSX	2	0.69	0.50	94
-ALY	1	3.36	1.51	92
-HIC	1	4.41	0.25	41
+O'QILISHI: oracle ~ shovqin poliga yaqin => kutubxonada DEYARLI DOIM to'g'riga yaqin
+konformatsiya BOR. Modelsiz usul uni TANLAY OLMAYDI (modal/medoid ~2-3 A). Demak
+benchmarkning haqiqiy savoli: model to'g'ri rotamerni TANLAY OLADIMI? Model [3] ga
+yaqin chiqsa — haqiqatan geometriya hisoblayapti; [1]-[2] atrofida bo'lsa — taxmin qilyapti.
+
+guruh	sayt	modal median	medoid median	oracle median
+oksidlangan Cys/Met	86	2.31	1.98	0.37
+fosfo	29	3.29	2.69	0.70
+metil/atsetil-Lys	68	3.68	2.97	1.04
+
+kod	sayt	modal median	medoid median	oracle median	modal bin	n_lib median
+CSO	34	2.86	1.99	0.24	t	76
+MLY	32	3.58	3.17	0.84	g+	65
+MLZ	30	3.74	2.85	1.76	g+	24
+CME	22	2.84	3.15	0.87	g+	111
+LLP	17	3.12	3.12	0.98	g+	115
+SEP	10	3.89	3.38	0.86	t	66
+TPO	10	1.57	1.89	0.53	g+	99
+CSD	9	2.47	1.80	0.32	g+	117
+KCX	9	4.57	4.34	0.39	t	101
+PTR	9	6.40	5.68	1.20	t	98
+CSS	7	0.34	0.34	0.21	g+	72
+M3L	5	3.13	3.44	1.21	t	43
+YCM	4	1.86	1.86	0.52	g+	74
+CAS	3	2.96	2.96	1.60	g+	29
+OCS	3	1.81	1.87	0.57	t	106
+CAF	2	2.59	2.59	1.41	g+	6
+CSX	2	1.66	0.69	0.50	g+	94
+ALY	1	3.69	3.36	1.51	g+	92
+HIC	1	4.41	4.41	0.25	g+	41
 
 R2 uchun: modelning median yon zanjir RMSD'si bu medoid qiymatidan kamida 0.3 A
 kichik bo'lishi kerak, aks holda 'model NCAA uchun qo'shimcha qiymat bermaydi'.
