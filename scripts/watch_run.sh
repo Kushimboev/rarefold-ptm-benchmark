@@ -15,7 +15,10 @@ while true; do
   for b in 3090 4070Ti_1 4080super 4070Ti_2; do
     t=$(target_of "$b")
     if [ -z "$t" ]; then echo "OGOH $b: marshrut topilmadi"; alldone=0; continue; fi
-    stat=$(timeout 40 ssh -i "$KEY" -o BatchMode=yes -o ConnectTimeout=10 -o "UserKnownHostsFile=$KH" -n "$t" 'echo "$(grep -c "  OK " ~/rf_run.log) $(pgrep -cf "worke[r].sh") $(grep -c RUN_DONE ~/rf_run.log)"' 2>/dev/null)
+    # ⚠ worker sonini ps bilan, BUYRUQQA ANIQ bog'langan namuna orqali sanaymiz.
+    # pgrep/grep namunasi buyruq satrining o'zida uchrab, bu loyihada TO'RT marta yolg'on
+    # natija berdi (o'z shelini o'ldirish, guard'ning noto'g'ri ishlashi, soxta hisob).
+    stat=$(timeout 40 ssh -i "$KEY" -o BatchMode=yes -o ConnectTimeout=10 -o "UserKnownHostsFile=$KH" -n "$t" 'echo "$(grep -c "  OK " ~/rf_run.log) $(ps -eo args= | grep -c "^bash \./worker\.sh$") $(grep -c RUN_DONE ~/rf_run.log)"' 2>/dev/null)
     if [ -z "$stat" ]; then echo "OGOH $b: ssh javob bermadi"; alldone=0; continue; fi
     read -r ok w d <<< "$stat"
     errs=$(timeout 40 ssh -i "$KEY" -o BatchMode=yes -o ConnectTimeout=10 -o "UserKnownHostsFile=$KH" -n "$t" 'grep XATO ~/rf_run.log | tr -s " " | cut -d" " -f3 | sort -u' 2>/dev/null)
