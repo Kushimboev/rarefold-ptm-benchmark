@@ -1,0 +1,32 @@
+# RareFold predict_sc.py — NCAA pozitsiya indeksi xatosi
+#
+# TOPILDI: 2026-11-21, RareFold_PTM benchmarki, 3090_Dominator da 10 saytli pilot.
+#
+# get_int_seq() da modifikatsiyalangan qoldiq pozitsiyasi `mi = mod_inds[i]` deb hisoblanadi,
+# lekin qiymat `int_protein_seq[i]` ga yoziladi — ya'ni `mi` hisoblanib ISHLATILMAYDI.
+# Natijada NCAA ketma-ketlikning BOSHIGA (0, 1, 2, ...) qo'yiladi, haqiqiy modifikatsiya
+# pozitsiyasi esa UNK (token 20) bo'lib qoladi va chiqish strukturasidan tushib ketadi.
+#
+# DALIL (10/10 saytda takrorlandi; har sayt uchun bitta bashorat, num_recycles=3):
+#   sayt                  nishon poz.   NCAA qo'yilgan joy   A zanjiridagi uzilishlar
+#   CAF_11gh_B_45              45             1                   1, 45
+#   CAS_9oin_B_98              98             1                   1, 98
+#   CME_9i4m_B_132            132          1, 2, 3        1, 2, 3, 18, 90, 132
+#   OCS_9pxd_A_152            152             1                   1, 152
+#   (qolganlari ham xuddi shunday)
+# Ya'ni: NCAA 1-pozitsiyada paydo bo'ladi, haqiqiy pozitsiya bo'sh qoladi, va 1-pozitsiyadagi
+# ASL qoldiq yo'q qilinadi. Modifikatsiya butunlay boshqa joyga qo'yiladi.
+#
+# QAMROV: xato FAQAT `src/predict_sc.py` da. Design quvuri (`src/mc_design_*.py`) bu qatorni
+# ishlatmaydi, shuning uchun RareFold / RareFoldGPCR maqolalarida chop etilgan DIZAYN
+# natijalariga bu xato ta'sir qilmaydi. Ta'sir qiladigan narsa — NCAA bilan struktura
+# BASHORAT qilishning hujjatlashtirilgan yo'li (predict.sh -> predict_sc.py).
+#
+# TUZATISH: qiymat `mi` pozitsiyasiga yozilsin.
+--- a/src/predict_sc.py
++++ b/src/predict_sc.py
+@@ get_int_seq
+             AA = input_ncaas[i]
+             mi = mod_inds[i]
+-            int_protein_seq[i] = np.argwhere(all_AAs==AA)[0][0]
++            int_protein_seq[mi] = np.argwhere(all_AAs==AA)[0][0]

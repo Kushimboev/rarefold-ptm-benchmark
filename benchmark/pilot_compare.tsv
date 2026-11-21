@@ -1,0 +1,11 @@
+site	code	status	n_seq	n_ncaa	n_modA	n_canA	n_modB	bb_mod_vs_can	tgt_bb_shift	plddt_tgt_mod	plddt_tgt_can	plddt_all_mod	plddt_all_can	tgt_atoms_mod	tgt_atoms_can	resname_mod	resname_can
+CAF_11gh_B_45	CAF	moslashmadi (kutilgan A 137/138)	138	1	136	138	1										
+CAS_9oin_B_98	CAS	moslashmadi (kutilgan A 97/98)	98	1	96	98	1										
+CAS_9oio_L_44	CAS	moslashmadi (kutilgan A 179/180)	180	1	178	180	1										
+CME_9i4m_B_132	CME	moslashmadi (kutilgan A 133/136)	136	3	130	132	3										
+CME_9i4m_B_18	CME	moslashmadi (kutilgan A 133/136)	136	3	130	132	3										
+CME_9qtg_B_33	CME	moslashmadi (kutilgan A 76/77)	77	1	75	77	1										
+CSD_21em_B_110	CSD	moslashmadi (kutilgan A 117/118)	118	1	116	118	1										
+CSO_9g3w_A_131	CSO	moslashmadi (kutilgan A 193/194)	194	1	192	194	1										
+CSO_9tc2_A_71	CSO	moslashmadi (kutilgan A 188/189)	189	1	187	189	1										
+OCS_9pxd_A_152	OCS	moslashmadi (kutilgan A 158/159)	159	1	157	159	1										
