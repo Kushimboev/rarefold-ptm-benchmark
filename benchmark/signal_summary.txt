@@ -1,0 +1,61 @@
+=== R5: 'model Δ ni sezdimi?' figurasi uchun SIGNAL BORMI? ===
+Filtr (R5b): backbone oynasi bb RMSD <= 0.5 A — ikkala tomonda ham.
+Δ FAQAT kanonik ota atomlari bo'yicha (mod va WT da umumiy bo'lgan atomlar).
+
+guruh                     Δ juft   Δ med   Δ p75 |  pol juft  pol med |  nisbat  Δ>pol
+--------------------------------------------------------------------------------------------
+oksidlangan Cys/Met          544    0.32    0.72 |       728     0.36 |    0.9x    44%
+fosfo                         45    0.30    1.31 |       255     0.86 |    0.4x    36%
+metil/atsetil-Lys            630    0.86    1.54 |       395     0.69 |    1.3x    63%
+HAMMASI                     1348    0.65    1.20 |      1893     0.43 |    1.5x    63%
+
+filtr nimani tashladi (juftlikning strukturaviy konteksti mos kelmagani uchun):
+  oksidlangan Cys/Met        544/  614 =  89% qoldi
+  fosfo                       45/  179 =  25% qoldi
+  metil/atsetil-Lys          630/  648 =  97% qoldi
+
+kod    Δ juft   Δ med |  pol juft  pol med |  nisbat
+MLY       305    0.91 |       273     0.78 |    1.2x
+MLZ       287    0.73 |        67     0.35 |    2.1x  <-- signal
+CSO       205    0.26 |       241     0.27 |    1.0x
+CME       137    0.28 |       160     0.63 |    0.4x
+LLP        87    0.84 |        94     0.27 |    3.1x  <-- signal
+CSD        64    0.32 |        92     0.30 |    1.1x
+CSS        45    0.34 |        31     0.20 |    1.7x  <-- signal
+KCX        41    0.89 |       128     0.31 |    2.9x  <-- signal
+M3L        38    1.76 |        25     1.14 |    1.5x  <-- signal
+SEP        34    0.14 |       130     1.37 |    0.1x
+YCM        28    1.86 |        40     0.76 |    2.5x  <-- signal
+CAF        26    0.31 |         6     0.49 |    0.6x
+OCS        17    0.58 |        73     1.49 |    0.4x
+CSX        12    0.49 |        41     0.29 |    1.7x  <-- signal
+CAS        10    1.46 |        25     0.71 |    2.1x  <-- signal
+TPO         9    1.61 |        76     0.66 |    2.4x  <-- signal
+
+=== HUKM ===
+R5 chegarasi (o'lchovdan OLDIN yozilgan): nisbat < 1.5x => SIGNAL YO'Q.
+
+ASOSIY ARM (oksidlangan Cys/Met): nisbat 0.9x => SIGNAL YO'Q.
+
+Ya'ni WT -> oksidlangan o'tishda yon zanjirning UMUMIY (ota) atomlari kristallografik
+shovqindan KO'PROQ siljimaydi. Bu nosozlik emas — o'lchangan fizik haqiqat, va u o'zi
+nashrga arziydigan xulosa:
+
+  'PDB rezolyutsiyasida PTM o'z yon zanjirining umumiy atomlarini o'lchanadigan darajada
+   siljitmaydi; modifikatsiyaning strukturaviy izi QO'SHILGAN atomlarda, ota atomlarning
+   siljishida emas.'
+
+MAQOLAGA TA'SIRI (uchta, aniq):
+1. 'Model Δ ni sezdimi?' matched-pair figurasi ASOSIY figura BO'LA OLMAYDI. U yordamchi
+   nazoratga tushadi: 'eksperimental Δ shovqin polida, demak modelni bu Δ ni qaytargani
+   uchun maqtash ham, qaytarmagani uchun ayblash ham mumkin emas'. Bu halol va kerakli gap.
+2. Maqolaning o'qi butunlay R2c ga ko'chadi (joylashtirish aniqligi, uch mos yozuv chizig'i).
+   Oksidlangan Cys/Met shu uchun ENG YAXSHI arm bo'lib qoladi, chunki uning poli eng past
+   (0.27-0.36 A) => joylashtirish xatosi o'lchanadigan.
+3. 'canon vs mod' nazorati YANADA MUHIM bo'ldi: agar ota atomlar baribir bir joyda bo'lsa,
+   kanonik qoldiqni bashorat qilgan model ota atomlarda TO'G'RI chiqadi. Demak modelning
+   PTM ni 'bilishi'ni faqat QO'SHILGAN ATOMLAR (O, P, CH3) ko'rsatadi. Metrikani shunga
+   qarab ajratish kerak: (a) ota atomlar RMSD, (b) qo'shilgan atomlar RMSD — (b) hal qiluvchi.
+
+⚠ Fosfo guruhida filtrdan keyin faqat 45 juft qoldi (25%): o'sha juftliklarning ko'pi
+   peptid-kompleks vs butun oqsil edi. Filtrsiz ko'ringan 3.24 A 'signal' ARTEFAKT edi.

@@ -35,21 +35,48 @@ def poly_seq(pdb):
     for c, s, m, a in zip(ch, sq, mon, asym):
         try: out[c].append((int(s), m))
         except ValueError: pass
-    for c in out: out[c].sort()
+    # ⚠ MIKROHETEROGENLIK: ba'zi yozuvlarda bitta seq_id da IKKI monomer bo'ladi — kristallda
+    # modifikatsiyalangan va modifikatsiyasiz variant birga modellashtirilgan (masalan 9h17 B 53:
+    # KCX va LYS). Dedupe bo'lmasa ketma-ketlik bir qoldiqqa uzun chiqadi va model kirishiga
+    # '-LYS-' kabi yaroqsiz "NCAA kodi" tushadi (2026-11-21 da topilgan; 212 saytdan 1 tasi).
+    # Qoida: har seq_id uchun bitta monomer — agar variantlardan biri bizning 29 kodimizda bo'lsa
+    # shuni olamiz (sayt aynan shu modifikatsiya uchun tanlangan), aks holda birinchisini.
+    for c in out:
+        best = {}
+        for sid, m in out[c]:
+            if sid not in best or (m in CODES and best[sid] not in CODES):
+                best[sid] = m
+        out[c] = sorted(best.items())
     return out
 
 def build(seq, target_seq_id, mode):
-    """mode: 'ncaa' | 'x' | 'canon'.
-    MUHIM: zanjirda nishondan boshqa NCAA ham bo'lishi mumkin. Mualliflarning formati HAMMA NCAA ni
-    uch harfli kod bilan talab qiladi ('X' 49 harfli alifboda yo'q), MSA fasta'sida esa hammasi 'X'.
-    'canon' da faqat NISHON ota-qoldiqqa aylanadi, boshqa NCAA lar o'z joyida qoladi."""
+    """mode: 'ncaa' | 'x' | 'canon' | 'canonx'.
+
+    To'rt fayl kerak, chunki RareFold ikki xil kirish oladi: MSA FEATURES uchun oddiy
+    ketma-ketlik (NCAA lar 'X'), MODEL uchun uch harfli kodli ketma-ketlik.
+      ncaa   -> model kirishi, MODIFIKATSIYA e'lon qilingan   (nishon '-CSO-')
+      x      -> features kirishi, mod uchun                   (nishon va boshqa NCAA lar 'X')
+      canon  -> model kirishi, NAZORAT                        (nishon ota-qoldiq harfi, boshqa NCAA lar '-KOD-')
+      canonx -> features kirishi, nazorat uchun               (nishon OTA-QOLDIQ HARFI, boshqa NCAA lar 'X')
+
+    ⚠ 'canonx' 2026-11-21 pilotida qo'shildi. Avval nazorat uchun 'canon' fayli to'g'ridan-to'g'ri
+    make_msa_seq_feats.py ga berilgan edi va u uch harfli kodlardagi '-' ni ko'rib
+    `ValueError: Invalid character in the sequence: -` bergan. Zanjirida boshqa NCAA bor
+    114/212 saytda nazorat shu sababli ishlamagan bo'lardi.
+
+    Dizayn tanlovi (ataylab): nazoratda FAQAT NISHON o'zgaradi, zanjirdagi boshqa NCAA lar
+    e'lon qilingan holda qoladi. Shunda mod va canon o'rtasidagi yagona farq — nishon qoldiqning
+    identligi; MSA ham ikkisida bir xil a3m dan keladi."""
     parts, hit, other_ncaa, unsupported = [], False, 0, 0
     for sid, mon in seq:
         is_t = (sid == target_seq_id)
         if is_t: hit = True
-        if mode == "x":
-            parts.append("X" if (mon in CODES or mon not in THREE2ONE) else THREE2ONE[mon])
-            if not is_t and mon in CODES: other_ncaa += 1
+        if mode in ("x", "canonx"):
+            if is_t and mode == "canonx":
+                parts.append(THREE2ONE.get(PARENT.get(mon, ""), "X"))
+            else:
+                parts.append("X" if (mon in CODES or mon not in THREE2ONE) else THREE2ONE[mon])
+                if not is_t and mon in CODES: other_ncaa += 1
             continue
         if is_t:
             parts.append(f"-{mon}-" if mode == "ncaa" else THREE2ONE.get(PARENT.get(mon, ""), "X"))
@@ -76,13 +103,15 @@ for r in rows:
         except Exception as e: cache[pdb] = {}; print("CIF XATO", pdb, str(e)[:60])
     seq = cache[pdb].get(ch) or []
     if not seq: man.append(dict(site="", pdb=pdb, chain=ch, code=code, n="", status="poly_seq yo'q")); continue
-    (f3, other, unsup), (fx, _, _), (fc, _, _) = build(seq, rn, "ncaa"), build(seq, rn, "x"), build(seq, rn, "canon")
+    (f3, other, unsup), (fx, _, _), (fc, _, _), (fcx, _, _) = (
+        build(seq, rn, "ncaa"), build(seq, rn, "x"), build(seq, rn, "canon"), build(seq, rn, "canonx"))
     if f3 is None: man.append(dict(site="", pdb=pdb, chain=ch, code=code, n=len(seq), status="pozitsiya topilmadi")); continue
     site = f"{code}_{pdb}_{ch}_{rn}"
     dd = f"{OUT}/sites/{site}"; os.makedirs(dd, exist_ok=True)
     open(f"{dd}/{site}.fasta", "w").write(f">{site}\n{f3}\n")
     open(f"{dd}/{site}_X.fasta", "w").write(f">{site}\n{fx}\n")
     open(f"{dd}/{site}_canon.fasta", "w").write(f">{site}_canon\n{fc}\n")
+    open(f"{dd}/{site}_canonX.fasta", "w").write(f">{site}_canonX\n{fcx}\n")
     man.append(dict(site=site, pdb=pdb, chain=ch, code=code, n=len(seq), status="OK",
                     other_ncaa=other, unsupported=unsup, res_num=rn))
 cols = "site pdb chain code n res_num other_ncaa unsupported status".split()

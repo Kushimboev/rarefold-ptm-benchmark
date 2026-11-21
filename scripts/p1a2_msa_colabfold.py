@@ -122,7 +122,10 @@ def fetch(h, tid):
         log(f"  {h} tar xato: {e}"); return False
     if not parts:
         log(f"  {h} tar ichida .a3m yo'q"); return False
-    txt = "".join(parts)
+    # ⚠ mmseqs2 DB-yozuv terminatori: ColabFold tar'idagi har a3m qismi \x00 bilan tugaydi.
+    # RareFold ning make_msa_seq_feats.py si uni qoldiq deb o'qib `KeyError: '\x00'` beradi
+    # (2026-11-21 pilotida aynan shu yuz berdi). Shuning uchun NUL tashlanadi.
+    txt = "".join(parts).replace("\x00", "")
     tmp = os.path.join(M, f"{h}.a3m.part")
     open(tmp, "w").write(txt)
     os.replace(tmp, os.path.join(M, f"{h}.a3m"))

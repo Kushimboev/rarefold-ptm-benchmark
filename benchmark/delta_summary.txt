@@ -1,0 +1,43 @@
+juftlik	1588
+hisoblangan	1572
+tashlangan	{'ota atom < 2': 15, "atom yo'q": 1}
+o'lchov: yon zanjir farqi FAQAT kanonik ota atomlari bo'yicha (mod va WT da bor atomlar)
+
+=== EKSPERIMENTAL Δ (WT -> modifikatsiya) ===
+lokal konvensiya (N,CA,C):  median 0.57 · p75 1.42 · p90 2.35 · n=1572
+oyna konvensiyasi (±5):     median 0.76 · p75 1.59 · p90 3.52 · n=1572
+  (oyna backbone nazorati:  median 0.18)
+|Δchi1| (gradus):           median 8.4 · p75 26.1 · p90 113.0
+
+=== SIGNAL vs SHOVQIN (oyna konvensiyasida, taqqoslanadigan) ===
+guruh	juft	Δ median	shovqin poli	nisbat	Δ > pol (%)
+oksidlangan Cys/Met	614	0.36	0.36	1.0×	50%
+fosfo	179	3.24	1.42	2.3×	75%
+metil/atsetil-Lys	648	0.89	-	-	-
+HAMMASI	1572	0.76	0.53	1.4×	62%
+
+kod	juft	Δ median (oyna)	Δ median (lokal)	|Δchi1| median
+MLY	305	0.91	0.88	8.0
+MLZ	296	0.75	0.74	6.3
+CSO	245	0.31	0.18	6.7
+CME	153	0.30	0.18	7.1
+LLP	87	0.84	0.85	7.5
+PTR	65	6.59	4.63	96.1
+CSD	64	0.32	0.27	11.0
+SEP	59	1.09	0.36	14.9
+TPO	55	2.62	0.50	29.2
+CSS	52	0.39	0.27	8.2
+KCX	43	0.89	1.37	6.8
+M3L	39	1.76	1.04	5.9
+CAF	31	0.32	0.32	9.1
+YCM	28	1.86	1.94	95.6
+OCS	17	0.58	0.23	11.9
+CAS	12	1.50	2.19	164.9
+CSX	12	0.49	0.24	12.2
+ALY	8	4.59	1.65	48.6
+HIC	1	0.32	0.34	9.4
+
+HUKM QOIDASI (R5, bu o'lchovdan OLDIN yozildi): agar Δ medianasi shovqin polidan
+1.5× dan kichik bo'lsa, 'model Δ ni sezdimi?' figurasi SIGNALSIZ bo'ladi va maqolaning
+o'qi joylashtirish aniqligiga (R2c uch chizig'i) ko'chiriladi; matched-pair tahlili esa
+faqat Δ > pol bo'lgan quyi to'plamda olib boriladi (soni yuqoridagi % dan ko'rinadi).
