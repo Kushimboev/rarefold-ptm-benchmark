@@ -1,33 +1,32 @@
-sayt (unikal)	212
-kirish yasalgan	212
+sayt (unikal)	202
+kirish yasalgan	202
 muammoli	0
 
-zanjir uzunligi: min 10 · median 364 · p75 537 · p90 570 · max 952
-<=300 qoldiq	61
-<=400	119
-<=600	207
->600	5
+zanjir uzunligi: min 9 · median 365 · p75 570 · p90 570 · max 1189
+<=300 qoldiq	67
+<=400	109
+<=600	191
+>600	11
 
 kod	sayt (kirish yasalgan)
-CSO	34
-MLY	32
-MLZ	30
-CME	22
-LLP	17
-SEP	10
-TPO	10
-CSD	9
-KCX	9
-PTR	9
-CSS	7
-M3L	5
-CAF	4
+MLY	49
+CSO	30
+MLZ	25
+SEP	21
+LLP	20
+CME	13
+CSD	7
+KCX	6
+TPO	5
+PTR	5
+PCA	4
 YCM	4
-CAS	3
+CSS	3
+M3L	3
 OCS	3
-CSX	2
+MHO	2
 ALY	1
-HIC	1
+PFF	1
 
-zanjirida BOSHQA NCAA ham bor sayt	114
-qo'llab-quvvatlanmaydigan qoldiq (X) bor sayt	13
+zanjirida BOSHQA NCAA ham bor sayt	109
+qo'llab-quvvatlanmaydigan qoldiq (X) bor sayt	5
