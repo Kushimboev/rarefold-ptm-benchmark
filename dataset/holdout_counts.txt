@@ -1,0 +1,48 @@
+hold-out qoldiq: 1971 (612 yozuv)
+UniProt mapping: topilgan 1425 · yo'q 546
+zanjir uzunligi topilgan: 1814
+leakage holati: clean 739 · seen 686 · unknown 546
+
+⚠ 'unknown' = UniProt mapping yo'q ⇒ leakage ANIQLAB BO'LMAYDI. Bular asosiy to'plamga
+  KIRMAYDI (avval xato bilan 'toza' deb hisoblanardi).
+⚠ 'uniq' ustuni = mustaqil kuzatuv soni (unikal UniProt sayt). Qoldiq soni aldaydi:
+  masalan HYP da 167 qoldiq bor, lekin ular 6 ta kollagen peptididan (median uzunlik 26).
+
+guruh             qoldiq   uniq   <=256   clean  IKKISI  uniq!
+--------------------------------------------------------------
+oksid Cys/Met        505    115      97     134      33     19
+fosfo                321    135      57      51      21     17
+metil/atsetil        306    132      61     224      20     10
+boshqa               839    307     343     330     104     47
+HAMMASI             1971    689     558     739     178     93
+
+kod     qoldiq   <=256   clean  IKKISI  uniq!  yozuv!
+MSE        402     112     251      82     40      13
+CSS        234       0       5       0      0       0
+HYP        205     167       0       0      0       0
+SEP        198      26      31      17     13      11
+MLY        190      36     168      16      6       2
+CSO        112      36      63      11      7       8
+KCX         95      44      20      12      3       5
+TPO         94      22      13       1      1       1
+LLP         86       0      47       0      0       0
+MLZ         69       3      46       3      3       3
+CME         65      31      22      11      6       9
+CSD         40      13      22       3      2       2
+ALY         33      21       1       1      1       1
+PTR         29       9       7       3      3       2
+PCA         24      10      11       9      3       7
+CSX         20       0       0       0      0       0
+CGU         18       9       0       0      0       0
+YCM         16       4      12       0      0       0
+M3L         14       1       9       0      0       0
+OCS         12      10       7       5      2       2
+HIC          6       0       0       0      0       0
+MHO          4       3       3       3      2       2
+PFF          2       1       1       1      1       1
+CAF          2       0       0       0      0       0
+FTR          1       0       0       0      0       0
+
+⚠ 'IKKISI' ustuni = R7 (<=256) VA tier-3-toza — asosiy taqqoslash shu to'plamda.
+   Qolgan saytlar tashlanmaydi: ular alohida qatlam sifatida hisobot qilinadi,
+   shunda uzunlik effekti va leakage effekti alohida ko'rinadi.
