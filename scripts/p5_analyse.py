@@ -23,7 +23,7 @@ import geom_common as G
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 # Ishlatish: p5_analyse.py [rarefold|boltz]   (2026-11-22: Boltz-2 armi qo'shildi)
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "rarefold"
-assert MODEL in ("rarefold", "boltz", "chai", "af3"), MODEL
+assert MODEL in ("rarefold", "boltz", "chai", "af3", "boltz_seen", "boltz_s5"), MODEL
 CIF = "/home/md/rarefold_db/cif"
 GATE_FLOOR = 0.5
 
@@ -192,7 +192,13 @@ def bb_window(pred_path, pdb, chain, seq_id, win=5):
     return float(np.sqrt(((Ac @ R - Bc) ** 2).sum(1).mean())), len(A) // 3
 
 rows = []
-RUN = {"rarefold": "run_rarefold", "boltz": "run_boltz", "chai": "run_chai", "af3": "run_af3"}[MODEL]
+RUN = {"rarefold": "run_rarefold", "boltz": "run_boltz", "chai": "run_chai", "af3": "run_af3", "boltz_seen": "run_boltz_seen", "boltz_s5": "run_boltz_s5"}[MODEL]
+# R21/R20: faqat `mod` yuritilgan => canon o'rniga mod (darvoza R18 mod backbone bo'yicha); seen saytlar R16 dan p7_seen_prep da o'tgan
+MODONLY = MODEL in ("boltz_seen", "boltz_s5")
+SITEDIR = "sites_seen" if MODEL == "boltz_seen" else "sites2"
+if MODEL == "boltz_seen":
+    import json as _j
+    for _r in _j.load(open(f"{BASE}/dataset/seen_reps.json")): verify[_r["site"]] = "1"
 MOD_CHAIN = "B" if MODEL == "rarefold" else "A"   # RareFold NCAA ni B zanjiriga yozadi; Boltz/Chai/AF3 hammasini A da
 # Chai/AF3: p9_chai.py / p13_af3.py collect bosqichi .p5.pdb yozadi (zanjir A, raqam = ketma-ketlik pozitsiyasi, B = qoldiq pLDDT 0-100)
 P5PDB = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
@@ -205,7 +211,7 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
         pm, pc = f"{d}mod/{P5PDB[MODEL]}", f"{d}canon/{P5PDB[MODEL]}"
     else:
         cm = glob.glob(f"{d}mod/boltz_results_*/predictions/*/*_model_0.cif")
-        cc = glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")
+        cc = cm if MODONLY else glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")
         if not (cm and cc): continue
         pm, pc = boltz_cif_as_pdb(cm[0]), boltz_cif_as_pdb(cc[0])
     if not (os.path.exists(pm) and os.path.exists(pc)): continue
@@ -215,8 +221,8 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
     if not exp: rows.append(dict(site=s, code=code, status="eksperimental qoldiq topilmadi")); continue
     L_exp = G.local_sc(exp)
     # nishonning 1-asosli pozitsiyasi: X-fasta va canonX-fasta farq qiladigan yagona joy
-    fx = f"{BASE}/benchmark/sites2/{s}/{s}_X.fasta"
-    fcx = f"{BASE}/benchmark/sites2/{s}/{s}_canonX.fasta"
+    fx = f"{BASE}/benchmark/{SITEDIR}/{s}/{s}_X.fasta"
+    fcx = f"{BASE}/benchmark/{SITEDIR}/{s}/{s}_canonX.fasta"
     try:
         X = "".join(l.strip() for l in open(fx) if not l.startswith(">"))
         CX = "".join(l.strip() for l in open(fcx) if not l.startswith(">"))
