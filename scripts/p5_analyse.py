@@ -23,7 +23,7 @@ import geom_common as G
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 # Ishlatish: p5_analyse.py [rarefold|boltz]   (2026-11-22: Boltz-2 armi qo'shildi)
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "rarefold"
-assert MODEL in ("rarefold", "boltz"), MODEL
+assert MODEL in ("rarefold", "boltz", "chai", "af3"), MODEL
 CIF = "/home/md/rarefold_db/cif"
 GATE_FLOOR = 0.5
 
@@ -192,13 +192,17 @@ def bb_window(pred_path, pdb, chain, seq_id, win=5):
     return float(np.sqrt(((Ac @ R - Bc) ** 2).sum(1).mean())), len(A) // 3
 
 rows = []
-RUN = "run_rarefold" if MODEL == "rarefold" else "run_boltz"
-MOD_CHAIN = "B" if MODEL == "rarefold" else "A"   # RareFold NCAA ni B zanjiriga yozadi; Boltz hammasini A da
+RUN = {"rarefold": "run_rarefold", "boltz": "run_boltz", "chai": "run_chai", "af3": "run_af3"}[MODEL]
+MOD_CHAIN = "B" if MODEL == "rarefold" else "A"   # RareFold NCAA ni B zanjiriga yozadi; Boltz/Chai/AF3 hammasini A da
+# Chai/AF3: p9_chai.py / p13_af3.py collect bosqichi .p5.pdb yozadi (zanjir A, raqam = ketma-ketlik pozitsiyasi, B = qoldiq pLDDT 0-100)
+P5PDB = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
 for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
     s = os.path.basename(d.rstrip("/"))
     if verify.get(s) != "1": continue
     if MODEL == "rarefold":
         pm, pc = f"{d}mod/{s}_pred.pdb", f"{d}canon/{s}_pred.pdb"
+    elif MODEL in P5PDB:
+        pm, pc = f"{d}mod/{P5PDB[MODEL]}", f"{d}canon/{P5PDB[MODEL]}"
     else:
         cm = glob.glob(f"{d}mod/boltz_results_*/predictions/*/*_model_0.cif")
         cc = glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")

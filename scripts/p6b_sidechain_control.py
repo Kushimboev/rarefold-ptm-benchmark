@@ -38,12 +38,15 @@ def site_score(pred_pdb, chain, m):
         if r is not None and n >= 2: v.append(r)
     return (float(np.median(v)), len(v)) if v else (None, 0)
 out = {}
-for model in ("rarefold", "boltz"):
+MODELS = sys.argv[1:] or ["rarefold", "boltz"]
+P5PDB = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
+for model in MODELS:
     rows = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1"]
     res = {}
     for r in rows:
         s = r["site"]
         if model == "rarefold": p, ch = f"{BASE}/benchmark/run_rarefold/{s}/canon/{s}_pred.pdb", "A"
+        elif model in P5PDB: p, ch = f"{BASE}/benchmark/run_{model}/{s}/canon/{P5PDB[model]}", "A"
         else:
             g = glob.glob(f"{BASE}/benchmark/run_boltz/{s}/canon/boltz_results_*/predictions/*/*_model_0.cif.p5.pdb")
             if not g: continue
@@ -58,7 +61,7 @@ for model in ("rarefold", "boltz"):
     for c in sorted({c for _, _, c in res.values()}):
         cv = [v for v, n, cc in res.values() if cc == c]
         if len(cv) >= 5: print(f"     {c:10} n={len(cv):3} median {np.median(cv):.2f}")
-com = sorted(set(out["rarefold"]) & set(out["boltz"]))
+com = sorted(set(out.get("rarefold", {})) & set(out.get("boltz", {})))
 if com:
     x = [out["rarefold"][s][0] for s in com]; y = [out["boltz"][s][0] for s in com]
     print(f"umumiy {len(com)} sayt: RareFold {np.median(x):.2f} vs Boltz {np.median(y):.2f} A")
