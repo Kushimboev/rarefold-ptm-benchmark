@@ -17,7 +17,7 @@ KIRISH DIZAYNI (RareFold bilan bir xil mantiq):
 
 Chiqish: benchmark/run_boltz/<site>/{mod,canon}/
 """
-import os, sys, json, subprocess, shutil, collections
+import os, time, sys, json, subprocess, shutil, collections
 
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 SITES, MSA = f"{BASE}/benchmark/sites2", f"{BASE}/benchmark/msa"
@@ -86,17 +86,21 @@ def build(site, h, kind, workdir):
     return p
 
 if __name__ == "__main__":
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 10
+    # `all` (2026-11-22): R16 dan o'tgan HAMMA 176 sayt (RareFold armi bilan bir xil to'plam).
+    ALL = len(sys.argv) > 1 and sys.argv[1] == "all"
+    n = 10**6 if ALL else (int(sys.argv[1]) if len(sys.argv) > 1 else 10)
     groups = json.load(open(f"{MSA}/groups2.json"))
     h_of = {s: h for h, ss in groups.items() for s in ss}
     OXC = {"CSO", "CSD", "OCS", "MHO"}
+    valid = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:]
+             if l.split("\t")[1] == "1"}
     cand = [s for s in sorted(os.listdir(SITES))
-            if s.split("_")[0] in OXC and h_of.get(s)
+            if (s in valid if ALL else s.split("_")[0] in OXC) and h_of.get(s)
             and os.path.exists(f"{MSA}/{h_of[s]}.a3m")]
     def clen(s): return len(read_fasta(f"{SITES}/{s}/{s}_X.fasta"))
     cand.sort(key=clen)
     pick = cand[:n]
-    print(f"Boltz-2 pilot: {len(pick)} sayt (oksidlanish sinfi, eng qisqalari)", flush=True)
+    print(f"Boltz-2: {len(pick)} sayt ({'R16 dan otgan hammasi' if ALL else 'oksidlanish sinfi, eng qisqalari'}, qisqasidan uzuniga)", flush=True)
     os.makedirs(OUT, exist_ok=True)
     FLAGS = ("--model boltz2 --use_potentials --no_kernels --diffusion_samples 1 "
              "--sampling_steps 200 --recycling_steps 3 --output_format mmcif --seed 42 --override")
@@ -111,8 +115,9 @@ if __name__ == "__main__":
             except Exception as e:
                 print(f"  XATO {s} {kind} (yaml): {e}", flush=True); bad += 1; continue
             cmd = ["conda", "run", "-n", ENV, "boltz", "predict", y, "--out_dir", wd] + FLAGS.split()
+            t0 = time.time()
             r = subprocess.run(cmd, capture_output=True, text=True)
-            if r.returncode == 0: print(f"  OK {s} {kind}", flush=True); ok += 1
+            if r.returncode == 0: print(f"  OK {s} {kind} L={clen(s)} {time.time()-t0:.0f}s", flush=True); ok += 1
             else:
                 print(f"  XATO {s} {kind}: {r.stderr.strip().splitlines()[-1][:160] if r.stderr.strip() else '?'}", flush=True)
                 bad += 1

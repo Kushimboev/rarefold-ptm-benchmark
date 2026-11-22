@@ -21,6 +21,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom_common as G
 
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+# Ishlatish: p5_analyse.py [rarefold|boltz]   (2026-11-22: Boltz-2 armi qo'shildi)
+MODEL = sys.argv[1] if len(sys.argv) > 1 else "rarefold"
+assert MODEL in ("rarefold", "boltz"), MODEL
 CIF = "/home/md/rarefold_db/cif"
 GATE_FLOOR = 0.5
 
@@ -111,6 +114,23 @@ def read_pdb_res(path, code, resnum=None, chain=None):
         k = next(iter(byres))
     return byres[k], float(np.mean(plres[k]))
 
+def boltz_cif_as_pdb(path):
+    """Boltz-2 mmCIF -> PDB ustunli satrlar (B-faktor = qoldiq plDDT x100, tekshirilgan:
+    CIF B-faktori plddt_*.npz x 100 ga teng). Raqam = label_seq_id = ketma-ketlik pozitsiyasi,
+    zanjir = A. Shunda read_pdb_res va bb_window RareFold bilan AYNAN bir xil kod bilan ishlaydi."""
+    out = f"{path}.p5.pdb"
+    if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(path): return out
+    with open(out, "w") as o:
+        for l in open(path):
+            if not l.startswith(("ATOM", "HETATM")): continue
+            p = l.split()
+            an, comp, seq, ch = p[3], p[5], int(p[6]), p[15]
+            x, y, z, b = float(p[10]), float(p[11]), float(p[12]), float(p[17])
+            nm = an if len(an) == 4 else " " + an
+            o.write(f"ATOM  {int(p[1])%100000:5d} {nm:<4} {comp:>3} {ch[0]}{seq:4d}    "
+                    f"{x:8.3f}{y:8.3f}{z:8.3f}{1.0:6.2f}{b:6.2f}\n")
+    return out
+
 def read_cif_res(path, code):
     at, idx = {}, None
     for l in open(path):
@@ -172,10 +192,18 @@ def bb_window(pred_path, pdb, chain, seq_id, win=5):
     return float(np.sqrt(((Ac @ R - Bc) ** 2).sum(1).mean())), len(A) // 3
 
 rows = []
-for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
+RUN = "run_rarefold" if MODEL == "rarefold" else "run_boltz"
+MOD_CHAIN = "B" if MODEL == "rarefold" else "A"   # RareFold NCAA ni B zanjiriga yozadi; Boltz hammasini A da
+for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
     s = os.path.basename(d.rstrip("/"))
     if verify.get(s) != "1": continue
-    pm, pc = f"{d}mod/{s}_pred.pdb", f"{d}canon/{s}_pred.pdb"
+    if MODEL == "rarefold":
+        pm, pc = f"{d}mod/{s}_pred.pdb", f"{d}canon/{s}_pred.pdb"
+    else:
+        cm = glob.glob(f"{d}mod/boltz_results_*/predictions/*/*_model_0.cif")
+        cc = glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")
+        if not (cm and cc): continue
+        pm, pc = boltz_cif_as_pdb(cm[0]), boltz_cif_as_pdb(cc[0])
     if not (os.path.exists(pm) and os.path.exists(pc)): continue
     code = s.split("_")[0]; m = meta.get(s)
     if not m: continue
@@ -191,7 +219,7 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
         tgt_pos = next(i for i, (a, b) in enumerate(zip(X, CX)) if a != b) + 1
     except Exception:
         rows.append(dict(site=s, code=code, status="nishon pozitsiyasi aniqlanmadi")); continue
-    pred, pl_mod = read_pdb_res(pm, code, tgt_pos, "B")
+    pred, pl_mod = read_pdb_res(pm, code, tgt_pos, MOD_CHAIN)
     if not pred or not L_exp: rows.append(dict(site=s, code=code, status="bashoratda qoldiq yo'q")); continue
     L_pred = G.local_sc(pred)
     if not L_pred: rows.append(dict(site=s, code=code, status="ramka yo'q")); continue
@@ -242,7 +270,7 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
 cols = ("site code status group chem buried chain_len leak rmsd_added rmsd_parent rmsd_all "
         "n_added_exp n_added_pred complete mod_vs_canon_parent plddt_mod plddt_canon dplddt "
         "floor_added oracle_added modal_added skill bb_window bb_gate").split()
-with open(f"{BASE}/benchmark/results_rarefold.tsv", "w") as o:
+with open(f"{BASE}/benchmark/results_{MODEL}.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
 ok = [r for r in rows if r["status"] == "OK"]

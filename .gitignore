@@ -17,3 +17,4 @@ adabiyot/*.pdf
 .*.bak
 *.pyc
 __pycache__/
+*.p5.pdb

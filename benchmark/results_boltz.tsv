@@ -1,0 +1,27 @@
+site	code	status	group	chem	buried	chain_len	leak	rmsd_added	rmsd_parent	rmsd_all	n_added_exp	n_added_pred	complete	mod_vs_canon_parent	plddt_mod	plddt_canon	dplddt	floor_added	oracle_added	modal_added	skill	bb_window	bb_gate
+CSD_9n2w_A_119	CSD	OK	oksid Cys/Met	oxidation	1	237	clean	1.191	0.304	0.869	2	2	1	0.369	96.6	95.8	-0.8	0.277	0.535	2.715	0.699	0.103	1
+CSD_9qcy_A_255	CSD	OK	oksid Cys/Met	oxidation	1	373	clean	0.242	0.206	0.225	2	2	1	0.104	98.6	98.6	-0.0	0.277	0.535	2.715	1.134	0.194	1
+CSD_9rgu_D_225	CSD	OK	oksid Cys/Met	oxidation	1	290	clean	2.463	1.751	2.137	2	2	1	0.235	98.0	98.6	0.5	0.277	0.535	2.715	0.116	0.097	1
+CSD_9uu9_A_174	CSD	OK	oksid Cys/Met	oxidation	1	402	clean	1.006	0.851	0.932	2	2	1	0.561	93.7	95.6	1.9	0.277	0.535	2.715	0.784	0.26	1
+CSO_28ub_A_7	CSO	OK	oksid Cys/Met	oxidation	0	200	clean	0.465	0.135	0.29	1	1	1	0.081	90.5	90.9	0.4	0.319	0.406	4.165	0.984	0.116	1
+CSO_28ub_A_84	CSO	OK	oksid Cys/Met	oxidation	0	200	clean	1.526	0.123	0.887	1	1	1		90.0			0.319	0.406	4.165	0.702	0.643	1
+CSO_44nr_A_107	CSO	OK	oksid Cys/Met	oxidation	1	233	clean	4.365	2.122	3.058	1	1	1	2.099	90.8	86.7	-4.0	0.319	0.406	4.165	-0.053	0.12	1
+CSO_9gx9_A_175	CSO	eksperimental qoldiq topilmadi																					
+CSO_9nm5_A_53	CSO	OK	oksid Cys/Met	oxidation	0	373	clean	2.88	1.803	2.221	1	1	1	1.803	94.2	97.4	3.2	0.319	0.406	4.165	0.342	0.269	1
+CSO_9ou1_A_285	CSO	OK	oksid Cys/Met	oxidation	1	327	clean	2.164	1.366	1.675	1	1	1	1.372	92.2	89.7	-2.6	0.319	0.406	4.165	0.532	0.403	1
+CSO_9q8g_A_11	CSO	OK	oksid Cys/Met	oxidation	0	213	clean	2.092	0.274	1.228	1	1	1	0.069	97.0	96.8	-0.2	0.319	0.406	4.165	0.551	0.214	1
+CSO_9qcz_A_255	CSO	OK	oksid Cys/Met	oxidation	1	373	clean	0.384	0.128	0.245	1	1	1	0.097	98.6	98.3	-0.2	0.319	0.406	4.165	1.006	0.268	1
+CSO_9rgs_A_225	CSO	OK	oksid Cys/Met	oxidation	1	290	clean	1.527	1.659	1.616	1	1	1		98.3			0.319	0.406	4.165	0.702	0.128	1
+CSO_9rgs_A_62	CSO	OK	oksid Cys/Met	oxidation	1	290	clean	0.992	0.188	0.593	1	1	1	0.343	86.2	84.9	-1.4	0.319	0.406	4.165	0.844	0.242	1
+CSO_9s60_A_29	CSO	OK	oksid Cys/Met	oxidation	1	254	clean	0.982	0.339	0.631	1	1	1	0.144	97.9	98.5	0.6	0.319	0.406	4.165	0.847	0.127	1
+CSO_9syl_A_249	CSO	OK	oksid Cys/Met	oxidation	0	348	clean	2.215	1.817	1.959	1	1	1		92.1			0.319	0.406	4.165	0.519	0.251	1
+CSO_9syl_A_81	CSO	OK	oksid Cys/Met	oxidation	0	348	clean	4.761	2.144	3.259	1	1	1	1.985	81.1	75.4	-5.7	0.319	0.406	4.165	-0.159	0.799	1
+CSO_9szn_A_108	CSO	OK	oksid Cys/Met	oxidation	1	353	clean	2.271	0.117	1.315	1	1	1		95.2			0.319	0.406	4.165	0.504	0.149	1
+CSO_9szn_A_127	CSO	OK	oksid Cys/Met	oxidation	1	353	clean	1.399	0.391	0.868	1	1	1		92.6			0.319	0.406	4.165	0.736	0.823	1
+CSO_9szn_A_16	CSO	OK	oksid Cys/Met	oxidation	1	353	clean	2.7	1.946	2.226	1	1	1	2.012	87.0	67.8	-19.2	0.319	0.406	4.165	0.39	1.255	0
+CSO_9szn_A_271	CSO	OK	oksid Cys/Met	oxidation	1	353	clean	2.483	0.473	1.485	1	1	1		98.0			0.319	0.406	4.165	0.447	0.187	1
+CSO_9ygw_A_109	CSO	eksperimental qoldiq topilmadi																					
+CSO_9zqv_A_93	CSO	OK	oksid Cys/Met	oxidation	1	270	clean	1.32	0.201	0.779	1	1	1	0.221	96.9	93.2	-3.6	0.319	0.406	4.165	0.757	0.105	1
+MHO_9iux_A_62	MHO	OK	oksid Cys/Met	oxidation	1	141	clean	3.669	2.783	2.981	1	1	1	2.924	83.6	83.5	-0.0	0.302	None	None		0.192	1
+MHO_9ubf_A_67	MHO	OK	oksid Cys/Met	oxidation	0	139	clean	2.902	0.229	1.314	1	1	1	0.466	96.2	97.3	1.0	0.302	None	None		0.107	1
+OCS_9ubf_A_46	OCS	OK	oksid Cys/Met	oxidation	1	139	clean	1.637	0.065	1.159	3	2	0	0.229	97.9	98.3	0.3	0.315	0.404	0.654	-3.932	0.176	1
