@@ -19,7 +19,7 @@ Chiqish: benchmark/run_boltz/<site>/{mod,canon}/
 """
 import os, time, sys, json, subprocess, shutil, collections
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 SITES, MSA = f"{BASE}/benchmark/sites2", f"{BASE}/benchmark/msa"
 OUT = f"{BASE}/benchmark/run_boltz"
 ENV = "boltz2"

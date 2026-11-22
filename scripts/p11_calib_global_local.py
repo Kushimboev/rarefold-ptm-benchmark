@@ -5,7 +5,7 @@
   G18 : G, faqat R18 dan o'tgan saytlar
   L   : lokal ramka + R18 (results_<model>.tsv dagi rmsd_added; R3 bilan bir xil)
 Ishlatish: p11_calib_global_local.py [rarefold] [boltz] -> benchmark/calib_global_local.tsv + jadval"""
-import sys, csv, glob, gzip, collections
+import sys, os, csv, glob, gzip, collections
 import numpy as np
 from scipy.stats import spearmanr
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
@@ -52,6 +52,9 @@ for model in (sys.argv[1:] or ["rarefold", "boltz"]):
         CX = "".join(l.strip() for l in open(f"{BASE}/benchmark/sites2/{s}/{s}_canonX.fasta") if l[0] != ">")
         tp = next(i for i, (a, b) in enumerate(zip(X, CX)) if a != b) + 1
         if model == "rarefold": pf, tch = f"{BASE}/benchmark/run_rarefold/{s}/mod/{s}_pred.pdb", "B"
+        elif model in ("chai", "af3"):
+            pf, tch = f"{BASE}/benchmark/run_{model}/{s}/mod/" + {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}[model], "A"
+            if not os.path.exists(pf): continue
         else:
             g = glob.glob(f"{BASE}/benchmark/run_boltz/{s}/mod/boltz_results_*/predictions/*/*_model_0.cif.p5.pdb")
             if not g: continue

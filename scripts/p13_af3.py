@@ -8,7 +8,7 @@ Ishlatish:  python p13_af3.py prep [pilot N]   -> benchmark/run_af3/_in/*.json
             (AF3 venv) run_alphafold.py --input_dir ... (chain skriptida)
             chai1-env python p13_af3.py collect  -> <site>/<kind>/model.cif + .p5.pdb (B = qoldiq o'rtacha pLDDT)"""
 import os, sys, json, glob, shutil
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 OUT = f"{BASE}/benchmark/run_af3"; IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
