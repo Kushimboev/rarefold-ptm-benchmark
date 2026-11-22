@@ -9,7 +9,7 @@ Chiqish: benchmark/run_chai/<site>/<kind>/pred.model_idx_0.cif (+ .p5.pdb: zanji
 B = plDDT 0-100 — p5_analyse bir xil o'quvchi bilan o'qiydi).
 Ishlatish: p9_chai.py prep|run [pilot N | oxidation]"""
 import os, sys, json, glob, csv, hashlib
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 OUT = f"{BASE}/benchmark/run_chai"; MSAD = f"{OUT}/_msa_pqt"
@@ -24,6 +24,7 @@ def chai_seq(site, kind):
     use = dict(mods if kind == "mod" else [(p, c) for p, c in mods if p != tgt])
     return canon, "".join(f"({use[i+1]})" if (i + 1) in use else a for i, a in enumerate(canon))
 def pick(argv):
+    if argv and argv[0] == "sites": return argv[1:]          # aniq saytlar (masalan 9qxq qayta urinishi)
     if len(argv) > 1 and argv[0] == "pilot":
         # 5 saytlik pilot: har kodni qamrab olish uchun (CSO, CSD, OCS, MHO), qisqasidan
         out, seen = [], set()
@@ -77,6 +78,11 @@ elif cmd == "run":
                                         f"{a.pos.x:8.3f}{a.pos.y:8.3f}{a.pos.z:8.3f}{1.0:6.2f}{b:6.2f}\n")
                 print(f"  OK {s} {k} L={len(canon)} {time.time()-t0:.0f}s", flush=True)
             except Exception as e:
+                import traceback
                 print(f"  XATO {s} {k}: {type(e).__name__}: {str(e)[:200]}", flush=True)
+                tb = traceback.format_exc().strip().splitlines()
+                print("  XATO_TAIL: " + " | ".join(tb[-6:])[-1500:], flush=True)   # to'liq sabab (OOM yoki boshqa) — oxirgi qatorlar
+                if torch.cuda.is_available():
+                    print(f"  GPU peak {torch.cuda.max_memory_allocated()/2**30:.1f} GiB / {torch.cuda.get_device_properties(0).total_memory/2**30:.1f} GiB", flush=True)
             torch.cuda.empty_cache()
     print("CHAI_RUN_DONE", flush=True)
