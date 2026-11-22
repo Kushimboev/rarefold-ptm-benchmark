@@ -234,12 +234,15 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
     # canon: nishon kanonik ota-qoldiq sifatida A zanjirida
     parent = G.PARENT.get(code, "")
     cres, pl_can = read_pdb_res(pc, parent, tgt_pos, "A")
-    r_modcan = ""
+    r_modcan = r_canpar = ""
     if cres:
         L_can = G.local_sc(cres)
         if L_can:
             v, _ = G.sym_rmsd(L_pred, L_can, parent, par_e)
             r_modcan = v if v is not None else ""
+            # tashqi taqriz #5 savol 2: PTM siz (canon) bashoratning ota atomlari eksperimentga nisbatan
+            v, _ = G.sym_rmsd(L_can, L_exp, parent, par_e)
+            r_canpar = v if v is not None else ""
 
     # R18: backbone darvozasi (nishon atrofida, canon bashorati bo'yicha — u butun zanjirni beradi)
     bbw, nwin = bb_window(pc, m["pdb"], m["chain"], int(m["res_num"]))
@@ -261,6 +264,7 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
                      n_added_exp=n_add_exp, n_added_pred=n_add_pred,
                      complete=int(n_add_pred == n_add_exp and n_add_exp > 0),
                      mod_vs_canon_parent=r_modcan,
+                     rmsd_canon_parent=r_canpar,
                      plddt_mod=(round(pl_mod, 1) if pl_mod else ""),
                      plddt_canon=(round(pl_can, 1) if pl_can else ""),
                      dplddt=(round(pl_can - pl_mod, 1) if (pl_mod and pl_can) else ""),
@@ -269,7 +273,7 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
 
 cols = ("site code status group chem buried chain_len leak rmsd_added rmsd_parent rmsd_all "
         "n_added_exp n_added_pred complete mod_vs_canon_parent plddt_mod plddt_canon dplddt "
-        "floor_added oracle_added modal_added skill bb_window bb_gate").split()
+        "floor_added oracle_added modal_added skill bb_window bb_gate rmsd_canon_parent").split()
 with open(f"{BASE}/benchmark/results_{MODEL}.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
