@@ -18,3 +18,6 @@ adabiyot/*.pdf
 *.pyc
 __pycache__/
 *.p5.pdb
+
+# Maqola PDF lari (mualliflik huquqi) — faqat Drive da
+literature/pdfs/
