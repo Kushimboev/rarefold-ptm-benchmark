@@ -119,12 +119,12 @@ def boltz_cif_as_pdb(path):
     CIF B-faktori plddt_*.npz x 100 ga teng). Raqam = label_seq_id = ketma-ketlik pozitsiyasi,
     zanjir = A. Shunda read_pdb_res va bb_window RareFold bilan AYNAN bir xil kod bilan ishlaydi."""
     out = f"{path}.p5.pdb"
-    if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(path): return out
+    if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(path) and os.path.getmtime(out) > 1795392000: return out   # 2026-11-23 qo'shtirnoq tuzatishidan oldingilar qayta yoziladi
     with open(out, "w") as o:
         for l in open(path):
             if not l.startswith(("ATOM", "HETATM")): continue
             p = l.split()
-            an, comp, seq, ch = p[3], p[5], int(p[6]), p[15]
+            an, comp, seq, ch = p[3].strip('"'), p[5], int(p[6]), p[15]   # ⚠ mmCIF da tutuqli nomlar qo'shtirnoqda: "C2'" (2026-11-23 da topildi: LLP ning C2'/C4'/C5' "yo'q" chiqardi)
             x, y, z, b = float(p[10]), float(p[11]), float(p[12]), float(p[17])
             nm = an if len(an) == 4 else " " + an
             o.write(f"ATOM  {int(p[1])%100000:5d} {nm:<4} {comp:>3} {ch[0]}{seq:4d}    "
