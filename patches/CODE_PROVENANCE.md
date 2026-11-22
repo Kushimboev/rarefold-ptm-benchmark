@@ -26,3 +26,22 @@ files were copied to 3090_Dominator and their sha256 verified on arrival.
 
 ## Inference settings
 `num_recycles = 3`, MSA from the ColabFold MMseqs2 server (`mode=env`), fetched 2026-11-21.
+
+## Per-box verification of predict_sc.py (added 2026-11-22)
+
+Three of four boxes silently ran the unpatched file because the patch was applied by hand on
+one machine and the others received an rsync of the unpatched source. Every box's hash is now
+recorded, and must be re-checked after any redistribution of the code.
+
+| box | sha256 of src/predict_sc.py | patched |
+|---|---|---|
+| 4090 (source) | `57cd67ac584ef017…` | yes |
+| 3090_Dominator | `57cd67ac584ef017…` | yes |
+| 4070Ti_1 | `afe6d167d449cf7d…` | yes |
+| 4080super | `afe6d167d449cf7d…` | yes |
+| 4070Ti_2 | `afe6d167d449cf7d…` | yes |
+
+**Why two hashes:** the functional change is byte-identical on every box - `int_protein_seq[mi]`
+on line 157. Only the trailing comment differs, because the 3090 was patched first with a longer
+note and the other three later with a shorter one. Verified by reading the line on each box; the
+grep column above is the authoritative check, not the hash.
