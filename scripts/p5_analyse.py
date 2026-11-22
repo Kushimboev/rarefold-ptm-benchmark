@@ -146,6 +146,31 @@ def exp_lookup(pdb, chain, seq_id, code, auth_chain=None):
         if res and comp == code: return res
     return None
 
+def bb_window(pred_path, pdb, chain, seq_id, win=5):
+    """R18: nishon atrofidagi ±win qoldiqli backbone oynasi uchun bashorat↔eksperiment RMSD.
+    Bashoratda qoldiqlar ketma-ketlik pozitsiyasi bilan raqamlanadi (A va B zanjirlarida),
+    eksperimentda esa label_seq_id. Ikkisi bir xil indeks."""
+    P = collections.defaultdict(dict)
+    for l in open(pred_path):
+        if not l.startswith(("ATOM", "HETATM")): continue
+        an = l[12:16].strip()
+        if an not in ("N", "CA", "C"): continue
+        P[int(l[22:26])][an] = np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])])
+    A, B = [], []
+    for off in range(-win, win + 1):
+        i = seq_id + off
+        pr = P.get(i)
+        ex, _ = exp_res(pdb, chain, i)
+        if not pr or not ex: continue
+        for nm in ("N", "CA", "C"):
+            if nm in pr and nm in ex: A.append(pr[nm]); B.append(ex[nm])
+    if len(A) < 9: return None, 0
+    A, B = np.array(A), np.array(B)
+    Ac, Bc = A - A.mean(0), B - B.mean(0)
+    V, S, W = np.linalg.svd(Ac.T @ Bc)
+    R = V @ np.diag([1, 1, np.sign(np.linalg.det(V @ W))]) @ W
+    return float(np.sqrt(((Ac @ R - Bc) ** 2).sum(1).mean())), len(A) // 3
+
 rows = []
 for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
     s = os.path.basename(d.rstrip("/"))
@@ -188,6 +213,13 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
             v, _ = G.sym_rmsd(L_pred, L_can, parent, par_e)
             r_modcan = v if v is not None else ""
 
+    # R18: backbone darvozasi (nishon atrofida, canon bashorati bo'yicha — u butun zanjirni beradi)
+    bbw, nwin = bb_window(pc, m["pdb"], m["chain"], int(m["res_num"]))
+    if bbw is None:
+        bbw2, _ = bb_window(pm, m["pdb"], m["chain"], int(m["res_num"]))
+        bbw = bbw2
+    gate = int(bbw is not None and bbw <= 1.0)
+
     fa, fp = FLOOR_A.get(code), FLOOR_P.get(code)
     mo, orc = MODAL_A.get(code), ORACLE_A.get(code)
     S = ""
@@ -204,11 +236,12 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/run_rarefold/*/")):
                      plddt_mod=(round(pl_mod, 1) if pl_mod else ""),
                      plddt_canon=(round(pl_can, 1) if pl_can else ""),
                      dplddt=(round(pl_can - pl_mod, 1) if (pl_mod and pl_can) else ""),
-                     floor_added=fa, oracle_added=orc, modal_added=mo, skill=S))
+                     floor_added=fa, oracle_added=orc, modal_added=mo, skill=S,
+                     bb_window=(round(bbw, 3) if bbw is not None else ""), bb_gate=gate))
 
 cols = ("site code status group chem buried chain_len leak rmsd_added rmsd_parent rmsd_all "
         "n_added_exp n_added_pred complete mod_vs_canon_parent plddt_mod plddt_canon dplddt "
-        "floor_added oracle_added modal_added skill").split()
+        "floor_added oracle_added modal_added skill bb_window bb_gate").split()
 with open(f"{BASE}/benchmark/results_rarefold.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
