@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""R27 — AlphaFold 3 (v3.0.5) armi. Chai-1 (R22) bilan AYNAN bir xil paritet:
+  35 clean oksidlanish sayti (p9_chai.SITES), mod + canon; ketma-ketlik kanonik, modifikatsiyalar `ptmType` (CCD) bilan;
+  MSA: RareFold/Boltz/Chai ishlatgan o'sha ColabFold a3m (`unpairedMsa`, query kanonik), `pairedMsa` bo'sh, `templates` bo'sh;
+  seed 42, 1 diffuziya namunasi; `--norun_data_pipeline` (MSA qidiruvi yo'q). Monomer.
+Vaznlar: /home/md/rarefold_db/af3_params (LOYIHADAN TASHQARIDA; tarqatilmaydi). Natijalar: AF3 Output Terms of Use.
+Ishlatish:  python p13_af3.py prep [pilot N]   -> benchmark/run_af3/_in/*.json
+            (AF3 venv) run_alphafold.py --input_dir ... (chain skriptida)
+            chai1-env python p13_af3.py collect  -> <site>/<kind>/model.cif + .p5.pdb (B = qoldiq o'rtacha pLDDT)"""
+import os, sys, json, glob, shutil
+BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+sys.path.insert(0, f"{BASE}/scripts")
+import p4_boltz_pilot as P
+OUT = f"{BASE}/benchmark/run_af3"; IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
+def sites_and_seq():
+    src = open(f"{BASE}/scripts/p9_chai.py").read().split("def done(")[0].split("cmd, sel")[0]
+    g = {}; exec(src, g); return g
+G = sites_and_seq(); SITES, h_of, pick = G["SITES"], G["h_of"], G["pick"]
+def build(site, kind):
+    canon, mods = P.parse_ncaa(P.read_fasta(f"{P.SITES}/{site}/{site}.fasta"))
+    code = site.split("_")[0]; tgt = next(p for p, c in mods if c == code)
+    use = mods if kind == "mod" else [(p, c) for p, c in mods if p != tgt]
+    tmp = f"{IN}/{site}_{kind}.a3m"; P.write_a3m(f"{P.MSA}/{h_of[site]}.a3m", tmp, canon)
+    a3m = open(tmp).read(); os.remove(tmp)
+    if not a3m.startswith(">"): a3m = ">query\n" + a3m
+    return {"name": f"{site}_{kind}", "modelSeeds": [42], "dialect": "alphafold3", "version": 2,
+            "sequences": [{"protein": {"id": "A", "sequence": canon,
+                                       "modifications": [{"ptmType": c, "ptmPosition": p} for p, c in use],
+                                       "unpairedMsa": a3m, "pairedMsa": "", "templates": []}}]}
+def done(s, k): return os.path.exists(f"{OUT}/{s}/{k}/model.cif.p5.pdb")
+cmd = sys.argv[1]; sel = pick(sys.argv[2:]) if len(sys.argv) > 2 else SITES
+if cmd == "prep":
+    os.makedirs(IN, exist_ok=True)
+    for f in glob.glob(f"{IN}/*.json"): os.remove(f)
+    n = 0
+    for s in sel:
+        for k in ("mod", "canon"):
+            if done(s, k): continue
+            json.dump(build(s, k), open(f"{IN}/{s}_{k}.json", "w")); n += 1
+    print(f"prep: {n} json -> {IN}")
+elif cmd == "collect":
+    import gemmi, numpy as np
+    n = 0
+    for d in glob.glob(f"{RAW}/*/"):
+        name = os.path.basename(d.rstrip("/")); cif = glob.glob(f"{d}{name}_model.cif")
+        if not cif: continue
+        s, k = name.rsplit("_", 1); wd = f"{OUT}/{s}/{k}"
+        if done(s, k): continue
+        os.makedirs(wd, exist_ok=True)
+        for f in glob.glob(f"{d}{name}_*"):
+            if os.path.isfile(f): shutil.copy(f, wd)
+        shutil.copy(cif[0], f"{wd}/model.cif")
+        st = gemmi.read_structure(f"{wd}/model.cif"); st.setup_entities()
+        with open(f"{wd}/model.cif.p5.pdb", "w") as o:
+            i = 0
+            for ch in st[0]:
+                for r in ch:
+                    b = float(np.mean([a.b_iso for a in r]))     # AF3: B = atom pLDDT (0-100) -> qoldiq o'rtachasi
+                    for a in r:
+                        if a.element.name in ("H", "D"): continue
+                        i += 1; nm = a.name if len(a.name) == 4 else " " + a.name
+                        o.write(f"ATOM  {i%100000:5d} {nm:<4} {r.name:>3} A{r.label_seq:4d}    "
+                                f"{a.pos.x:8.3f}{a.pos.y:8.3f}{a.pos.z:8.3f}{1.0:6.2f}{b:6.2f}\n")
+        n += 1
+    print(f"collect: {n}; tayyor {sum(done(s,k) for s in SITES for k in ('mod','canon'))}/{2*len(SITES)}")
