@@ -1,0 +1,14 @@
+model	class	catastrophic_n	clash_n	clash_pct
+rarefold	adduct	12	8	67
+rarefold	methyl	57	12	21
+rarefold	other	18	18	100
+rarefold	oxidation	24	6	25
+rarefold	persulfide	2	1	50
+rarefold	phospho	2	2	100
+boltz	adduct	7	2	29
+boltz	methyl	38	1	3
+boltz	other	20	19	95
+boltz	oxidation	16	0	0
+boltz	phospho	1	0	0
+chai	oxidation	13	1	8
+af3	oxidation	10	0	0
