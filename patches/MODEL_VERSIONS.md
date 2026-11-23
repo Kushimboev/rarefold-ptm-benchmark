@@ -10,3 +10,10 @@ Rule (Shavkat, 2026-11-22): every model is run at its **latest official release*
 
 All cutoffs precede the hold-out release date (2025-07-01).
 Newer *different* models (e.g. Protenix-v1) are out of scope by the four-predictor limit (REJA R27).
+
+**Inference settings (identical across models):** one diffusion sample, seed 42, no templates, the same ColabFold MSA (`env` mode),
+monomer input. Boltz-2: `--diffusion_samples 1 --sampling_steps 200 --recycling_steps 3 --use_potentials`; Chai-1: `num_diffn_samples=1,
+num_diffn_timesteps=200, num_trunk_recycles=3, low_memory=True, use_esm_embeddings=True`; AF3: `--num_diffusion_samples=1
+--norun_data_pipeline` (modelSeeds [42]); RareFold: `num_recycles=3`. Sensitivity (R20): Boltz-2 with 5 samples moves the oxidation
+median by −0.297 Å (pre-registered threshold 0.30 Å) — reported in the main table footnote.
+
