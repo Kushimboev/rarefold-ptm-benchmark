@@ -8,10 +8,8 @@ from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 P5 = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
-def mod_path(model, s):
-    if model == "rarefold": return f"{BASE}/benchmark/run_rarefold/{s}/mod/{s}_pred.pdb"
-    if model in P5: return f"{BASE}/benchmark/run_{model}/{s}/mod/{P5[model]}"
-    return glob.glob(f"{BASE}/benchmark/run_boltz/{s}/mod/boltz_results_*/predictions/*/*_model_0.cif.p5.pdb")[0]
+sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS   # R29: asosiy (5 namuna, o'z ranjiri) bashorat
+def mod_path(model, s): return MS.mod_pred(model, s)[0]
 def read_pdb(path):
     R = collections.defaultdict(dict); nm = {}; B = collections.defaultdict(list)
     for l in open(path):

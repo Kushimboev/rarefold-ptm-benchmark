@@ -7,8 +7,9 @@ from matplotlib.lines import Line2D
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e87ba4"}
 NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
+import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS   # R29: 5 namuna
 def val(m, s):
-    for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t"):
+    for r in MS.results_rows(m):
         if r["site"] == s: return float(r["rmsd_added"]), float(r["plddt_mod"])
 fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.2, 3.9), gridspec_kw=dict(width_ratios=[1.25, 1]))
 ax.imshow(mpimg.imread(f"{BASE}/paper/figures/anatomy/CSO_9szn_A_271.png")); ax.axis("off")
