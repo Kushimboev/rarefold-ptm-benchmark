@@ -6,13 +6,13 @@ R5	2026-11-21	Experimental shift of parent atoms upon modification must exceed 1
 R5b	2026-11-21	Experimental pairs compared only if the ±5-residue backbone window agrees within 0.5 Å	Applied; removed a 3.24 Å phospho artefact
 R6	2026-11-21	RMSD split into parent and added atoms; added atoms decide	Applied
 R6a–e	2026-11-22	Local residue frame with symmetry correction; separate floors for parent and added atoms; R6d: parent atoms mod vs canon < 0.25 Å → modification does not perturb parent prediction	Applied; R6d met by Boltz-2 (0.23) and AlphaFold 3 (0.22), not by RareFold (0.49) or Chai-1 (0.39)
-R6 ladder	2026-11-22	R6a ≤ 1.5×floor (0.45 Å); R6b-strong 0.45–0.82 Å and S ≥ 0.85; R6b-weak 0.82 Å to modal − 0.3 Å; R6c ≥ modal − 0.3 Å	{R6}
-R3a	2026-11-22	Within-code Spearman ρ(pLDDT, added-atom RMSD); |ρ| < 0.30 or p ≥ 0.05 → pLDDT does not resolve error; pooling codes forbidden	{R3a}
+R6 ladder	2026-11-22	R6a ≤ 1.5×floor (0.45 Å); R6b-strong 0.45–0.82 Å and S ≥ 0.85; R6b-weak 0.82 Å to modal − 0.3 Å; R6c ≥ modal − 0.3 Å	Oxidised Cys/Met: all four models R6b-weak (RareFold 2.77, Boltz-2 1.51, Chai-1 1.34, AlphaFold 3 1.19 Å; five samples)
+R3a	2026-11-22	Within-code Spearman ρ(pLDDT, added-atom RMSD); |ρ| < 0.30 or p ≥ 0.05 → pLDDT does not resolve error; pooling codes forbidden	Within CSO only AlphaFold 3 resolves error (ρ = −0.43, p = 0.04); Boltz-2 −0.35 (p 0.09), Chai-1 −0.36 (p 0.08), RareFold −0.16 (p 0.47)
 R3b	2026-11-22	Median ΔpLDDT (canon − mod) > 15 at correctly placed sites → token penalty	Not met (median 0.3–2.9) → no token penalty
 R7/R12	2026-11-22	Report length strata (≤ 256, 257–600, > 600) without filtering; compare length within one code	Reported (Table S9)
 R8	2026-11-22	Leakage per site: clean / seen / unknown (modification at the same UniProt site before cutoff); unknown excluded	All targets clean
 R9	2026-11-22	Statistics at unique UniProt-site level	Applied (cluster-robust tests and bootstrap)
-R10	2026-11-22	Burial (RSA < 20 %) strata mandatory; main claim on buried sites	{R10}
+R10	2026-11-22	Burial (RSA < 20 %) strata mandatory; main claim on buried sites	Buried oxidation sites: RareFold 2.55, Boltz-2 1.39, Chai-1 1.43, AlphaFold 3 1.30 Å — all R6b-weak; exposed sites reported separately (Table S9)
 R11	2026-11-22	Results by chemical class; main biological claim only for oxidation (CSO, CSD, OCS, MHO)	Applied
 R13	2026-11-22	No claim that PTMs never move parent atoms; restricted to ordered, high-resolution, backbone-matched pairs	Applied in wording
 R14	2026-11-22	Burial vs floor spread: ρ ≥ 0.50, p < 0.01 across codes, confirmed within one code	Across codes ρ = 0.59 (p = 0.006); within-code control failed → no causal claim
@@ -23,11 +23,12 @@ R18	2026-11-22	Side chains evaluated only where the ±5-residue predicted backbo
 R19	2026-11-22	Report GPU memory requirements	Reported (Section 3.6)
 R20	2026-11-22	Boltz-2 five vs one diffusion sample: |Δ median| ≥ 0.30 Å → five-sample result enters the main table	Δ = −0.47 Å after R17 → five samples (first computed as −0.30 Å before R17 was applied)
 R21	2026-11-22	Memorisation: ≥ 20 tier-3-seen sites; Δ ≥ 0.50 Å and p < 0.05 → memorisation effect	n = 17 < 20 → no verdict; descriptive only
-R22	2026-11-22	Chai-1: neighbours ≤ 0.50 Å and added atoms > 0.82 Å → class problem; catastrophic errors at pLDDT ≥ 70 in ≥ 50 % → silent overconfidence	{R22}
+R22	2026-11-22	Chai-1: neighbours ≤ 0.50 Å and added atoms > 0.82 Å → class problem; catastrophic errors at pLDDT ≥ 70 in ≥ 50 % → silent overconfidence	Neighbours 0.25 Å, added atoms 1.34 Å → PTM-specific gap (class problem); 100 % of catastrophic placements at pLDDT ≥ 70 → silent overconfidence
 R23	2026-11-22	ρ_global ≤ −0.30 and |ρ_local| < 0.30 and |ρ_global,gated| < 0.30 → global calibration reflects fold errors	No verdict for any model (gated global ρ ≤ −0.30 or global ρ > −0.30); described in Table S4
-R24	2026-11-22	Lattice-contact vs contact-free sites: Δ ≥ 0.50 Å and p < 0.05 → crystal environment contributes; R24b: rung unchanged without any-contact sites	{R24}
+R24	2026-11-22	Lattice-contact vs contact-free sites: Δ ≥ 0.50 Å and p < 0.05 → crystal environment contributes; R24b: rung unchanged without any-contact sites	Lattice contacts do not explain error (RareFold, Boltz-2; too few contact sites for Chai-1, AlphaFold 3); R24b: rung unchanged for all four
 R25	2026-11-22	Floor different/same crystal form ratio ≥ 1.5 and p < 0.05 → crystal environment raises the floor	Oxidation 1.35 → insensitive; methyl/acetyl 3.64 → raises; all 1.76
-R26	2026-11-22	AUROC upper CI < 0.70 → pLDDT does not discriminate catastrophic errors (cluster bootstrap)	{R26}
-R27	2026-11-22	AlphaFold 3 under the same thresholds as R22	{R27}
-R28	2026-11-23	Clash (< 2.2 Å) fraction among catastrophic placements: < 10 % → wrong rotamer selection; ≥ 25 % → physically invalid	{R28}
+R26	2026-11-22	AUROC upper CI < 0.70 → pLDDT does not discriminate catastrophic errors (cluster bootstrap)	No verdict for any model (PTM AUROC upper CI ≥ 0.70)
+R27	2026-11-22	AlphaFold 3 under the same thresholds as R22	Neighbours 0.23 Å, added atoms 1.19 Å → PTM-specific gap; 90 % of catastrophic placements at pLDDT ≥ 70 → silent overconfidence
+R28	2026-11-23	Clash (< 2.2 Å) fraction among catastrophic placements: < 10 % → wrong rotamer selection; ≥ 25 % → physically invalid	Boltz-2 0/13 and AlphaFold 3 0/10 clash → wrong rotamer selection; Chai-1 1/10 (10 %) → no verdict; RareFold 6/24 (25 %) → physically invalid
 R29	2026-11-23	Five diffusion samples for Boltz-2, Chai-1 and AlphaFold 3 (top-ranked by each model's own score); neighbour and canonical-calibration controls in the same prediction	Applied (main results); one-sample results in Tables S7–S8
+R30	2026-11-23	Chai-1, AlphaFold 3 (five samples) and Boltz-2 (five samples) on the remaining 139 sites; generality verdict across chemical classes (R30a)	Pending (running)
