@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Zenodo ma'lumot paketi: release/RareFold_PTM_data_v1/ (+ .tar.xz).
+Kiradi: hold-out/seen ro'yxatlari, kirishlar (FASTA/YAML/JSON), ColabFold MSA, 4 model bashoratlari (native fayl + ishonch),
+natija jadvallari, Supplement, skriptlar, patch va versiyalar, qoidalar (REJA §5).
+KIRMAYDI: model vaznlari (AF3 vaznlari — hech qachon), PDB xom fayllari (qayta yuklanadi), shaxsiy reja/muhokamalar."""
+import os, glob, shutil, json, re, sys, tarfile, hashlib
+B = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{B}/benchmark"
+OUT = f"{B}/release/RareFold_PTM_data_v1"
+if os.path.exists(OUT): shutil.rmtree(OUT)
+def cp(src, dst):
+    os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst)
+n = {}
+# 1. dataset
+for f in ("holdout_sites.tsv", "holdout_sites_annot.tsv", "target_reps.json", "seen_reps.json", "pairs_verified.tsv", "noise_sites.tsv", "chain_lengths.json"):
+    if os.path.exists(f"{B}/dataset/{f}"): cp(f"{B}/dataset/{f}", f"{OUT}/dataset/{f}")
+for f in ("leakage_tier3.tsv", "leakage.tsv", "noise_floor.tsv", "noise_floor_cell.tsv", "baseline_trivial.tsv", "invalid_mod_sites.json", "manifest.tsv"):
+    if os.path.exists(f"{BM}/{f}"): cp(f"{BM}/{f}", f"{OUT}/dataset/{f}")
+# 2. kirishlar
+for d in ("sites", "sites_seen"):
+    for f in glob.glob(f"{BM}/{d}/*/*.fasta"): cp(f, f"{OUT}/inputs/rarefold_fasta/{d}/" + os.path.relpath(f, f"{BM}/{d}"))
+for f in glob.glob(f"{BM}/run_boltz/*/*/*.yaml") + glob.glob(f"{BM}/run_boltz/_batch_in/*.yaml"):
+    cp(f, f"{OUT}/inputs/boltz_yaml/{os.path.basename(f)}")
+for f in glob.glob(f"{BM}/run_chai/*/*/*.fasta"): cp(f, f"{OUT}/inputs/chai_fasta/{os.path.basename(f)}")
+for f in glob.glob(f"{BM}/run_af3/_in/*.json"): cp(f, f"{OUT}/inputs/af3_json/{os.path.basename(f)}")
+# 3. MSA (a3m + fasta + guruh xaritalari)
+for f in glob.glob(f"{BM}/msa/*.a3m") + glob.glob(f"{BM}/msa/*.fasta") + glob.glob(f"{BM}/msa/*.json"):
+    cp(f, f"{OUT}/msa/{os.path.basename(f)}")
+# 4. bashoratlar
+def put(model, site, kind, files):
+    for f in files: cp(f, f"{OUT}/predictions/{model}/{site}/{kind}/{os.path.basename(f)}")
+    n[model] = n.get(model, 0) + (1 if files else 0)
+for sd in sorted(glob.glob(f"{BM}/run_rarefold/*/")):
+    s = os.path.basename(sd.rstrip("/"))
+    for k in ("mod", "canon"): put("rarefold", s, k, glob.glob(f"{sd}{k}/*_pred.pdb"))
+for tag, root in (("boltz2", "run_boltz"), ("boltz2_seen_control", "run_boltz_seen"), ("boltz2_5samples", "run_boltz_s5")):
+    for f in glob.glob(f"{BM}/{root}/**/predictions/*", recursive=True):
+        m = re.match(r"(.+)_(mod|canon)$", os.path.basename(f))
+        if not m or not os.path.isdir(f): continue
+        fs = [x for x in glob.glob(f"{f}/*") if not x.endswith(".p5.pdb") and not os.path.basename(x).startswith(("pae_", "pde_"))]
+        put(tag, m.group(1), m.group(2), fs)
+for sd in sorted(glob.glob(f"{BM}/run_chai/*/")):
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    for k in ("mod", "canon"): put("chai1", s, k, glob.glob(f"{sd}{k}/pred.model_idx_0.cif") + glob.glob(f"{sd}{k}/scores.model_idx_0.npz"))
+for sd in sorted(glob.glob(f"{BM}/run_af3/*/")):
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    for k in ("mod", "canon"):
+        put("alphafold3", s, k, [x for x in glob.glob(f"{sd}{k}/{s}_{k}_*") if not x.endswith("_data.json")])
+# 5. natijalar, supplement, kod, versiyalar, qoidalar
+for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + [f"{BM}/{x}" for x in ("r28_clash.tsv", "final_table_oxidation.tsv", "table1_ci.tsv", "calib_global_local.tsv", "lattice_contacts.tsv")]:
+    if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
+for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"): cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
+for f in glob.glob(f"{B}/patches/*"):
+    if os.path.isfile(f): cp(f, f"{OUT}/code/patches/{os.path.basename(f)}")
+reja = open(f"{B}/REJA.md").read()
+m = re.search(r"^## §5\b.*?(?=^## §\d)", reja, re.S | re.M)
+os.makedirs(f"{OUT}/decision_rules", exist_ok=True)
+open(f"{OUT}/decision_rules/REJA_section5_decision_rules.md", "w").write(m.group(0) if m else "")
+# xavfsizlik: vazn fayllari yo'qligini tekshir
+bad = [p for p in glob.glob(f"{OUT}/**/*", recursive=True) if re.search(r"(?i)\.(bin|ckpt|pt|safetensors|zst)$|af3_params|params", p)]
+assert not bad, bad
+print("bashoratlar (sayt×tur):", n)
+tot = 0; cnt = 0
+for p in glob.glob(f"{OUT}/**/*", recursive=True):
+    if os.path.isfile(p): tot += os.path.getsize(p); cnt += 1
+print(f"fayllar {cnt}, hajm {tot/1e6:.0f} MB")

@@ -40,7 +40,7 @@ def boot(rows, key_cl, f, n=2000, seed=0):
 res = []
 for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
     R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t")
-         if r["status"] == "OK" and r["bb_gate"] == "1" and r["rmsd_added"] and r["plddt_mod"]]
+         if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["plddt_mod"]]
     ptm = [dict(cl=ann[r["site"]]["acc"], s=100 - float(r["plddt_mod"]), y=float(r["rmsd_added"]) > 2, p=float(r["plddt_mod"]), chem=r["chem"]) for r in R]
     can = []
     for r in R:

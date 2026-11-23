@@ -14,7 +14,7 @@ def fl(x):
     except: return None
 data = {}
 for m in M:
-    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r["chem"] == "oxidation"]
+    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["chem"] == "oxidation"]
     nb = [fl(r["neighbor_sc_rmsd_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}.tsv"), delimiter="\t") if r["chem"] == "oxidation"]
     data[m] = {"neighbour canonical\nside chains": [x for x in nb if x is not None],
                "PTM parent atoms\n(unmodified prediction)": [fl(r["rmsd_canon_parent"]) for r in R if fl(r["rmsd_canon_parent"]) is not None],

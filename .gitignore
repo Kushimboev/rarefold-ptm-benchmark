@@ -21,3 +21,6 @@ __pycache__/
 
 # Maqola PDF lari (mualliflik huquqi) — faqat Drive da
 literature/pdfs/
+
+# Zenodo paketi (yig'iladi, repoga kirmaydi)
+release/

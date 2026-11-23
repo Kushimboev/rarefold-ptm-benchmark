@@ -56,7 +56,7 @@ for k in ["oxidation", "phospho", "methyl/acetyl", "Other", "ALL"]:
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 sites = set()
 res = {}
-for model in ("rarefold", "boltz"):
+for model in ("rarefold", "boltz", "chai", "af3"):
     p = f"{BASE}/benchmark/results_{model}.tsv"
     if os.path.exists(p):
         res[model] = [r for r in csv.DictReader(open(p), delimiter="\t") if r["status"] == "OK"]
@@ -96,7 +96,7 @@ with open(f"{BASE}/benchmark/lattice_contacts.tsv", "w") as o:
 print(f"\n=== R24: panjara qo'shnilari — {len(ctx)} sayt; panjara kontaktli: {sum(1 for k in ctx.values() if k and 'lattice' in k)} · "
       f"har qanday kontaktli: {sum(1 for k in ctx.values() if k)} · kontaktsiz: {sum(1 for k in ctx.values() if k is not None and not k)} · NA {sum(1 for k in ctx.values() if k is None)}")
 for model, R in res.items():
-    G = [r for r in R if r["bb_gate"] == "1" and fl(r["rmsd_added"]) is not None and ctx.get(r["site"]) is not None]
+    G = [r for r in R if r["bb_gate"] == "1" and r.get("complete", "1") == "1" and fl(r["rmsd_added"]) is not None and ctx.get(r["site"]) is not None]
     for lab, sub in (("hamma sinflar", G), ("oksidlanish", [r for r in G if r["chem"] == "oxidation"])):
         w = [fl(r["rmsd_added"]) for r in sub if "lattice" in ctx[r["site"]]]; wo = [fl(r["rmsd_added"]) for r in sub if "lattice" not in ctx[r["site"]]]
         if len(w) >= 5 and len(wo) >= 5:

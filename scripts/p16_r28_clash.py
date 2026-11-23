@@ -53,7 +53,7 @@ def exp_min(s):
 rows = []
 for model in ("rarefold", "boltz", "chai", "af3"):
     for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t"):
-        if r["status"] != "OK" or r["bb_gate"] != "1" or not r["rmsd_added"]: continue
+        if r["status"] != "OK" or r["bb_gate"] != "1" or r.get("complete", "1") != "1" or not r["rmsd_added"]: continue
         s = r["site"]; p, tch = mod_path(model, s)
         if not p: continue
         try: dm = pred_min(p, tch, tgt_pos(s), r["code"])

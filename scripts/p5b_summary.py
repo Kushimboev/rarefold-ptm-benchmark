@@ -33,7 +33,7 @@ def summary(model):
     print(f"R17 atom to'liqligi: {sum(comp)}/{len(comp)} ({100*sum(comp)/len(comp):.0f} %)")
     inc = collections.Counter(r["code"] for r in R if r["complete"] != "1")
     if inc: print("   to'liq emas:", dict(inc))
-    G = [r for r in R if r["bb_gate"] == "1"]
+    G = [r for r in R if r["bb_gate"] == "1" and r.get("complete", "1") == "1"]
     print(f"R18 backbone darvozasi: {len(G)}/{len(R)} ({100*len(G)/len(R):.0f} %)")
     print(f"{'sinf':12} {'n':>3} {'pol':>5} {'oracle':>6} {'MODEL':>6} {'modelsiz':>8} {'S':>6} "
           f"{'muvaff':>6} {'halok':>6}  hukm")

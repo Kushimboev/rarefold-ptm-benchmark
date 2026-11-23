@@ -41,7 +41,7 @@ out = {}
 MODELS = sys.argv[1:] or ["rarefold", "boltz"]
 P5PDB = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
 for model in MODELS:
-    rows = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1"]
+    rows = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1"]
     res = {}
     for r in rows:
         s = r["site"]

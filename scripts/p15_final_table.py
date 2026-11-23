@@ -8,7 +8,7 @@ BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 M = ["rarefold", "boltz", "chai", "af3"]
 R = {m: {r["site"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t")
-         if r["status"] == "OK" and r["bb_gate"] == "1" and r["rmsd_added"] and r["chem"] == "oxidation"} for m in M}
+         if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["chem"] == "oxidation"} for m in M}
 f = lambda r, k: float(r[k]) if r.get(k) not in (None, "") else np.nan
 rows = []
 print(f"{'model':9} {'n':>3} {'UniProt':>7} {'RMSD_add':>8} {'S':>5} {'muvaff':>6} {'halok':>5} {'parent(canon)':>13} {'mod-vs-canon':>12}")

@@ -73,7 +73,7 @@ for model in (sys.argv[1:] or ["rarefold", "boltz"]):
         if rg is None: continue
         ca_rmsd = float(np.sqrt(((np.array([f(pca[i][None])[0] for i in common]) - np.array([E[i]["CA"] for i in common])) ** 2).sum(1).mean()))
         rows.append(dict(model=model, site=s, code=code, plddt=fl(r["plddt_mod"]), global_added=round(rg, 3),
-                         global_ca=round(ca_rmsd, 2), local_added=fl(r["rmsd_added"]), gate=r["bb_gate"]))
+                         global_ca=round(ca_rmsd, 2), local_added=fl(r["rmsd_added"]), gate=("1" if r["bb_gate"] == "1" and r.get("complete", "1") == "1" else "0")))
 with open(f"{BASE}/benchmark/calib_global_local.tsv", "w") as o:
     cols = list(rows[0]); o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r[c]) for c in cols) + "\n")

@@ -13,7 +13,7 @@ def ci(cl, f, n=10000):
     return np.percentile(v, [2.5, 97.5])
 out = open(f"{BASE}/benchmark/table1_ci.tsv", "w"); out.write("model\tmeasure\tvalue\tci_lo\tci_hi\tn_sites\tn_uniprot\n")
 for m in ("rarefold", "boltz", "chai", "af3"):
-    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r["rmsd_added"] and r["chem"] == "oxidation"]
+    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["chem"] == "oxidation"]
     cl = collections.defaultdict(list)
     for r in R: cl[ann[r["site"]]["acc"]].append(float(r["rmsd_added"]))
     allv = [x for v in cl.values() for x in v]
