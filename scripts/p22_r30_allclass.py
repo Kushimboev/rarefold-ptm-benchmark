@@ -26,15 +26,23 @@ for m in M:
                    floor=np.nanmedian([fl(r["floor_added"]) for r in rs]), modal=np.nanmedian([fl(r["modal_added"]) for r in rs]),
                    S=np.nanmedian([fl(r["skill"]) for r in rs]), cat=100 * np.mean(v > 2), neigh=np.median(nbv) if nbv else np.nan,
                    parent=np.nanmedian([fl(r["rmsd_canon_parent"]) for r in rs]))
+        bu, nu = collections.defaultdict(list), collections.defaultdict(list)
+        for r in rs:
+            bu[ann[r["site"]]["acc"]].append(fl(r["rmsd_added"]))
+            if r["site"] in nb: nu[ann[r["site"]]["acc"]].append(nb[r["site"]])
+        row["added_u"] = np.median([np.median(v) for v in bu.values()])
+        row["neigh_u"] = np.median([np.median(v) for v in nu.values()]) if nu else np.nan
         rows.append(row)
-print(f"{'model':9} {'sinf':11} {'n':>3} {'UniProt':>7} {'qo`shni':>7} {'ota':>5} {'added':>6} {'2×orc':>6} {'S':>5} {'>2Å':>4}")
-for r in rows: print(f"{r['model']:9} {r['cls']:11} {r['n']:3} {r['uniprot']:7} {r['neigh']:7.2f} {r['parent']:5.2f} {r['added']:6.2f} {2*r['oracle']:6.2f} {r['S']:5.2f} {r['cat']:4.0f}%")
+print(f"{'model':9} {'sinf':11} {'n':>3} {'UniProt':>7} {'qo`shni(U)':>10} {'ota':>5} {'added':>6} {'added(U)':>8} {'2×orc':>6} {'S':>5} {'>2Å':>4}")
+for r in rows: print(f"{r['model']:9} {r['cls']:11} {r['n']:3} {r['uniprot']:7} {r['neigh_u']:10.2f} {r['parent']:5.2f} {r['added']:6.2f} {r['added_u']:8.2f} {2*r['oracle']:6.2f} {r['S']:5.2f} {r['cat']:4.0f}%")
 gap, solved = [], []
 for c in sorted(cls_all - {"oxidation"}):
     rr = {r["model"]: r for r in rows if r["cls"] == c}
     if not all(m in rr and rr[m]["n"] >= 10 for m in AA): print(f"R30a {c}: n < 10 kamida bitta all-atom modelda — baholanmaydi"); continue
-    g = all(rr[m]["neigh"] <= 0.50 and rr[m]["added"] > 2 * rr[m]["oracle"] for m in AA)
-    s = all(rr[m]["added"] <= 2 * rr[m]["oracle"] for m in AA)
+    # R30a qo'shimchasi: >= 5 UniProt; median UniProt-darajasida (har oqsil ichida median, keyin oqsillar bo'yicha)
+    if not all(rr[m]["uniprot"] >= 5 for m in AA): print(f"R30a {c}: UniProt < 5 kamida bitta all-atom modelda — baholanmaydi"); continue
+    g = all(rr[m]["neigh_u"] <= 0.50 and rr[m]["added_u"] > 2 * rr[m]["oracle"] for m in AA)
+    s = all(rr[m]["added_u"] <= 2 * rr[m]["oracle"] for m in AA)
     print(f"R30a {c}: " + ("PTM-SPETSIFIK BO'SHLIQ (uchala model)" if g else "uchala model 2×oracle ichida" if s else "aralash — tavsifiy"))
     (gap if g else solved if s else []).append(c)
 print("R30a HUKM:", "BO'SHLIQ PTM KIMYOLARI BO'YLAB UMUMIY" if len(gap) >= 2 and not solved else f"umumiylik da'vosi qilinmaydi (bo'shliqli sinflar: {gap}; hal qilingan: {solved})")
