@@ -57,10 +57,9 @@ ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_
 sites = set()
 res = {}
 for model in ("rarefold", "boltz", "chai", "af3"):
-    p = f"{BASE}/benchmark/results_{model}.tsv"
-    if os.path.exists(p):
-        res[model] = [r for r in csv.DictReader(open(p), delimiter="\t") if r["status"] == "OK"]
-        sites |= {r["site"] for r in res[model]}
+    sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS   # R29: asosiy rejim (5 namuna)
+    res[model] = [r for r in MS.results_rows(model) if r["status"] == "OK"]
+    sites |= {r["site"] for r in res[model]}
 ctx = {}
 for s in sorted(sites):
     m = ann[s]; code = m["code"]

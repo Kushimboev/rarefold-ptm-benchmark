@@ -1,0 +1,12 @@
+
+=== R28 — oxidation (to'qnashuv: qo'shilgan atom ↔ boshqa qoldiq < 2.2 Å)
+  rarefold halokatli: 25% (n=24)     · to'g'ri (≤1 Å): 0% (n=1)       · eksperiment: 3% (n=29)      · median min-masofa halokatli 2.72 Å ⇒ IMKONSIZ TO'QNASHUVLAR
+  boltz    halokatli: 0% (n=13)      · to'g'ri (≤1 Å): 0% (n=7)       · eksperiment: 3% (n=32)      · median min-masofa halokatli 3.41 Å ⇒ TO'G'RI GEOMETRIYA, NOTO'G'RI ROTAMER
+  chai     halokatli: 10% (n=10)     · to'g'ri (≤1 Å): 0% (n=11)      · eksperiment: 3% (n=34)      · median min-masofa halokatli 3.31 Å ⇒ oraliq (tavsifiy)
+  af3      halokatli: 0% (n=10)      · to'g'ri (≤1 Å): 0% (n=15)      · eksperiment: 3% (n=33)      · median min-masofa halokatli 3.55 Å ⇒ TO'G'RI GEOMETRIYA, NOTO'G'RI ROTAMER
+
+=== R28 — all (to'qnashuv: qo'shilgan atom ↔ boshqa qoldiq < 2.2 Å)
+  rarefold halokatli: 41% (n=115)    · to'g'ri (≤1 Å): 50% (n=2)      · eksperiment: 1% (n=127)     · median min-masofa halokatli 2.61 Å ⇒ IMKONSIZ TO'QNASHUVLAR
+  boltz    halokatli: 28% (n=83)     · to'g'ri (≤1 Å): 7% (n=15)      · eksperiment: 1% (n=150)     · median min-masofa halokatli 3.20 Å ⇒ IMKONSIZ TO'QNASHUVLAR
+  chai     halokatli: 2% (n=59)      · to'g'ri (≤1 Å): 0% (n=29)      · eksperiment: 1% (n=151)     · median min-masofa halokatli 3.58 Å ⇒ TO'G'RI GEOMETRIYA, NOTO'G'RI ROTAMER
+  af3      halokatli: 0% (n=54)      · to'g'ri (≤1 Å): 3% (n=39)      · eksperiment: 1% (n=149)     · median min-masofa halokatli 3.61 Å ⇒ TO'G'RI GEOMETRIYA, NOTO'G'RI ROTAMER
