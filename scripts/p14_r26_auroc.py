@@ -41,7 +41,7 @@ res = []
 for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
     R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t")
          if r["status"] == "OK" and r["bb_gate"] == "1" and r["rmsd_added"] and r["plddt_mod"]]
-    ptm = [dict(cl=ann[r["site"]]["acc"], s=100 - float(r["plddt_mod"]), y=float(r["rmsd_added"]) > 2, p=float(r["plddt_mod"])) for r in R]
+    ptm = [dict(cl=ann[r["site"]]["acc"], s=100 - float(r["plddt_mod"]), y=float(r["rmsd_added"]) > 2, p=float(r["plddt_mod"]), chem=r["chem"]) for r in R]
     can = []
     for r in R:
         s = r["site"]; m = ann[s]; pth = canon_path(model, s)
@@ -55,7 +55,11 @@ for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
             Lp, Le = G.local_sc(P[i]), G.local_sc(E[i])
             if not Lp or not Le: continue
             v, nn = G.sym_rmsd(Lp, Le, pn[i])
-            if v is not None and nn >= 2: can.append(dict(cl=m["acc"], s=100 - pl[i], y=v > 2, p=pl[i]))
+            if v is not None and nn >= 2: can.append(dict(cl=m["acc"], s=100 - pl[i], y=v > 2, p=pl[i], chem=r["chem"]))
+    with open(f"{BASE}/benchmark/r26_points_{model}.tsv", "w") as o:          # Fig. 3 uchun nuqtalar
+        o.write("kind\tuniprot\tchem\tplddt\tcatastrophic\n")
+        for kind, rows_ in (("ptm", ptm), ("canonical", can)):
+            for x in rows_: o.write(f"{kind}\t{x['cl']}\t{x['chem']}\t{x['p']:.2f}\t{int(x['y'])}\n")
     f = lambda rows: auroc([x["s"] for x in rows], [x["y"] for x in rows])
     a1, (l1, h1) = f(ptm), boot(ptm, "cl", f); a2, (l2, h2) = f(can), boot(can, "cl", f)
     rel = lambda rows: " ".join(f"{lab}:{100*np.mean([x['y'] for x in rows if lo <= x['p'] < hi]):.0f}%(n={sum(lo <= x['p'] < hi for x in rows)})"

@@ -55,6 +55,9 @@ for model in MODELS:
         except Exception as e: v, n = None, 0
         if v is not None: res[s] = (v, n, r["chem"])
     out[model] = res
+    with open(f"{BASE}/benchmark/neighbors_{model}.tsv", "w") as o:            # Fig. 2 uchun sayt bo'yicha qo'shni kanonik RMSD
+        o.write("site\tchem\tneighbor_sc_rmsd_median\tn_residues\n")
+        for s_, (v, n, c) in sorted(res.items()): o.write(f"{s_}\t{c}\t{v:.3f}\t{n}\n")
     vals = [v for v, n, c in res.values()]
     print(f"{model:8}: {len(res)} sayt, qo'shni kanonik yon zanjirlar RMSD (sayt medianalari) median {np.median(vals):.2f} A; "
           f"<=1.0 A bo'lgan saytlar {sum(x<=1.0 for x in vals)}/{len(vals)}")
