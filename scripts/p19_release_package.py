@@ -42,16 +42,25 @@ for sd in sorted(glob.glob(f"{BM}/run_chai/*/")):
     s = os.path.basename(sd.rstrip("/"))
     if s.startswith("_"): continue
     for k in ("mod", "canon"): put("chai1", s, k, glob.glob(f"{sd}{k}/pred.model_idx_0.cif") + glob.glob(f"{sd}{k}/scores.model_idx_0.npz"))
+for sd in sorted(glob.glob(f"{BM}/run_chai_s5/*/")):          # R29: hamma 5 namuna + ballar + tanlov
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    put("chai1_5samples", s, "mod", [x for x in glob.glob(f"{sd}mod/*") if x.endswith((".cif", ".npz", "selected.json"))])
+for sd in sorted(glob.glob(f"{BM}/run_af3_s5/*/")):           # R29: yuqori namuna + ranking_scores.csv (5 namuna ballari)
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    put("alphafold3_5samples", s, "mod", [x for x in glob.glob(f"{sd}mod/{s}_mod_*") if not x.endswith("_data.json")])
 for sd in sorted(glob.glob(f"{BM}/run_af3/*/")):
     s = os.path.basename(sd.rstrip("/"))
     if s.startswith("_"): continue
     for k in ("mod", "canon"):
         put("alphafold3", s, k, [x for x in glob.glob(f"{sd}{k}/{s}_{k}_*") if not x.endswith("_data.json")])
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
-for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + [f"{BM}/{x}" for x in ("r28_clash.tsv", "final_table_oxidation.tsv", "table1_ci.tsv", "calib_global_local.tsv", "lattice_contacts.tsv")]:
+for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv")]:
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
+shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
 for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"): cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
 for f in glob.glob(f"{B}/patches/*"):
     if os.path.isfile(f): cp(f, f"{OUT}/code/patches/{os.path.basename(f)}")
@@ -59,6 +68,15 @@ reja = open(f"{B}/REJA.md").read()
 m = re.search(r"^## §5\b.*?(?=^## §\d)", reja, re.S | re.M)
 os.makedirs(f"{OUT}/decision_rules", exist_ok=True)
 open(f"{OUT}/decision_rules/REJA_section5_decision_rules.md", "w").write(m.group(0) if m else "")
+# AF3 Output Terms §5: har AF3 papkasida shartlar nusxasi + "Legally Binding Terms of Use" matni
+LBT = ("By using this information, you agree to AlphaFold 3 Output Terms of Use found at\n"
+       "https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md.\n\n"
+       "To request access to the AlphaFold 3 model parameters, follow the process set out at https://github.com/google-deepmind/alphafold3. "
+       "You may only use these if received directly from Google. Use is subject to terms of use available at\n"
+       "https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md.\n")
+for d in glob.glob(f"{OUT}/predictions/alphafold3*"):
+    shutil.copy(f"{B}/tools/alphafold3/OUTPUT_TERMS_OF_USE.md", f"{d}/OUTPUT_TERMS_OF_USE.md")
+    open(f"{d}/Legally_Binding_Terms_of_Use.txt", "w").write(LBT)
 # xavfsizlik: vazn fayllari yo'qligini tekshir
 bad = [p for p in glob.glob(f"{OUT}/**/*", recursive=True) if re.search(r"(?i)\.(bin|ckpt|pt|safetensors|zst)$|af3_params|params", p)]
 assert not bad, bad
