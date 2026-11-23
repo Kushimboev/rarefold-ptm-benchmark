@@ -25,6 +25,16 @@ def build(site, kind):
     tmp = f"{IN}/{site}_{kind}.a3m"; P.write_a3m(f"{P.MSA}/{h_of[site]}.a3m", tmp, canon)
     a3m = open(tmp).read(); os.remove(tmp)
     if not a3m.startswith(">"): a3m = ">query\n" + a3m
+    # AF3 kirish tekshiruvi: MSA ning 1-qatori AF3 o'zi hosil qiladigan ketma-ketlikka teng bo'lishi shart. AF3 modifikatsiyani CCD
+    # ota-qoldig'i bilan almashtiradi; PCA (piroglutamat) uchun CCD ota-qoldig'i GLU (E), PDB/UniProt da esa GLN (Q).
+    # Faqat shu pozitsiyadagi harf, faqat 1-qatorda (query) almashtiriladi; qolgan qatorlar o'zgarmaydi. (2026-11-23, R30 run)
+    AF3_PARENT = {"PCA": "E"}
+    fix = {p: AF3_PARENT[c] for p, c in use if c in AF3_PARENT}
+    if fix:
+        L = a3m.split("\n"); i = next(k for k, l in enumerate(L) if l and not l.startswith(">"))
+        q = list(L[i]); assert len(q) == len(canon), (site, len(q), len(canon))
+        for p, ch in fix.items(): q[p - 1] = ch
+        L[i] = "".join(q); a3m = "\n".join(L)
     return {"name": f"{site}_{kind}", "modelSeeds": [42], "dialect": "alphafold3", "version": 2,
             "sequences": [{"protein": {"id": "A", "sequence": canon,
                                        "modifications": [{"ptmType": c, "ptmPosition": p} for p, c in use],
