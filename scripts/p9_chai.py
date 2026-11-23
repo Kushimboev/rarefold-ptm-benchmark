@@ -14,12 +14,14 @@ sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 NS = int(os.environ.get("CHAI_NS", "1"))   # R29: 5 namuna -> run_chai_s5, faqat mod, eng katta aggregate_score tanlanadi
 OUT = f"{BASE}/benchmark/run_chai" + ("" if NS == 1 else f"_s{NS}"); MSAD = f"{BASE}/benchmark/run_chai/_msa_pqt"
-KINDS = ("mod", "canon") if NS == 1 else ("mod",)
+KINDS = tuple(os.environ["CHAI_KINDS"].split(",")) if os.environ.get("CHAI_KINDS") else (("mod", "canon") if NS == 1 else ("mod",))
 groups = json.load(open(f"{P.MSA}/groups2.json")); h_of = {s: h for h, ss in groups.items() for s in ss}
 valid = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:] if l.split("\t")[1] == "1"}
 ox = {r["site"] for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if r["chem_class"] == "oxidation"}
 ALTB = {"CSO_9gx9_A_175", "CSO_9ygw_A_109"}  # CSO faqat altloc B da (tahlilda tashlanadi) -> yuritilmaydi
-SITES = sorted((valid & ox) - ALTB, key=lambda s: len(P.read_fasta(f"{P.SITES}/{s}/{s}_X.fasta")))
+# R30: CHAI_SET=rest -> oksidlanishdan boshqa barcha R16-yaroqli saytlar (139)
+SET = (valid - ox) if os.environ.get("CHAI_SET") == "rest" else (valid & ox)
+SITES = sorted(SET - ALTB, key=lambda s: len(P.read_fasta(f"{P.SITES}/{s}/{s}_X.fasta")))
 def chai_seq(site, kind):
     canon, mods = P.parse_ncaa(P.read_fasta(f"{P.SITES}/{site}/{site}.fasta"))
     code = site.split("_")[0]; tgt = next(p for p, c in mods if c == code)

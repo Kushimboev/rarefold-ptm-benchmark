@@ -209,10 +209,15 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
         pm, pc = f"{d}mod/{s}_pred.pdb", f"{d}canon/{s}_pred.pdb"
     elif MODEL in P5PDB:
         pm, pc = f"{d}mod/{P5PDB[MODEL]}", f"{d}canon/{P5PDB[MODEL]}"
-        if MODONLY: pc = pm
+        if MODONLY:   # R29: 5-namunali mod + 1-namunali canon (ota atomlar ustuni va R6d uchun), bo'lmasa mod o'zi
+            c1 = {"chai_s5": f"{BASE}/benchmark/run_chai/{s}/canon/pred.model_idx_0.cif.p5.pdb", "af3_s5": f"{BASE}/benchmark/run_af3/{s}/canon/model.cif.p5.pdb"}.get(MODEL)
+            pc = c1 if c1 and os.path.exists(c1) else pm
     else:
         cm = glob.glob(f"{d}mod/boltz_results_*/predictions/*/*_model_0.cif")
-        cc = cm if MODONLY else glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")
+        cc = glob.glob(f"{d}canon/boltz_results_*/predictions/*/*_model_0.cif")
+        if MODONLY:   # R29: boltz_s5 -> 1-namunali run_boltz canon; boltz_seen -> mod o'zi
+            c1 = glob.glob(f"{BASE}/benchmark/run_boltz/{s}/canon/boltz_results_*/predictions/*/*_model_0.cif") if MODEL == "boltz_s5" else []
+            cc = c1 or cm
         if not (cm and cc): continue
         pm, pc = boltz_cif_as_pdb(cm[0]), boltz_cif_as_pdb(cc[0])
     if not (os.path.exists(pm) and os.path.exists(pc)): continue

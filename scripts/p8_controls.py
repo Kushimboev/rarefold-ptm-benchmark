@@ -20,7 +20,7 @@ else:
     groups = json.load(open(f"{P.MSA}/groups2.json"))
     valid = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:] if l.split("\t")[1] == "1"}
     ox = {r["site"] for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if r["chem_class"] == "oxidation"}
-    sites = sorted(valid & ox)
+    sites = sorted((valid - ox) if os.environ.get("R20_SET") == "rest" else (valid & ox))   # R30: rest = qolgan 139 sayt
 h_of = {s: h for h, ss in groups.items() for s in ss}
 BIN, BOUT = f"{OUT}/_batch_in", f"{OUT}/_batch_out"
 def done(s): return bool(glob.glob(f"{OUT}/{s}/mod/boltz_results_*/predictions/*/*_model_0.cif"))

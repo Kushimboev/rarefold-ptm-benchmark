@@ -14,7 +14,8 @@ def results_rows(m):
         one = {r["site"]: r for r in csv.DictReader(open(f"{BM}/results_{m}.tsv"), delimiter="\t")}
         for r in rows:
             o = one.get(r["site"], {})
-            for k in ("rmsd_canon_parent", "mod_vs_canon_parent", "plddt_canon", "dplddt"): r[k] = o.get(k, "")
+            for k in ("rmsd_canon_parent", "mod_vs_canon_parent", "plddt_canon", "dplddt"):
+                if r.get(k, "") in ("", "None") or o.get(k, "") not in ("", "None"): r[k] = o.get(k, r.get(k, ""))
     return rows
 def main_ok(r): return r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and bool(r["rmsd_added"])
 def _boltz(run, s, kind):

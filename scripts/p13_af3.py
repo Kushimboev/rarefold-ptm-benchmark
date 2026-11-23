@@ -13,7 +13,7 @@ sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 NS = int(os.environ.get("AF3_NS", "1"))   # R29: 5 namuna -> run_af3_s5, faqat mod; yuqori <name>_model.cif = eng katta ranking_score
 OUT = f"{BASE}/benchmark/run_af3" + ("" if NS == 1 else f"_s{NS}"); IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
-KINDS = ("mod", "canon") if NS == 1 else ("mod",)
+KINDS = tuple(os.environ["AF3_KINDS"].split(",")) if os.environ.get("AF3_KINDS") else (("mod", "canon") if NS == 1 else ("mod",))
 def sites_and_seq():
     src = open(f"{BASE}/scripts/p9_chai.py").read().split("def done(")[0].split("cmd, sel")[0]
     g = {}; exec(src, g); return g
