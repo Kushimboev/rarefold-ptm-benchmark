@@ -12,10 +12,11 @@ INK, MUTED, GRID = "#1f1f1e", "#6b6a64", "#e6e5e0"
 def fl(x):
     try: return float(x)
     except: return None
+import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS
 data = {}
 for m in M:
-    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["chem"] == "oxidation"]
-    nb = [fl(r["neighbor_sc_rmsd_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}.tsv"), delimiter="\t") if r["chem"] == "oxidation"]
+    R = [r for r in MS.results_rows(m) if MS.main_ok(r) and r["chem"] == "oxidation"]
+    nb = [fl(r["neighbor_sc_rmsd_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}{MS.SUF}.tsv"), delimiter="\t") if r["chem"] == "oxidation"]
     data[m] = {"neighbour canonical\nside chains": [x for x in nb if x is not None],
                "PTM parent atoms\n(unmodified prediction)": [fl(r["rmsd_canon_parent"]) for r in R if fl(r["rmsd_canon_parent"]) is not None],
                "PTM added atoms\n(modified prediction)": [fl(r["rmsd_added"]) for r in R if fl(r["rmsd_added"]) is not None]}
@@ -24,7 +25,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecol
                      "axes.spines.top": False, "axes.spines.right": False})
 fig, ax = plt.subplots(figsize=(7.2, 4.0))
 off = {m: (i - 1.5) * 0.17 for i, m in enumerate(M)}
-with open(f"{BASE}/paper/figures/fig2_data.tsv", "w") as o:
+with open(f"{BASE}/paper/figures/fig2_data{MS.SUF}.tsv", "w") as o:
     o.write("model\tmeasure\tn\tmedian\tq25\tq75\n")
     for j, c in enumerate(cats):
         for m in M:
@@ -42,5 +43,5 @@ h = [plt.Line2D([], [], marker=MK[m], ls="-", color=COL[m], markeredgecolor="whi
 ax.legend(handles=h, loc="upper left", frameon=False, fontsize=8, ncol=4)
 ax.set_title("Oxidised Cys/Met: where each model fails", loc="left", fontsize=10, fontweight="bold", color=INK)
 fig.tight_layout()
-for ext in ("png", "pdf"): fig.savefig(f"{BASE}/paper/figures/fig2_failure_modes.{ext}", dpi=300, facecolor="white")
-print(open(f"{BASE}/paper/figures/fig2_data.tsv").read())
+for ext in ("png", "pdf"): fig.savefig(f"{BASE}/paper/figures/fig2_failure_modes{MS.SUF}.{ext}", dpi=300, facecolor="white")
+print(open(f"{BASE}/paper/figures/fig2_data{MS.SUF}.tsv").read())

@@ -1,0 +1,5 @@
+model	n	uniprot	rmsd_added	skill	success	catastrophic	parent_canon	mod_vs_canon
+rarefold	29	21	2.772	0.270	0.000	82.759	1.841	0.492
+boltz	32	24	1.979	0.584	9.375	50.000	0.308	0.235
+chai	34	25	1.309	0.706	17.647	41.176	0.279	0.385
+af3	33	24	1.406	0.673	12.121	30.303	0.264	0.223

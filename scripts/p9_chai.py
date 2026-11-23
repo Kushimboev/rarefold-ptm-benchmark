@@ -12,7 +12,9 @@ import os, sys, json, glob, csv, hashlib
 BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
-OUT = f"{BASE}/benchmark/run_chai"; MSAD = f"{OUT}/_msa_pqt"
+NS = int(os.environ.get("CHAI_NS", "1"))   # R29: 5 namuna -> run_chai_s5, faqat mod, eng katta aggregate_score tanlanadi
+OUT = f"{BASE}/benchmark/run_chai" + ("" if NS == 1 else f"_s{NS}"); MSAD = f"{BASE}/benchmark/run_chai/_msa_pqt"
+KINDS = ("mod", "canon") if NS == 1 else ("mod",)
 groups = json.load(open(f"{P.MSA}/groups2.json")); h_of = {s: h for h, ss in groups.items() for s in ss}
 valid = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:] if l.split("\t")[1] == "1"}
 ox = {r["site"] for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if r["chem_class"] == "oxidation"}
@@ -36,7 +38,7 @@ def pick(argv):
             if s not in out: out.append(s)
         return out[:int(argv[1])]
     return SITES
-def done(s, k): return os.path.exists(f"{OUT}/{s}/{k}/pred.model_idx_0.cif")
+def done(s, k): return os.path.exists(f"{OUT}/{s}/{k}/" + ("pred.model_idx_0.cif" if NS == 1 else "pred.top.cif.p5.pdb"))
 cmd, sel = sys.argv[1], pick(sys.argv[2:])
 if cmd == "prep":
     from chai_lab.data.parsing.msas.aligned_pqt import a3m_to_aligned_dataframe, expected_basename
@@ -55,7 +57,7 @@ elif cmd == "run":
     from pathlib import Path
     from chai_lab.chai1 import run_inference
     for s in sel:
-        for k in ("mod", "canon"):
+        for k in KINDS:
             if done(s, k): print(f"  {s} {k} bor", flush=True); continue
             wd = f"{OUT}/{s}/{k}"; os.makedirs(wd, exist_ok=True)
             canon, seq = chai_seq(s, k)
@@ -64,10 +66,16 @@ elif cmd == "run":
             try:
                 run_inference(fasta_file=Path(fa), output_dir=Path(wd + "/out"), msa_directory=Path(MSAD),
                               use_esm_embeddings=True, num_trunk_recycles=3, num_diffn_timesteps=200,
-                              num_diffn_samples=1, seed=42, device="cuda:0", low_memory=True)
+                              num_diffn_samples=NS, seed=42, device="cuda:0", low_memory=True)
                 for f in glob.glob(f"{wd}/out/*"): os.replace(f, f"{wd}/{os.path.basename(f)}")
-                st = gemmi.read_structure(f"{wd}/pred.model_idx_0.cif"); st.setup_entities()
-                with open(f"{wd}/pred.model_idx_0.cif.p5.pdb", "w") as o:
+                src, dst = f"{wd}/pred.model_idx_0.cif", f"{wd}/pred.model_idx_0.cif.p5.pdb"
+                if NS > 1:   # R29: Chai o'z ranjiri — eng katta aggregate_score (oracle-tanlash taqiqlangan)
+                    import numpy as np
+                    sc = {i: float(np.load(f"{wd}/scores.model_idx_{i}.npz")["aggregate_score"].ravel()[0]) for i in range(NS)}
+                    best = max(sc, key=sc.get); json.dump({"selected_idx": best, "aggregate_score": sc}, open(f"{wd}/selected.json", "w"))
+                    src, dst = f"{wd}/pred.model_idx_{best}.cif", f"{wd}/pred.top.cif.p5.pdb"
+                st = gemmi.read_structure(src); st.setup_entities()
+                with open(dst, "w") as o:
                     n = 0
                     for ch in st[0]:
                         for i, r in enumerate(ch):

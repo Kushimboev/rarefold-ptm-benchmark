@@ -52,9 +52,10 @@ def exp_min(s):
     return None
 rows = []
 for model in ("rarefold", "boltz", "chai", "af3"):
-    for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t"):
-        if r["status"] != "OK" or r["bb_gate"] != "1" or r.get("complete", "1") != "1" or not r["rmsd_added"]: continue
-        s = r["site"]; p, tch = mod_path(model, s)
+    import main_sel as MS
+    for r in MS.results_rows(model):
+        if not MS.main_ok(r): continue
+        s = r["site"]; p, tch, _ = MS.mod_pred(model, s)
         if not p: continue
         try: dm = pred_min(p, tch, tgt_pos(s), r["code"])
         except Exception: dm = None
@@ -64,7 +65,7 @@ exp = {}
 for s in sorted({r["site"] for r in rows}):
     try: exp[s] = exp_min(s)
     except Exception: exp[s] = None
-with open(f"{BASE}/benchmark/r28_clash.tsv", "w") as o:
+with open(f"{BASE}/benchmark/r28_clash{MS.SUF}.tsv", "w") as o:
     o.write("model\tsite\tchem\trmsd_added\tmin_dist_pred\tmin_dist_exp\n")
     for r in rows: o.write(f"{r['model']}\t{r['site']}\t{r['chem']}\t{r['rmsd_added']}\t{r['min_dist']}\t{exp.get(r['site'])}\n")
 def rate(v): return f"{100*np.mean(np.array(v) < 2.2):.0f}% (n={len(v)})" if v else "—"

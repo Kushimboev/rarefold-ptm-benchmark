@@ -1,0 +1,13 @@
+model	measure	value	ci_lo	ci_hi	n_sites	n_uniprot
+rarefold	median_rmsd_added	2.772	2.370	3.821	29	21
+rarefold	catastrophic_pct	82.759	70.831	95.238	29	21
+rarefold	median_neighbour_canonical	1.959	1.780	2.047	29	21
+boltz	median_rmsd_added	1.979	1.320	2.339	32	24
+boltz	catastrophic_pct	50.000	32.432	67.745	32	24
+boltz	median_neighbour_canonical	0.228	0.191	0.314	32	24
+chai	median_rmsd_added	1.309	0.963	2.215	34	25
+chai	catastrophic_pct	41.176	25.000	57.576	34	25
+chai	median_neighbour_canonical	0.250	0.209	0.317	34	25
+af3	median_rmsd_added	1.406	0.727	1.662	33	24
+af3	catastrophic_pct	30.303	14.286	45.714	33	24
+af3	median_neighbour_canonical	0.233	0.224	0.311	33	24

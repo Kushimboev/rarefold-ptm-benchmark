@@ -11,7 +11,9 @@ import os, sys, json, glob, shutil
 BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
-OUT = f"{BASE}/benchmark/run_af3"; IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
+NS = int(os.environ.get("AF3_NS", "1"))   # R29: 5 namuna -> run_af3_s5, faqat mod; yuqori <name>_model.cif = eng katta ranking_score
+OUT = f"{BASE}/benchmark/run_af3" + ("" if NS == 1 else f"_s{NS}"); IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
+KINDS = ("mod", "canon") if NS == 1 else ("mod",)
 def sites_and_seq():
     src = open(f"{BASE}/scripts/p9_chai.py").read().split("def done(")[0].split("cmd, sel")[0]
     g = {}; exec(src, g); return g
@@ -34,7 +36,7 @@ if cmd == "prep":
     for f in glob.glob(f"{IN}/*.json"): os.remove(f)
     n = 0
     for s in sel:
-        for k in ("mod", "canon"):
+        for k in KINDS:
             if done(s, k): continue
             json.dump(build(s, k), open(f"{IN}/{s}_{k}.json", "w")); n += 1
     print(f"prep: {n} json -> {IN}")
@@ -62,4 +64,4 @@ elif cmd == "collect":
                         o.write(f"ATOM  {i%100000:5d} {nm:<4} {r.name:>3} A{r.label_seq:4d}    "
                                 f"{a.pos.x:8.3f}{a.pos.y:8.3f}{a.pos.z:8.3f}{1.0:6.2f}{b:6.2f}\n")
         n += 1
-    print(f"collect: {n}; tayyor {sum(done(s,k) for s in SITES for k in ('mod','canon'))}/{2*len(SITES)}")
+    print(f"collect: {n}; tayyor {sum(done(s,k) for s in SITES for k in KINDS)}/{len(KINDS)*len(SITES)}")

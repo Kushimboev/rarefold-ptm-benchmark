@@ -7,8 +7,8 @@ from scipy.stats import wilcoxon
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 M = ["rarefold", "boltz", "chai", "af3"]
-R = {m: {r["site"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t")
-         if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["chem"] == "oxidation"} for m in M}
+import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS
+R = {m: {r["site"]: r for r in MS.results_rows(m) if MS.main_ok(r) and r["chem"] == "oxidation"} for m in M}
 f = lambda r, k: float(r[k]) if r.get(k) not in (None, "") else np.nan
 rows = []
 print(f"{'model':9} {'n':>3} {'UniProt':>7} {'RMSD_add':>8} {'S':>5} {'muvaff':>6} {'halok':>5} {'parent(canon)':>13} {'mod-vs-canon':>12}")
@@ -31,6 +31,6 @@ for a, b in itertools.combinations(M, 2):
     p_site = wilcoxon(x, y).pvalue; p_cl = wilcoxon(cx, cy).pvalue if len(cl) >= 6 else np.nan
     print(f"  {a:8} vs {b:8}: sayt n={len(com):2} {np.median(x):.2f} vs {np.median(y):.2f} p={p_site:.2g} · klaster n={len(cl):2} "
           f"{np.median(cx):.2f} vs {np.median(cy):.2f} p={p_cl:.2g}")
-with open(f"{BASE}/benchmark/final_table_oxidation.tsv", "w") as o:
+with open(f"{BASE}/benchmark/final_table_oxidation{MS.SUF}.tsv", "w") as o:
     o.write("\t".join(rows[0]) + "\n")
     for r in rows: o.write("\t".join(f"{v:.3f}" if isinstance(v, float) else str(v) for v in r.values()) + "\n")

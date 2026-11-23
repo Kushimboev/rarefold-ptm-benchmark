@@ -3,7 +3,7 @@
 canon bashoratda nishon atrofidagi +-8 qoldiq oynasidagi hamma standart qoldiq (GLY/ALA dan tashqari),
 lokal ramkada simmetriya-tuzatilgan yon zanjir RMSD, eksperimentga nisbatan. Faqat R18 dan o'tgan saytlar.
 Natija: har sayt uchun median, keyin model bo'yicha median; va ikki modelda umumiy saytlar."""
-import csv, gzip, glob, collections, sys
+import csv, gzip, glob, collections, sys, os
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
@@ -41,21 +41,18 @@ out = {}
 MODELS = sys.argv[1:] or ["rarefold", "boltz"]
 P5PDB = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
 for model in MODELS:
-    rows = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1"]
+    import main_sel as MS
+    rows = [r for r in MS.results_rows(model) if MS.main_ok(r)]
     res = {}
     for r in rows:
         s = r["site"]
-        if model == "rarefold": p, ch = f"{BASE}/benchmark/run_rarefold/{s}/canon/{s}_pred.pdb", "A"
-        elif model in P5PDB: p, ch = f"{BASE}/benchmark/run_{model}/{s}/canon/{P5PDB[model]}", "A"
-        else:
-            g = glob.glob(f"{BASE}/benchmark/run_boltz/{s}/canon/boltz_results_*/predictions/*/*_model_0.cif.p5.pdb")
-            if not g: continue
-            p, ch = g[0], "A"
+        p, ch = MS.neighbour_pred(model, s)
+        if not p or not os.path.exists(p): continue
         try: v, n = site_score(p, ch, ann[s])
         except Exception as e: v, n = None, 0
         if v is not None: res[s] = (v, n, r["chem"])
     out[model] = res
-    with open(f"{BASE}/benchmark/neighbors_{model}.tsv", "w") as o:            # Fig. 2 uchun sayt bo'yicha qo'shni kanonik RMSD
+    with open(f"{BASE}/benchmark/neighbors_{model}{MS.SUF}.tsv", "w") as o:            # Fig. 2 uchun sayt bo'yicha qo'shni kanonik RMSD
         o.write("site\tchem\tneighbor_sc_rmsd_median\tn_residues\n")
         for s_, (v, n, c) in sorted(res.items()): o.write(f"{s_}\t{c}\t{v:.3f}\t{n}\n")
     vals = [v for v, n, c in res.values()]

@@ -11,9 +11,10 @@ def ci(cl, f, n=10000):
         smp = [x for k in rng.choice(keys, len(keys)) for x in cl[k]]
         v.append(f(smp))
     return np.percentile(v, [2.5, 97.5])
-out = open(f"{BASE}/benchmark/table1_ci.tsv", "w"); out.write("model\tmeasure\tvalue\tci_lo\tci_hi\tn_sites\tn_uniprot\n")
+import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS
+out = open(f"{BASE}/benchmark/table1_ci{MS.SUF}.tsv", "w"); out.write("model\tmeasure\tvalue\tci_lo\tci_hi\tn_sites\tn_uniprot\n")
 for m in ("rarefold", "boltz", "chai", "af3"):
-    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["chem"] == "oxidation"]
+    R = [r for r in MS.results_rows(m) if MS.main_ok(r) and r["chem"] == "oxidation"]
     cl = collections.defaultdict(list)
     for r in R: cl[ann[r["site"]]["acc"]].append(float(r["rmsd_added"]))
     allv = [x for v in cl.values() for x in v]
@@ -21,7 +22,7 @@ for m in ("rarefold", "boltz", "chai", "af3"):
         lo, hi = ci(cl, f); out.write(f"{m}\t{name}\t{f(allv):.3f}\t{lo:.3f}\t{hi:.3f}\t{len(allv)}\t{len(cl)}\n")
         print(f"{m:8} {name:18} {f(allv):6.2f} [{lo:.2f}–{hi:.2f}]  n={len(allv)} ({len(cl)} UniProt)")
     nb = collections.defaultdict(list)
-    for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}.tsv"), delimiter="\t"):
+    for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}{MS.SUF}.tsv"), delimiter="\t"):
         if r["chem"] == "oxidation": nb[ann[r["site"]]["acc"]].append(float(r["neighbor_sc_rmsd_median"]))
     v = [x for vv in nb.values() for x in vv]; lo, hi = ci(nb, np.median)
     out.write(f"{m}\tmedian_neighbour_canonical\t{np.median(v):.3f}\t{lo:.3f}\t{hi:.3f}\t{len(v)}\t{len(nb)}\n")

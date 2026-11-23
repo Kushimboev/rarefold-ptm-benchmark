@@ -4,7 +4,7 @@ PTM: nishon qoldiq (qo'shilgan atomlar RMSD, results_<model>.tsv). KANONIK: o'sh
 qoldiqlar (yon zanjir RMSD lokal ramka, simmetriya-tuzatilgan; qoldiq pLDDT = B-faktor o'rtachasi). 95 % CI — UniProt bo'yicha
 klaster-bootstrap (2 000). Reliability: pLDDT bin (<70, 70-80, 80-90, >=90) bo'yicha halokatli ulushi.
 Hukm: PTM CI yuqori < 0.70 => "ajratmaydi"; + kanonik AUROC >= 0.70 va CI kesishmasa => "ko'r nuqta PTM ga xos"; kanonik ham < 0.70 => "umuman ma'lumot bermaydi"."""
-import csv, sys, glob, collections
+import csv, sys, glob, collections, os
 import numpy as np
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
 sys.path.insert(0, f"{BASE}/scripts")
@@ -39,15 +39,15 @@ def boot(rows, key_cl, f, n=2000, seed=0):
     return np.percentile(out, [2.5, 97.5]) if out else (np.nan, np.nan)
 res = []
 for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
-    R = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{model}.tsv"), delimiter="\t")
-         if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["rmsd_added"] and r["plddt_mod"]]
+    import main_sel as MS
+    R = [r for r in MS.results_rows(model) if MS.main_ok(r) and r["plddt_mod"]]
     ptm = [dict(cl=ann[r["site"]]["acc"], s=100 - float(r["plddt_mod"]), y=float(r["rmsd_added"]) > 2, p=float(r["plddt_mod"]), chem=r["chem"]) for r in R]
     can = []
     for r in R:
-        s = r["site"]; m = ann[s]; pth = canon_path(model, s)
-        if not pth: continue
+        s = r["site"]; m = ann[s]; pth, chn = MS.neighbour_pred(model, s)
+        if not pth or not os.path.exists(pth): continue
         try:
-            P, pn = pdb_res(pth, "A"); E, en = exp_chain(m["pdb"], m["chain"]); pl = plddt_by_res(pth)
+            P, pn = pdb_res(pth, chn); E, en = exp_chain(m["pdb"], m["chain"]); pl = plddt_by_res(pth)
         except Exception: continue
         c = int(m["res_num"])
         for i in range(c - 8, c + 9):
@@ -56,7 +56,7 @@ for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
             if not Lp or not Le: continue
             v, nn = G.sym_rmsd(Lp, Le, pn[i])
             if v is not None and nn >= 2: can.append(dict(cl=m["acc"], s=100 - pl[i], y=v > 2, p=pl[i], chem=r["chem"]))
-    with open(f"{BASE}/benchmark/r26_points_{model}.tsv", "w") as o:          # Fig. 3 uchun nuqtalar
+    with open(f"{BASE}/benchmark/r26_points_{model}{MS.SUF}.tsv", "w") as o:          # Fig. 3 uchun nuqtalar
         o.write("kind\tuniprot\tchem\tplddt\tcatastrophic\n")
         for kind, rows_ in (("ptm", ptm), ("canonical", can)):
             for x in rows_: o.write(f"{kind}\t{x['cl']}\t{x['chem']}\t{x['p']:.2f}\t{int(x['y'])}\n")
@@ -71,6 +71,6 @@ for model in (sys.argv[1:] or ["rarefold", "boltz", "chai", "af3"]):
           f"KANONIK n={len(can)} (halokatli {sum(x['y'] for x in can)}) AUROC {a2:.2f} [{l2:.2f}-{h2:.2f}]\n    hukm: {v}\n"
           f"    reliability PTM: {rel(ptm)}\n    reliability kanonik: {rel(can)}", flush=True)
     res.append((model, len(ptm), a1, l1, h1, len(can), a2, l2, h2, v))
-with open(f"{BASE}/benchmark/r26_auroc.tsv", "w") as o:
+with open(f"{BASE}/benchmark/r26_auroc{MS.SUF}.tsv", "w") as o:
     o.write("model\tn_ptm\tauroc_ptm\tci_lo\tci_hi\tn_canon\tauroc_canon\tci_lo_c\tci_hi_c\tverdict\n")
     for r in res: o.write("\t".join(str(round(x, 3)) if isinstance(x, float) else str(x) for x in r) + "\n")

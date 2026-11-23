@@ -10,14 +10,15 @@ COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e8
 INK, MUTED, GRID = "#1f1f1e", "#6b6a64", "#e6e5e0"
 BINS = [("<80", 0, 80), ("80–90", 80, 90), ("≥90", 90, 101)]
 # Faqat oksidlangan Cys/Met — to'rt model taqqoslanadigan yagona umumiy qamrov (Chai/AF3 faqat shu sinfda yuritilgan)
-pts = {m: [r for r in csv.DictReader(open(f"{BASE}/benchmark/r26_points_{m}.tsv"), delimiter="\t") if r["chem"] == "oxidation"] for m in M}
+import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS
+pts = {m: [r for r in csv.DictReader(open(f"{BASE}/benchmark/r26_points_{m}{MS.SUF}.tsv"), delimiter="\t") if r["chem"] == "oxidation"] for m in M}
 def rate(rows, lo, hi):
     v = [int(r["catastrophic"]) for r in rows if lo <= float(r["plddt"]) < hi]
     return (100 * np.mean(v), len(v)) if len(v) >= 5 else (np.nan, len(v))
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": MUTED, "xtick.color": INK, "ytick.color": MUTED,
                      "axes.spines.top": False, "axes.spines.right": False})
 fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.2, 3.6), gridspec_kw=dict(width_ratios=[1.3, 1]))
-out = open(f"{BASE}/paper/figures/fig3_data.tsv", "w"); out.write("model\tkind\tbin\tcatastrophic_pct\tn\n")
+out = open(f"{BASE}/paper/figures/fig3_data{MS.SUF}.tsv", "w"); out.write("model\tkind\tbin\tcatastrophic_pct\tn\n")
 for m in M:
     for kind, ls in (("ptm", "-"), ("canonical", "--")):
         rows = [r for r in pts[m] if r["kind"] == kind]; ys, ns = zip(*[rate(rows, lo, hi) for _, lo, hi in BINS])
@@ -43,5 +44,5 @@ bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)"); bx.grid(axis="x", color=GRID,
 bx.set_title("B  Confident yet wrong", loc="left", fontsize=10, fontweight="bold", color=INK)
 bx.text(0.98, 0.02, "open = canonical, filled = PTM", transform=bx.transAxes, ha="right", fontsize=6.5, color=MUTED)
 fig.tight_layout()
-for ext in ("png", "pdf"): fig.savefig(f"{BASE}/paper/figures/fig3_overconfidence.{ext}", dpi=300, facecolor="white")
-print(open(f"{BASE}/paper/figures/fig3_data.tsv").read())
+for ext in ("png", "pdf"): fig.savefig(f"{BASE}/paper/figures/fig3_overconfidence{MS.SUF}.{ext}", dpi=300, facecolor="white")
+print(open(f"{BASE}/paper/figures/fig3_data{MS.SUF}.tsv").read())
