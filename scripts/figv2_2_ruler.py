@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Manuscript v2, Fig. 2 — the model-free ruler. A: added-atom noise floor per PTM code (pairs of independent crystal structures,
+local backbone <= 0.5 A; same data as v1 Fig. 1A). B: same vs different crystal form (S2; codes with >= 10 pairs in both).
+C: floor / oracle / guess per class (baseline_trivial.tsv). Oxidised Cys/Met (main claim) in ink, other classes grey."""
+import csv, collections, sys
+import numpy as np
+sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
+from figstyle import *
+OX = set("CSO CSD OCS MHO CSX".split())
+CLASS = {**{c: "Cys/Met oxidation" for c in OX}, **{c: "Phosphorylation" for c in "SEP TPO PTR".split()},
+         **{c: "Lys methyl/acetyl" for c in "MLY MLZ M3L ALY".split()}}
+cls = lambda c: CLASS.get(c, "Other")
+fl = lambda x: float(x) if x not in ("", "None", "nan") else None
+by = collections.defaultdict(list)
+for r in csv.DictReader(open(f"{BASE}/benchmark/noise_floor.tsv"), delimiter="\t"):
+    if (fl(r["bb_rmsd"]) or 9) > 0.5: continue
+    if fl(r["loc_added"]) is not None: by[r["code"]].append(fl(r["loc_added"]))
+rows = sorted([(c, np.median(v), np.percentile(v, 25), np.percentile(v, 75), len(v)) for c, v in by.items() if len(v) >= 5 and c != "MSE"], key=lambda r: r[1])
+s2 = [r for r in csv.reader(open(f"{BASE}/paper/supplement/S2_noise_floor_crystal_form.tsv"), delimiter="\t")][1:]
+s2 = sorted([(c, float(a), float(b), int(n1), int(n2)) for c, n1, a, n2, b, *_ in s2 if int(n1) >= 10 and int(n2) >= 10], key=lambda r: r[2] / r[1])
+base = list(csv.DictReader(open(f"{BASE}/benchmark/baseline_trivial.tsv"), delimiter="\t"))
+lad = {}
+for k in ["Cys/Met oxidation", "Phosphorylation", "Lys methyl/acetyl", "Other"]:
+    codes = {c for c in by if cls(c) == k}
+    fa = [x for c in codes for x in by[c]]
+    g = lambda col: [fl(r[col]) for r in base if r["status"] == "OK" and r["code"] in codes and fl(r[col]) is not None]
+    lad[k] = (np.median(fa), np.median(g("rmsd_oracle_added")), np.median(g("rmsd_modal_added")))
+fig = plt.figure(figsize=(7.4, 5.4))
+ax = fig.add_axes([0.07, 0.08, 0.36, 0.80]); bx = fig.add_axes([0.58, 0.50, 0.40, 0.38]); cx = fig.add_axes([0.58, 0.08, 0.40, 0.27])
+for i, (c, m, a, b, n) in enumerate(rows):
+    col = INK if c in OX else "#a9a8a2"
+    ax.plot([a, b], [i, i], color=col, lw=1.8, solid_capstyle="round", zorder=2)
+    ax.scatter([m], [i], s=26, color=col, edgecolor="white", lw=1.2, zorder=3)
+ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows], fontsize=7.6)
+for t, r in zip(ax.get_yticklabels(), rows): t.set_color(INK if r[0] in OX else MUTED); t.set_fontweight("bold" if r[0] in OX else "normal")
+ax.set_xlim(0, 3.4); ax.grid(axis="x", color=GRID, lw=0.7); ax.set_axisbelow(True)
+ax.set_xlabel("Added-atom RMSD, crystal vs crystal (Å)")
+title(ax, "A", "Small PTMs reproduce to 0.2–0.3 Å", "median and IQR per code; oxidised Cys/Met in black")
+for i, (c, same, diff, n1, n2) in enumerate(s2):
+    col = INK if c in OX else "#a9a8a2"
+    bx.plot([same, diff], [i, i], color=GRID if c not in OX else "#bdbcb6", lw=3, solid_capstyle="round", zorder=1)
+    bx.scatter([same], [i], s=30, color=col, zorder=3); bx.scatter([diff], [i], s=30, facecolor="white", edgecolor=col, lw=1.4, zorder=3)
+    if diff / same >= 2.4: bx.text(diff + 0.07, i, f"{diff/same:.1f}×", va="center", fontsize=7.2, color=INK)
+bx.set_yticks(range(len(s2))); bx.set_yticklabels([r[0] for r in s2], fontsize=7.4)
+for t, r in zip(bx.get_yticklabels(), s2): t.set_color(INK if r[0] in OX else MUTED); t.set_fontweight("bold" if r[0] in OX else "normal")
+bx.set_xlim(0, 3.0); bx.grid(axis="x", color=GRID, lw=0.7); bx.set_axisbelow(True); bx.set_xlabel("Added-atom RMSD (Å)")
+title(bx, "B", "Long side chains vary with crystal form", "● same crystal form   ○ different form")
+keys = list(lad)
+for j, k in enumerate(keys):
+    f_, o_, m_ = lad[k]; y = len(keys) - 1 - j; col = INK if k == "Cys/Met oxidation" else "#8f8e88"
+    cx.plot([f_, m_], [y, y], color=GRID, lw=5, solid_capstyle="round", zorder=1)
+    cx.scatter([f_], [y], marker="o", s=34, color=col, zorder=3); cx.scatter([o_], [y], marker="D", s=30, color=col, zorder=3)
+    cx.scatter([m_], [y], marker="s", s=34, facecolor="white", edgecolor=col, lw=1.5, zorder=3)
+    cx.text(m_ + 0.28, y, f"{m_:.2f} Å = {m_/o_:.0f}× oracle", va="center", fontsize=7.2, color=INK if k == "Cys/Met oxidation" else MUTED)
+cx.set_yticks(range(len(keys))); cx.set_yticklabels(list(reversed(keys)), fontsize=7.6)
+cx.get_yticklabels()[-1].set_fontweight("bold")
+cx.set_xlim(0, 7.2); cx.set_ylim(-0.6, len(keys) - 0.4); cx.grid(axis="x", color=GRID, lw=0.7); cx.set_axisbelow(True)
+cx.set_xlabel("Added-atom RMSD to the crystal (Å)")
+title(cx, "C", "A near-correct rotamer almost always exists", "● floor   ◆ oracle   □ model-free guess")
+save(fig, "fig2_ruler"); print({k: [round(x, 2) for x in v] for k, v in lad.items()})

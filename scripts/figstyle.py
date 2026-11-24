@@ -1,0 +1,22 @@
+"""Shared figure style for manuscript v2 figures (one palette, one type scale). Model colours validated with the dataviz
+validator (CVD worst pair 6.1 => always paired with a distinct marker and direct labels)."""
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; FIG = f"{BASE}/paper/figures"
+M = ["rarefold", "boltz", "chai", "af3"]
+NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
+COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e87ba4"}
+MK = {"rarefold": "s", "boltz": "o", "chai": "^", "af3": "D"}
+INK, MUTED, GRID, PALE = "#1f1f1e", "#6b6a64", "#e6e5e0", "#f2f1ec"
+FLOOR, ORACLE, GUESS, CATA = 0.32, 0.41, 4.17, 2.0
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.titlesize": 9.5, "axes.labelsize": 9,
+                     "xtick.labelsize": 8.5, "ytick.labelsize": 8.5, "legend.fontsize": 8, "axes.edgecolor": MUTED,
+                     "axes.labelcolor": INK, "xtick.color": MUTED, "ytick.color": INK, "axes.spines.top": False,
+                     "axes.spines.right": False, "axes.linewidth": 0.8, "savefig.dpi": 300})
+def title(ax, letter, finding, sub=None):
+    """Panel title = letter + the panel's finding (bold); optional grey sub-line."""
+    ax.set_title(f"{letter}  {finding}", loc="left", fontweight="bold", color=INK, pad=14 if sub else 6)
+    if sub: ax.text(0, 1.015, sub, transform=ax.transAxes, fontsize=7.8, color=MUTED, va="bottom")
+def save(fig, name):
+    for ext in ("png", "pdf"): fig.savefig(f"{FIG}/{name}.{ext}", facecolor="white", bbox_inches="tight")
