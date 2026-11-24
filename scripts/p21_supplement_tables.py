@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Supplement jadvallari (TSV) — hammasi mavjud natija fayllaridan, yangi o'lchov yo'q. Chiqish: paper/supplement/S*.tsv
 S2 pol: bir xil/turli panjara (R25) · S3 to'qnashuv sinf bo'yicha (R28) · S4 global vs lokal kalibratsiya (R23) · S5 kontekst (R24)
-S6 RareFold/Boltz-2 barcha sinflar (1 namuna) · S7 AUROC (R26; asosiy + 1 namuna) · S8 1 vs 5 namuna (R20/R29) · S9 ko'milgan/sirt + uzunlik (R10/R7)"""
+S6 to'rt model barcha sinflar (R30) · S11 sampling vs ranking (R31) · S12 metil kelib chiqishi (R32) · S7 AUROC (R26; asosiy + 1 namuna) · S8 1 vs 5 namuna (R20/R29) · S9 ko'milgan/sirt + uzunlik (R10/R7)"""
 import csv, os, sys, collections, numpy as np
 from scipy.stats import spearmanr, mannwhitneyu
 BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"; OUT = f"{BASE}/paper/supplement"
@@ -57,17 +57,36 @@ for m in M:
     none = [float(r["rmsd_added"]) for r in Rm if ctx.get(r["site"]) == "none"]
     rows.append((NAME[m], len(allv), med(allv), len(lat), med(lat), len(none), med(none)))
 tsv("S5_crystal_context", ["model", "oxidation sites", "median (Å)", "with lattice contact", "median (Å)", "without any contact*", "median (Å)"], rows)
-# S6 — barcha sinflar (1 namuna, RareFold va Boltz-2)
+# S6 — barcha sinflar, to'rt model, asosiy rejim (R29 5 namuna; R30)
 rows = []
-for m in ("rarefold", "boltz"):
-    Rm = [r for r in csv.DictReader(open(f"{BM}/results_{m}.tsv"), delimiter="\t") if MS.main_ok(r)]
+for m in M:
+    Rm = [r for r in MS.results_rows(m) if MS.main_ok(r)]
     for c in sorted({r["chem"] for r in Rm}):
         rs = [r for r in Rm if r["chem"] == c]
-        if len(rs) < 5: continue
         g = lambda k: np.nanmedian([fl(r[k]) if fl(r[k]) is not None else np.nan for r in rs])
         v = [float(r["rmsd_added"]) for r in rs]
         rows.append((NAME[m], c, len(rs), len({ann[r['site']]['acc'] for r in rs}), f"{g('floor_added'):.2f}", f"{g('oracle_added'):.2f}", med(v), f"{g('modal_added'):.2f}", f"{g('skill'):.2f}", cat(v)))
-tsv("S6_all_classes_rarefold_boltz", ["model", "class", "sites", "UniProt", "floor (Å)", "oracle (Å)", "model (Å)", "modal (Å)", "S", "> 2 Å (%)"], rows)
+tsv("S6_all_classes_four_models", ["model", "class", "sites", "UniProt", "floor (Å)", "oracle (Å)", "model (Å)", "modal (Å)", "S", "> 2 Å (%)"], rows)
+# S11 — R31 sampling vs ranking (5 namuna; best-of-5 faqat diagnostika)
+rows = []
+S = collections.defaultdict(lambda: collections.defaultdict(list))
+for r in csv.DictReader(open(f"{BM}/r31_samples.tsv"), delimiter="\t"):
+    S[(r["model"], r["chem"])][r["site"]].append((int(r["top"]), float(r["rmsd_added"])))
+for m in ("boltz", "chai", "af3"):
+    for c in ["oxidation"] + sorted({k[1] for k in S if k[0] == m} - {"oxidation"}) + ["all classes"]:
+        sites = {s: v for k, d in S.items() if k[0] == m and (c == "all classes" or k[1] == c) for s, v in d.items()}
+        if not sites: continue
+        top = {s: [x for t, x in v if t == 1][0] for s, v in sites.items()}; best = {s: min(x for _, x in v) for s, v in sites.items()}
+        spread = [max(x for _, x in v) - min(x for _, x in v) for v in sites.values()]
+        catas = [s for s in sites if top[s] > 2]; resc = [s for s in catas if best[s] <= 1.0]
+        rows.append((NAME[m], c, len(sites), len(catas), len(resc), f"{100*len(resc)/len(catas):.0f}" if catas else "–",
+                     med(list(top.values())), med(list(best.values())), cat(list(best.values())), med(spread)))
+tsv("S11_sampling_vs_ranking", ["model", "class", "sites", "catastrophic (top-ranked)", "rescued by any sample ≤ 1 Å", "rescued (%)",
+    "median top-ranked (Å)", "median best-of-5 (Å)", "best-of-5 > 2 Å (%)", "median spread max − min (Å)"], rows)
+# S12 — R32 metil kelib chiqishi
+rows = [(r["site"], r["acc"], r["pdb"], r["n_lys"], r["frac_lys_methylated"], r["text_hit"] or "–", r["uniprot_methyl"] or "–", r["label"].lower())
+        for r in csv.DictReader(open(f"{BM}/r32_methyl_origin.tsv"), delimiter="\t")]
+tsv("S12_methyl_origin", ["site", "UniProt", "PDB", "Lys in chain", "fraction of Lys methylated", "reductive-methylation text", "UniProt methylation annotation (all ECO:0007829, PDB-derived)", "label (R32)"], rows)
 # S7 — R26 AUROC
 rows = []
 for suf, lab in (("", "five samples (main)"), ("_1s", "one sample")):
