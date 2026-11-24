@@ -27,3 +27,4 @@ release/
 
 # Bashorat chiqishlari (katta; Zenodo paketida)
 benchmark/run_*/
+release/zenodo_state.json

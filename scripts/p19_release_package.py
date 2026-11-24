@@ -50,16 +50,21 @@ for sd in sorted(glob.glob(f"{BM}/run_af3_s5/*/")):           # R29: yuqori namu
     s = os.path.basename(sd.rstrip("/"))
     if s.startswith("_"): continue
     put("alphafold3_5samples", s, "mod", [x for x in glob.glob(f"{sd}mod/{s}_mod_*") if not x.endswith("_data.json")])
+for sd in sorted(glob.glob(f"{BM}/run_af3_s5/_samples/*_mod/")):   # R31: AF3 ning 5 namunasi (model.cif + summary_confidences)
+    s = os.path.basename(sd.rstrip("/"))[:-4]
+    for smp in sorted(glob.glob(f"{sd}seed-*_sample-*/")):
+        put("alphafold3_5samples", s, "mod/" + os.path.basename(smp.rstrip("/")),
+            [x for x in glob.glob(f"{smp}*") if x.endswith(("_model.cif", "summary_confidences.json"))])
 for sd in sorted(glob.glob(f"{BM}/run_af3/*/")):
     s = os.path.basename(sd.rstrip("/"))
     if s.startswith("_"): continue
     for k in ("mod", "canon"):
         put("alphafold3", s, k, [x for x in glob.glob(f"{sd}{k}/{s}_{k}_*") if not x.endswith("_data.json")])
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
-for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv")]:
+for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")]:
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)] + [f"{B}/paper/RareFold_PTM_supplement_v2.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
 for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"): cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
 for f in glob.glob(f"{B}/patches/*"):
