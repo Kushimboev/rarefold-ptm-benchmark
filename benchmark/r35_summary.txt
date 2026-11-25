@@ -1,0 +1,7 @@
+Saytlar 34: reference qo'llab-quvvatlangan 31; deposited 2mFo-DFc median 2.33 sigma; qo'llab-quvvatlanmaganlar: CSD_9rgu_D_225 (1.77σ, Fo-Fc min -3.9), CSO_9qxq_A_844 (0.81σ, Fo-Fc min 0.1), CSO_9s7x_A_54 (0.75σ, Fo-Fc min -1.9)
+[rarefold] halokatli 24: ref✔ & bashorat✘ 21 · bashorat✔ (Fo-Fc ≥ +3σ) 0 · ref✘ 3 | bashorat O da 2mFo-DFc median -0.56σ vs deposited 2.03σ | 1.2 Å ichida suv 0, boshqa atom 1 | R35a: ref✔ saytlarda median 2.76 Å, halokatli 81% (n=26) [hamma: 2.77 Å, 83%, n=29]
+[boltz] halokatli 13: ref✔ & bashorat✘ 11 · bashorat✔ (Fo-Fc ≥ +3σ) 0 · ref✘ 2 | bashorat O da 2mFo-DFc median 0.19σ vs deposited 2.12σ | 1.2 Å ichida suv 1, boshqa atom 1 | R35a: ref✔ saytlarda median 1.45 Å, halokatli 38% (n=29) [hamma: 1.51 Å, 41%, n=32]
+[chai] halokatli 10: ref✔ & bashorat✘ 9 · bashorat✔ (Fo-Fc ≥ +3σ) 0 · ref✘ 1 | bashorat O da 2mFo-DFc median -0.28σ vs deposited 1.94σ | 1.2 Å ichida suv 1, boshqa atom 0 | R35a: ref✔ saytlarda median 1.33 Å, halokatli 29% (n=31) [hamma: 1.34 Å, 29%, n=34]
+[af3] halokatli 10: ref✔ & bashorat✘ 8 · bashorat✔ (Fo-Fc ≥ +3σ) 0 · ref✘ 2 | bashorat O da 2mFo-DFc median 0.05σ vs deposited 1.94σ | 1.2 Å ichida suv 0, boshqa atom 1 | R35a: ref✔ saytlarda median 1.12 Å, halokatli 27% (n=30) [hamma: 1.19 Å, 30%, n=33]
+R35b (3 all-atom model, halokatli 33): ref✔ & bashorat✘ 85% · bashorat✔ 0% ⇒ DENSITY SUPPORTS THE DEPOSITED ROTAMER (≥ 75 %)
+9SZN CSO271: deposited O 2.78σ (Fo-Fc min 0.4); rarefold O 0.99σ (Fo-Fc max 0.9) · boltz O 3.65σ (Fo-Fc max 1.0) · chai O 2.18σ (Fo-Fc max 0.6) · af3 O 2.48σ (Fo-Fc max 1.0)

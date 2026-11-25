@@ -12,7 +12,8 @@ BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 NS = int(os.environ.get("AF3_NS", "1"))   # R29: 5 namuna -> run_af3_s5, faqat mod; yuqori <name>_model.cif = eng katta ranking_score
-OUT = f"{BASE}/benchmark/run_af3" + ("" if NS == 1 else f"_s{NS}"); IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
+SEEDS = [int(x) for x in os.environ["AF3_SEEDS"].split(",")] if os.environ.get("AF3_SEEDS") else [42]   # R37: qo'shimcha seedlar
+OUT = f"{BASE}/benchmark/run_af3" + ("" if NS == 1 else f"_s{NS}") + ("" if SEEDS == [42] else "_seeds"); IN = f"{OUT}/_in"; RAW = f"{OUT}/_out"
 KINDS = tuple(os.environ["AF3_KINDS"].split(",")) if os.environ.get("AF3_KINDS") else (("mod", "canon") if NS == 1 else ("mod",))
 def sites_and_seq():
     src = open(f"{BASE}/scripts/p9_chai.py").read().split("def done(")[0].split("cmd, sel")[0]
@@ -35,11 +36,13 @@ def build(site, kind):
         q = list(L[i]); assert len(q) == len(canon), (site, len(q), len(canon))
         for p, ch in fix.items(): q[p - 1] = ch
         L[i] = "".join(q); a3m = "\n".join(L)
-    return {"name": f"{site}_{kind}", "modelSeeds": [42], "dialect": "alphafold3", "version": 2,
+    return {"name": f"{site}_{kind}", "modelSeeds": SEEDS, "dialect": "alphafold3", "version": 2,
             "sequences": [{"protein": {"id": "A", "sequence": canon,
                                        "modifications": [{"ptmType": c, "ptmPosition": p} for p, c in use],
                                        "unpairedMsa": a3m, "pairedMsa": "", "templates": []}}]}
-def done(s, k): return os.path.exists(f"{OUT}/{s}/{k}/model.cif.p5.pdb")
+def done(s, k):
+    if SEEDS != [42]: return bool(glob.glob(f"{RAW}/{s.lower()}_{k}/*ranking_scores.csv"))   # R37: xom chiqish yetarli
+    return os.path.exists(f"{OUT}/{s}/{k}/model.cif.p5.pdb")
 cmd = sys.argv[1]; sel = pick(sys.argv[2:]) if len(sys.argv) > 2 else SITES
 if cmd == "prep":
     os.makedirs(IN, exist_ok=True)

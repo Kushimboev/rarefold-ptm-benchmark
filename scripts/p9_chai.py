@@ -13,7 +13,9 @@ BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
 NS = int(os.environ.get("CHAI_NS", "1"))   # R29: 5 namuna -> run_chai_s5, faqat mod, eng katta aggregate_score tanlanadi
-OUT = f"{BASE}/benchmark/run_chai" + ("" if NS == 1 else f"_s{NS}"); MSAD = f"{BASE}/benchmark/run_chai/_msa_pqt"
+SEED = int(os.environ.get("CHAI_SEED", "42"))   # R37: qo'shimcha seedlar -> run_chai_seeds/seed<n>
+OUT = (f"{BASE}/benchmark/run_chai" + ("" if NS == 1 else f"_s{NS}")) if SEED == 42 else f"{BASE}/benchmark/run_chai_seeds/seed{SEED}"
+MSAD = f"{BASE}/benchmark/run_chai/_msa_pqt"
 KINDS = tuple(os.environ["CHAI_KINDS"].split(",")) if os.environ.get("CHAI_KINDS") else (("mod", "canon") if NS == 1 else ("mod",))
 groups = json.load(open(f"{P.MSA}/groups2.json")); h_of = {s: h for h, ss in groups.items() for s in ss}
 valid = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:] if l.split("\t")[1] == "1"}
@@ -68,7 +70,7 @@ elif cmd == "run":
             try:
                 run_inference(fasta_file=Path(fa), output_dir=Path(wd + "/out"), msa_directory=Path(MSAD),
                               use_esm_embeddings=True, num_trunk_recycles=3, num_diffn_timesteps=200,
-                              num_diffn_samples=NS, seed=42, device="cuda:0", low_memory=True)
+                              num_diffn_samples=NS, seed=SEED, device="cuda:0", low_memory=True)
                 for f in glob.glob(f"{wd}/out/*"): os.replace(f, f"{wd}/{os.path.basename(f)}")
                 src, dst = f"{wd}/pred.model_idx_0.cif", f"{wd}/pred.model_idx_0.cif.p5.pdb"
                 if NS > 1:   # R29: Chai o'z ranjiri — eng katta aggregate_score (oracle-tanlash taqiqlangan)

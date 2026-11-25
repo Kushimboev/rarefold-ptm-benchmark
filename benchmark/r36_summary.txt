@@ -1,0 +1,12 @@
+
+===== chai =====
+[R36 oxidation] sayt 34 | added-atom pLDDT median 73.7 (qoldiq 91.3) | added pLDDT>=90: 1 sayt, halokatli 0% | halokatlilar 10: added pLDDT>=90 bo'lganlar 0 (0%), >=70 6 | AUROC added 0.65 [0.46-0.86] (qoldiq-pLDDT AUROC 0.61)
+[R36 ALL] sayt 151 | added-atom pLDDT median 70.3 (qoldiq 88.2) | added pLDDT>=90: 21 sayt, halokatli 10% | halokatlilar 59: added pLDDT>=90 bo'lganlar 2 (3%), >=70 21 | AUROC added 0.70 [0.62-0.78] (qoldiq-pLDDT AUROC 0.67)
+[R36 CSO] n=24 Spearman rho(added pLDDT, RMSD) -0.36 (p=0.082)
+  HUKM (barcha sinflar): AUROC CI quyi 0.62 -> tavsiya YO'Q (CI quyi < 0.70); halokatlilarning 3% i added pLDDT>=90 -> 'also fails' da'vosi yo'q (< 50 %)
+
+===== af3 =====
+[R36 oxidation] sayt 33 | added-atom pLDDT median 82.7 (qoldiq 93.5) | added pLDDT>=90: 3 sayt, halokatli 0% | halokatlilar 10: added pLDDT>=90 bo'lganlar 0 (0%), >=70 8 | AUROC added 0.68 [0.43-0.96] (qoldiq-pLDDT AUROC 0.60)
+[R36 ALL] sayt 149 | added-atom pLDDT median 79.6 (qoldiq 91.1) | added pLDDT>=90: 30 sayt, halokatli 0% | halokatlilar 54: added pLDDT>=90 bo'lganlar 0 (0%), >=70 40 | AUROC added 0.76 [0.64-0.88] (qoldiq-pLDDT AUROC 0.71)
+[R36 CSO] n=24 Spearman rho(added pLDDT, RMSD) -0.41 (p=0.047)
+  HUKM (barcha sinflar): AUROC CI quyi 0.64 -> tavsiya YO'Q (CI quyi < 0.70); halokatlilarning 0% i added pLDDT>=90 -> 'also fails' da'vosi yo'q (< 50 %)
