@@ -21,6 +21,7 @@ for site in ["MHO_9ubf_A_67"]:
             cmd.show("sticks", f"{m} and " + SC); cmd.color(c, m)
             cmd.show("spheres", f"{m} and name OD+OD1+OD2+OD3")
     cmd.orient("exp and name CA+CB+CG+SD+CE+OD1")
+    cmd.turn("y", 90)   # kislorodlar ko'rinadigan burchak (6 variantdan tanlandi)
     cmd.zoom("exp and " + SC, 2.2)
     cmd.png(f"{BASE}/{site}.png", width=1200, height=1000, dpi=300, ray=1)
     print("rendered", site)

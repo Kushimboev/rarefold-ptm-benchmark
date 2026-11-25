@@ -1,0 +1,9 @@
+model	site	rmsd_added	V_crystal	V_pred	crystal	predicted	predicted_vs_crystal	crystal_vs_CCD_ideal
+rarefold	MHO_9iux_A_62	1.465	4.29	1.39	+	+	same	same
+rarefold	MHO_9ubf_A_67	2.546	3.92	1.38	+	+	same	same
+boltz	MHO_9iux_A_62	1.106	4.29	-4.87	+	-	inverted	same
+boltz	MHO_9ubf_A_67	2.662	3.92	-3.78	+	-	inverted	same
+chai	MHO_9iux_A_62	3.182	4.29	3.59	+	+	same	same
+chai	MHO_9ubf_A_67	3.155	3.92	3.45	+	+	same	same
+af3	MHO_9iux_A_62	0.976	4.29	4.30	+	+	same	same
+af3	MHO_9ubf_A_67	2.847	3.92	-4.28	+	-	inverted	same

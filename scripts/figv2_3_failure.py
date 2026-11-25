@@ -20,7 +20,7 @@ for m in M:
                [fl(r["rmsd_added"]) for r in R if fl(r["rmsd_added"]) is not None]]
 fig = plt.figure(figsize=(7.4, 7.3))
 ax = fig.add_axes([0.08, 0.57, 0.53, 0.36]); bx = fig.add_axes([0.78, 0.57, 0.21, 0.36])
-cats = ["distal atoms of neigh-\nbouring canonical residues", "parent atoms\n(unmodified prediction)", "added atoms\nof the PTM"]
+cats = ["neighbouring canonical\nresidues, beyond Cγ", "parent atoms\n(unmodified prediction)", "added atoms\nof the PTM"]
 for j in range(3):
     if j == 2: ax.axvspan(j - 0.48, j + 0.48, color=PALE, zorder=0, lw=0)
     for i, m in enumerate(M):
@@ -50,11 +50,11 @@ def val(m, s):
     for r in MS.results_rows(m):
         if r["site"] == s: return float(r["rmsd_added"]), float(r["plddt_mod"])
 cx = fig.add_axes([0.02, 0.07, 0.52, 0.36]); dx = fig.add_axes([0.60, 0.07, 0.36, 0.36])
-cx.imshow(mpimg.imread(f"{FIG}/anatomy/CSO_9szn_A_271.png")[250:820, 120:1000]); cx.axis("off")
-title(cx, "C", "Confidently wrong: CSO 271, PDB 9SZN", "all four put the oxygen in another rotamer")
+cx.imshow(mpimg.imread(f"{FIG}/anatomy/MHO_9ubf_A_67.png")[170:760, 120:1020]); cx.axis("off")   # v4: R35 dan keyin toza misol (9SZN o'rniga)
+title(cx, "C", "Confidently wrong: MHO 67, PDB 9UBF", "oxygen misplaced; Boltz-2 and AlphaFold 3 invert the sulfur")
 h = [Line2D([], [], marker="o", ls="-", color="#3a3a3a", markerfacecolor="red", label="crystal structure")]
 for m in M:
-    r, p = val(m, "CSO_9szn_A_271"); h.append(Line2D([], [], marker=MK[m], ls="-", color=COL[m], label=f"{NAME[m]}  {r:.2f} Å · pLDDT {p:.0f}"))
+    r, p = val(m, "MHO_9ubf_A_67"); h.append(Line2D([], [], marker=MK[m], ls="-", color=COL[m], label=f"{NAME[m]}  {r:.2f} Å · pLDDT {p:.0f}"))
 cx.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, 0.02), fontsize=7, frameon=False, ncol=2, handlelength=1.5, columnspacing=1.0)
 
 dx.imshow(mpimg.imread(f"{FIG}/anatomy/OCS_9ubf_A_46_b.png")[230:790, 140:800]); dx.axis("off")

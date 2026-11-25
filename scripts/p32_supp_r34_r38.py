@@ -55,4 +55,7 @@ if os.path.exists(f"{BM}/r37_summary.tsv"):
 # S18 — R38
 rows = [[x["site"], x["uniprot"], x["unp_pos"], x["entry_type"], x["oxidation_annotation"], x["label"]] for x in rd(f"{BM}/r38_ox_origin.tsv")]
 tsv("S18_oxidation_origin", ["site", "UniProt", "UniProt position", "entry type", "UniProt modified-residue annotation [evidence]", "label (R38)"], rows)
-print("S14-S18 yozildi")
+# S19 — R39
+rows = [[NM[x["model"]], x["site"], x["rmsd_added"], x["V_crystal"], x["V_pred"], x["predicted_vs_crystal"], x["crystal_vs_CCD_ideal"]] for x in rd(f"{BM}/r39_mho_config.tsv")]
+tsv("S19_sulfoxide_configuration", ["model", "site", "added-atom RMSD (Å)", "signed volume, crystal (Å³)", "signed volume, prediction (Å³)", "prediction vs crystal", "crystal vs CCD ideal"], rows)
+print("S14-S19 yozildi")

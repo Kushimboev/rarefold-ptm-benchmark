@@ -1,0 +1,9 @@
+model	site	added-atom RMSD (Å)	signed volume, crystal (Å³)	signed volume, prediction (Å³)	prediction vs crystal	crystal vs CCD ideal
+RareFold	MHO_9iux_A_62	1.465	4.29	1.39	same	same
+RareFold	MHO_9ubf_A_67	2.546	3.92	1.38	same	same
+Boltz-2	MHO_9iux_A_62	1.106	4.29	-4.87	inverted	same
+Boltz-2	MHO_9ubf_A_67	2.662	3.92	-3.78	inverted	same
+Chai-1	MHO_9iux_A_62	3.182	4.29	3.59	same	same
+Chai-1	MHO_9ubf_A_67	3.155	3.92	3.45	same	same
+AlphaFold 3	MHO_9iux_A_62	0.976	4.29	4.30	same	same
+AlphaFold 3	MHO_9ubf_A_67	2.847	3.92	-4.28	inverted	same
