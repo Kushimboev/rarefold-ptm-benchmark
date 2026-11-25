@@ -1,6 +1,6 @@
 model	version used	weights	training cut-off	inference settings
 RareFold	git 9b43dca9 (2026-02-01) + one-line index fix in predict_sc.py (patch provided)	CC BY-NC (not redistributed)	2021-09-30	3 recycles; deterministic
 Boltz-2	boltz 2.2.1 (PyPI; latest release)	boltz2_conf.ckpt (not redistributed)	2023-06-01	200 sampling steps, 3 recycles, --use_potentials, seed 42; 5 diffusion samples (main), 1 (Tables S7–S8)
-Chai-1	chai_lab 0.6.1 (PyPI; latest release)	models_v2 (not redistributed)	2021-01-12	200 diffusion steps, 3 trunk recycles, ESM embeddings, seed 42; 5 samples (main), 1 (Tables S7–S8). One 1060-residue chain run with a host-overflow allocator (identical settings)
+Chai-1	chai_lab 0.6.1 (PyPI; latest release)	models_v2 (not redistributed)	2021-01-12	200 diffusion steps, 3 trunk recycles, ESM embeddings, seed 42; 5 samples (main), 1 (Tables S7–S8). One 1189-residue chain (1061 residues observed) run with a host-overflow allocator (identical settings)
 AlphaFold 3	v3.0.5 (latest tagged release)	af3.bin under the AlphaFold 3 Model Parameters Terms (not redistributed)	2021-09-30	--norun_data_pipeline, modelSeeds [42]; 5 diffusion samples (main), 1 (Tables S7–S8)
 All	identical ColabFold MMseqs2 alignment (query row = canonical sequence), no templates, monomer input		hold-out released ≥ 2025-07-01	

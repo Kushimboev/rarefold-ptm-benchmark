@@ -1,0 +1,9 @@
+Model	Set	Sites (proteins)	Added atoms, median (Å)	Catastrophic (> 2 Å)	Neighbouring canonical (Å)	R6 verdict	PTM-specific gap (R22a/R27a)
+RareFold	all sites (main analysis)	29 (21)	2.77	83 %	2.11	between guess and oracle	—
+RareFold	occupancy 1.0, B < 2 × median, chain ≤ 800	21 (13)	3.14	76 %	2.14	between guess and oracle	—
+Boltz-2	all sites (main analysis)	32 (24)	1.51	41 %	0.24	between guess and oracle	yes
+Boltz-2	occupancy 1.0, B < 2 × median, chain ≤ 800	22 (15)	1.95	50 %	0.22	between guess and oracle	yes
+Chai-1	all sites (main analysis)	34 (25)	1.34	29 %	0.25	between guess and oracle	yes
+Chai-1	occupancy 1.0, B < 2 × median, chain ≤ 800	24 (16)	1.39	29 %	0.24	between guess and oracle	yes
+AlphaFold 3	all sites (main analysis)	33 (24)	1.19	30 %	0.23	between guess and oracle	yes
+AlphaFold 3	occupancy 1.0, B < 2 × median, chain ≤ 800	23 (15)	1.05	30 %	0.23	between guess and oracle	yes

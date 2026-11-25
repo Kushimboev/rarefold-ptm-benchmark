@@ -65,8 +65,11 @@ for m in M:
         rs = [r for r in Rm if r["chem"] == c]
         g = lambda k: np.nanmedian([fl(r[k]) if fl(r[k]) is not None else np.nan for r in rs])
         v = [float(r["rmsd_added"]) for r in rs]
-        rows.append((NAME[m], c, len(rs), len({ann[r['site']]['acc'] for r in rs}), f"{g('floor_added'):.2f}", f"{g('oracle_added'):.2f}", med(v), f"{g('modal_added'):.2f}", f"{g('skill'):.2f}", cat(v)))
-tsv("S6_all_classes_four_models", ["model", "class", "sites", "UniProt", "floor (Å)", "oracle (Å)", "model (Å)", "modal (Å)", "S", "> 2 Å (%)"], rows)
+        byu = collections.defaultdict(list)   # R30a: har UniProt bir marta (UniProt medianalarining medianasi)
+        for r in rs: byu[ann[r['site']]['acc']].append(float(r["rmsd_added"]))
+        vu = [float(np.median(x)) for x in byu.values()]
+        rows.append((NAME[m], c, len(rs), len(byu), f"{g('floor_added'):.2f}", f"{g('oracle_added'):.2f}", med(v), med(vu), f"{g('modal_added'):.2f}", f"{g('skill'):.2f}", cat(v)))
+tsv("S6_all_classes_four_models", ["model", "class", "sites", "UniProt", "floor (Å)", "oracle (Å)", "model, site median (Å)", "model, UniProt median (Å)", "modal (Å)", "S", "> 2 Å (%)"], rows)
 # S11 — R31 sampling vs ranking (5 namuna; best-of-5 faqat diagnostika)
 rows = []
 S = collections.defaultdict(lambda: collections.defaultdict(list))

@@ -10,7 +10,7 @@ fig = plt.figure(figsize=(7.4, 5.0))
 ax = fig.add_axes([0.0, 0.47, 1.0, 0.50]); ax.set_xlim(0, 100); ax.set_ylim(0, 50); ax.axis("off")
 ax.text(0.6, 49, "A  One benchmark, four steps", fontweight="bold", fontsize=9.5, color=INK, va="top")
 boxes = [
- ("1  Census of the PDB", ["212 022 PTM residues", "≤ 2.0 Å, occupancy 1.0", "released ≥ 2025-07-01,", "after all training cut-offs", "PTM unseen at the site"],
+ ("1  Census of the PDB", ["212 022 PTM residues", "X-ray, ≤ 2.0 Å", "released ≥ 2025-07-01,", "after all training cut-offs", "PTM unseen at the site"],
   "176 sites; oxidised Cys/Met\n35 sites in 25 proteins"),
  ("2  Predict twice", ["with the modification", "with the parent residue", "identical MSA, no templates", "5 diffusion samples,", "model's own top-ranked"],
   "RareFold · Boltz-2\nChai-1 · AlphaFold 3"),
