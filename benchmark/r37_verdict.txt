@@ -1,0 +1,1 @@
+Rescue among 25 samples: Boltz-2 4/13 (31 %), Chai-1 2/10 (20 %), AlphaFold 3 4/10 (40 %) → sampling problem across seeds for Chai-1; intermediate for Boltz-2 and AlphaFold 3 ('within one seed' wording). Best-of-25 median 0.84/0.49/0.48 Å; top-ranked of 25 1.55/1.42/1.15 Å, no better than of five (Table S17)

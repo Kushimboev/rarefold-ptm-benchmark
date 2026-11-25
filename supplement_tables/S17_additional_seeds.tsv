@@ -1,0 +1,4 @@
+model	oxidation sites	catastrophic, seed-42 top-ranked	rescued within 5 samples (seed 42)	rescued within 25 samples (5 seeds)	best of 25, median (Å)	best of 25, > 2 Å (%)	top-ranked of 25 by own score, median (Å)	top-ranked of 25, > 2 Å (%)	R37 verdict
+Boltz-2	32	13	2	4 (31 %)	0.84	16	1.55	38	intermediate: sampling problem within one seed
+Chai-1	34	10	1	2 (20 %)	0.49	6	1.42	35	sampling problem across seeds
+AlphaFold 3	33	10	2	4 (40 %)	0.48	12	1.15	24	intermediate: sampling problem within one seed

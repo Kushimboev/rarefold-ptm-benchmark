@@ -50,8 +50,11 @@ tsv("S16_atom_level_plddt", ["model", "class", "sites", "added-atom pLDDT, media
     "catastrophic placements", "of which added-atom pLDDT ≥ 90", "of which ≥ 70", "AUROC, added-atom pLDDT [95 % CI]", "AUROC, residue pLDDT"], rows)
 # S17 — R37 (agar tayyor bo'lsa)
 if os.path.exists(f"{BM}/r37_summary.tsv"):
-    rows = [[NM[x["model"]]] + [x[k] for k in list(x)[1:]] for x in rd(f"{BM}/r37_summary.tsv")]
-    tsv("S17_additional_seeds", ["model"] + list(rd(f"{BM}/r37_summary.tsv")[0])[1:], rows)
+    V = {"sampling problem across seeds": "sampling problem across seeds", "within the samples of one seed (oraliq)": "intermediate: sampling problem within one seed"}
+    rows = [[NM[x["model"]], x["sites"], x["catastrophic_seed42"], x["rescued_5"], f"{x['rescued_25']} ({float(x['rescued_25_pct']):.0f} %)", x["best25_median"],
+             f"{float(x['best25_catastrophic_pct']):.0f}", x["top25_median"], f"{float(x['top25_catastrophic_pct']):.0f}", V.get(x["verdict"], x["verdict"])] for x in rd(f"{BM}/r37_summary.tsv")]
+    tsv("S17_additional_seeds", ["model", "oxidation sites", "catastrophic, seed-42 top-ranked", "rescued within 5 samples (seed 42)", "rescued within 25 samples (5 seeds)",
+        "best of 25, median (Å)", "best of 25, > 2 Å (%)", "top-ranked of 25 by own score, median (Å)", "top-ranked of 25, > 2 Å (%)", "R37 verdict"], rows)
 # S18 — R38
 rows = [[x["site"], x["uniprot"], x["unp_pos"], x["entry_type"], x["oxidation_annotation"], x["label"]] for x in rd(f"{BM}/r38_ox_origin.tsv")]
 tsv("S18_oxidation_origin", ["site", "UniProt", "UniProt position", "entry type", "UniProt modified-residue annotation [evidence]", "label (R38)"], rows)

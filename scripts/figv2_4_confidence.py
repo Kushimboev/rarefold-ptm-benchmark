@@ -67,6 +67,6 @@ for m in ("boltz", "chai", "af3"):
 cx.set_xticks([t for t, _ in ticks]); cx.set_xticklabels([l for _, l in ticks], fontsize=8); cx.tick_params(axis="x", length=0)
 cx.set_xlim(-1, x - 1.0); cx.set_ylim(0, 6.2); cx.set_ylabel("added-atom RMSD (Å)"); cx.grid(axis="y", color=GRID, lw=0.6); cx.set_axisbelow(True)
 cx.text(x - 1.3, 0.5, "within 1 Å", ha="right", va="center", fontsize=7.2, color=MUTED); cx.text(x - 1.3, 2.15, "catastrophic", ha="right", va="bottom", fontsize=7.2, color=MUTED)
-title(cx, "C", "The correct rotamer is rarely among the samples",
+title(cx, "C", "Within one seed, the correct rotamer is rarely sampled",
       "every top-ranked catastrophic oxidation site; ● top-ranked sample, ○ the other four; black ring: a sample within 1 Å")
 save(fig, "fig4_confidence"); print("ok", [(g, m, round(p), round(c, 1)) for g, m, p, c, n in rowsB])

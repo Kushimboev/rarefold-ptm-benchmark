@@ -1,0 +1,4 @@
+model	sites	sites_all_5_seeds	catastrophic_seed42	rescued_5	rescued_25	rescued_25_pct	best25_median	best25_catastrophic_pct	top25_median	top25_catastrophic_pct	verdict
+boltz	32	32	13	2	4	30.8	0.84	15.6	1.55	37.5	within the samples of one seed (oraliq)
+chai	34	34	10	1	2	20.0	0.49	5.9	1.42	35.3	sampling problem across seeds
+af3	33	33	10	2	4	40.0	0.48	12.1	1.15	24.2	within the samples of one seed (oraliq)
