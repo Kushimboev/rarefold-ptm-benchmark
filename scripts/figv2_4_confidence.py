@@ -9,7 +9,8 @@ sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
 from figstyle import *
 from matplotlib.lines import Line2D
 import main_sel as MS
-pts = {m: list(csv.DictReader(open(f"{BASE}/benchmark/r26_points_{m}{MS.SUF}.tsv"), delimiter="\t")) for m in M}
+# R34 (2026-11-25): kanonik nuqtalar = qo'shni qoldiqlarning distal (Cgamma dan keyingi) atomlari (r34_points); PTM nuqtalari o'zgarmagan
+pts = {m: [dict(r, kind="canonical" if r["kind"] == "canonical_dplus" else r["kind"]) for r in csv.DictReader(open(f"{BASE}/benchmark/r34_points_{m}.tsv"), delimiter="\t")] for m in M}
 BINS = [("< 80", 0, 80), ("80–90", 80, 90), ("≥ 90", 90, 101)]
 def rate(rows, lo, hi, nmin=5):
     v = [int(r["catastrophic"]) for r in rows if lo <= float(r["plddt"]) < hi]
@@ -24,7 +25,7 @@ for m in M:
                 markerfacecolor=COL[m] if kind == "ptm" else "white", markeredgecolor=COL[m])
 ax.set_xticks(range(3)); ax.set_xticklabels([b for b, _, _ in BINS]); ax.set_xlabel("residue pLDDT"); ax.set_xlim(-0.2, 2.2)
 ax.set_ylabel("catastrophic, > 2 Å (%)"); ax.set_ylim(0, 100); ax.grid(axis="y", color=GRID, lw=0.6); ax.set_axisbelow(True)
-title(ax, "A", "Error does not fall with confidence", "oxidised Cys/Met; solid: PTM, dashed: canonical")
+title(ax, "A", "PTM error stays high at high confidence", "oxidised Cys/Met; solid: PTM, dashed: matched canonical atoms")
 ax.legend(handles=[Line2D([], [], marker=MK[m], ls="-", color=COL[m], markersize=5, label=NAME[m]) for m in M], loc="upper right",
           frameon=False, fontsize=7, ncol=2, columnspacing=0.8, handlelength=1.4, bbox_to_anchor=(1.0, 1.0))
 rowsB = []
@@ -44,7 +45,7 @@ for grp, y in (("oxidised Cys/Met", 5.45), ("all PTM classes", 1.85)):
     bx.text(-1.5, y, grp, ha="right", va="center", fontsize=7.4, color=MUTED, fontstyle="italic")
 bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 62); bx.set_ylim(-1.1, 5.9)
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)"); bx.grid(axis="x", color=GRID, lw=0.6); bx.set_axisbelow(True)
-title(bx, "B", "Confident PTMs fail 7–11× more often", "○ canonical side chains  ● PTM added atoms")
+title(bx, "B", "Confident placements fail more often", "○ matched canonical atoms  ● PTM added atoms")
 S = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r31_samples.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation": S[(r["model"], r["site"])].append((int(r["top"]), float(r["rmsd_added"])))

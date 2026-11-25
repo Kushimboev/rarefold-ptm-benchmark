@@ -1,0 +1,35 @@
+site	UniProt	UniProt position	entry type	UniProt modified-residue annotation [evidence]	label (R38)
+CSD_9kah_A_186	Q2VAZ3	170	UniProtKB unreviewed (TrEMBL)	Cysteine sulfinic acid (-SO2H) [ECO:0007829]	PDB/automatic only
+CSD_9n2w_A_119	A0A1H9CZH3	119	UniProtKB unreviewed (TrEMBL)	Cysteine sulfinic acid (-SO2H) [ECO:0007829]	PDB/automatic only
+CSD_9qcy_A_255	Q9RFN5	253	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]; Cysteine sulfinic acid (-SO2H) [ECO:0007829]	PDB/automatic only
+CSD_9rgu_D_225	P14604	225	UniProtKB reviewed (Swiss-Prot)	-	none
+CSD_9uu9_A_174	A2ZEX7	167	UniProtKB reviewed (Swiss-Prot)	-	none
+CSD_9wt9_A_239	Q748R4	239	UniProtKB unreviewed (TrEMBL)	-	none
+CSO_10qh_A_504	Q73QH2	516	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_12lg_A_231	P65168	341	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_28ub_A_7	Q6GWS2	7	UniProtKB unreviewed (TrEMBL)	-	none
+CSO_28ub_A_84	Q6GWS2	84	UniProtKB unreviewed (TrEMBL)	-	none
+CSO_44nr_A_107	Q9D6Y7	107	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9nm5_A_53	P15104	53	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9ou1_A_285	E9JVD4	285	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9q8g_A_11	Q86U44	375	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9qcz_A_255	Q9RFN5	253	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]; Cysteine sulfinic acid (-SO2H) [ECO:0007829]	PDB/automatic only
+CSO_9qxq_A_844	Q9L877	844	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9qxq_A_997	Q9L877	997	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9rgs_A_225	P14604	225	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9rgs_A_62	P14604	62	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9s60_A_29	P10605	108	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9s7x_A_54	B2ULS2	78	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9s8y_A_52	B2UR15	81	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9syl_A_249	O14717	292	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9syl_A_81	O14717	79	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9szn_A_108	Q93009	315	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9szn_A_127	Q93009	334	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9szn_A_271	Q93009	478	UniProtKB reviewed (Swiss-Prot)	-	none
+CSO_9tel_A_273	G0YYQ5	274	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9tkv_A_25	D3TI84	266	UniProtKB unreviewed (TrEMBL)	Cysteine sulfenic acid (-SOH) [ECO:0007829]	PDB/automatic only
+CSO_9zqv_A_93	Q06187	481	UniProtKB reviewed (Swiss-Prot)	-	none
+MHO_9iux_A_62	Q6B0K9	62	UniProtKB reviewed (Swiss-Prot)	-	none
+MHO_9ubf_A_67	Q180M8	263	UniProtKB unreviewed (TrEMBL)	-	none
+OCS_9rvf_A_86	A0A0D0G9C2	85	UniProtKB unreviewed (TrEMBL)	-	none
+OCS_9ubf_A_46	Q180M8	242	UniProtKB unreviewed (TrEMBL)	-	none

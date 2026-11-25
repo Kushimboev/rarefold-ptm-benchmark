@@ -1,0 +1,5 @@
+model	cls	sites	p_add	p_res	n_hi	cat_hi	n_cat	cat_ge90	cat_ge70	auroc	a_lo	a_hi	auroc_res
+chai	oxidation	34	73.709	91.3	1	0.0	10	0	6	0.6458	0.4635	0.8572	0.6104
+chai	ALL	151	70.285	88.2	21	9.5238	59	2	21	0.6957	0.6211	0.781	0.67
+af3	oxidation	33	82.74	93.5	3	0.0	10	0	8	0.6783	0.4327	0.96	0.6022
+af3	ALL	149	79.585	91.1	30	0.0	54	0	40	0.756	0.6398	0.8843	0.7085

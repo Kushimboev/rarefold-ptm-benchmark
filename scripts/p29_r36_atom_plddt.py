@@ -34,7 +34,7 @@ def boot(rows, f, n=2000, seed=0):
     for x in rows: by[x["acc"]].append(x)
     keys = list(by); v = [f([x for k in rng.choice(keys, len(keys)) for x in by[k]]) for _ in range(n)]
     v = [x for x in v if not np.isnan(x)]; return np.percentile(v, [2.5, 97.5])
-out, L = [], []
+out, L, SUM = [], [], []
 for m in ("chai", "af3"):
     R = []
     for r in MS.results_rows(m):
@@ -51,6 +51,9 @@ for m in ("chai", "af3"):
         fa = lambda q: auroc([100 - x["p_add"] for x in q], [x["y"] for x in q])
         fr = lambda q: auroc([100 - x["p_res"] for x in q], [x["y"] for x in q])
         a, (lo, hi_) = fa(S), boot(S, fa); ar = fr(S)
+        SUM.append(dict(model=m, cls=cls, sites=len(S), p_add=float(np.median([x['p_add'] for x in S])), p_res=float(np.median([x['p_res'] for x in S])),
+                        n_hi=len(hi), cat_hi=(100*np.mean([x['y'] for x in hi]) if hi else float('nan')), n_cat=len(cat), cat_ge90=sum(x['p_add']>=90 for x in cat),
+                        cat_ge70=sum(x['p_add']>=70 for x in cat), auroc=a, a_lo=lo, a_hi=hi_, auroc_res=ar))
         L.append(f"[R36 {cls}] sayt {len(S)} | added-atom pLDDT median {np.median([x['p_add'] for x in S]):.1f} (qoldiq {np.median([x['p_res'] for x in S]):.1f}) | "
                  f"added pLDDT>=90: {len(hi)} sayt, halokatli {100*np.mean([x['y'] for x in hi]) if hi else float('nan'):.0f}% | "
                  f"halokatlilar {len(cat)}: added pLDDT>=90 bo'lganlar {sum(x['p_add']>=90 for x in cat)} ({100*np.mean([x['p_add']>=90 for x in cat]) if cat else float('nan'):.0f}%), "
@@ -65,4 +68,8 @@ for m in ("chai", "af3"):
 with open(f"{BM}/r36_atom_plddt.tsv", "w") as o:
     o.write("model\tsite\tuniprot\tchem\tcode\trmsd_added\tplddt_added_atoms\tplddt_residue_atoms\tplddt_residue_main\n")
     for x in out: o.write(f"{x['model']}\t{x['site']}\t{x['acc']}\t{x['chem']}\t{x['code']}\t{x['rmsd']:.3f}\t{x['p_add']:.2f}\t{x['p_res_atoms']:.2f}\t{x['p_res']:.2f}\n")
+K = ["model", "cls", "sites", "p_add", "p_res", "n_hi", "cat_hi", "n_cat", "cat_ge90", "cat_ge70", "auroc", "a_lo", "a_hi", "auroc_res"]
+with open(f"{BM}/r36_summary.tsv", "w") as o:
+    o.write("\t".join(K) + "\n")
+    for x in SUM: o.write("\t".join(str(round(x[k], 4)) if isinstance(x[k], float) else str(x[k]) for k in K) + "\n")
 open(f"{BM}/r36_summary.txt", "w").write("\n".join(L) + "\n"); print("\n".join(L))

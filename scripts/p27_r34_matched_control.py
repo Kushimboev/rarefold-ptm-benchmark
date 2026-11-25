@@ -39,7 +39,7 @@ def cl_boot(items, key, stat, n, seed=0):
         v = stat(smp)
         if v is not None and not np.isnan(v): vals.append(v)
     return np.percentile(vals, [2.5, 97.5]) if vals else (np.nan, np.nan)
-L = []; sites_rows = []
+L = []; sites_rows = []; SUM = []
 for model in ("rarefold", "boltz", "chai", "af3"):
     rows = [r for r in MS.results_rows(model) if MS.main_ok(r)]
     nb_all = {}
@@ -68,6 +68,9 @@ for model in ("rarefold", "boltz", "chai", "af3"):
         nu = len({x["acc"] for x in S})
         verdict = ("" if model == "rarefold" or cls != "oxidation" else
                    ("  ⇒ R34a: PTM-specific gap UPHELD (CI quyi > 0)" if lo > 0 else "  ⇒ R34a: NOT upheld — 'comparable to distal canonical atoms'"))
+        dpl = [x["dplus"] for x in S]; dlo, dhi = cl_boot(S, "acc", lambda q: float(np.median([x["dplus"] for x in q])), 10000, seed=2)
+        SUM.append(dict(model=model, cls=cls, sites=len(S), uniprot=nu, added=float(np.median([x["added"] for x in S])), nb_all=float(np.nanmedian([x["nb_all"] for x in S])),
+                        dplus=float(np.median(dpl)), dplus_lo=dlo, dplus_hi=dhi, d=md, d_lo=lo, d_hi=hi))
         L.append(f"[R34a {cls}] sayt {len(S)} ({nu} UniProt) | added median {np.median([x['added'] for x in S]):.2f} | qo'shni butun-yon-zanjir "
                  f"{np.nanmedian([x['nb_all'] for x in S]):.2f} | qo'shni delta+ {np.median([x['dplus'] for x in S]):.2f} | d median {md:+.2f} "
                  f"[{lo:+.2f}, {hi:+.2f}]{verdict}")
@@ -81,6 +84,7 @@ for model in ("rarefold", "boltz", "chai", "af3"):
             Q = [dict(x, k="p") for x in Pt] + [dict(x, k="c") for x in Ct]
             r0 = ratio(Q); lo2, hi2 = cl_boot(Q, "acc", ratio, 2000, seed=1)
             v2 = "  ⇒ R34b: 'more often' saqlanadi" if lo2 > 1 else "  ⇒ R34b: 'more often' da'vosi OLIB TASHLANADI"
+            SUM[-1].update(p90=100*np.mean([x['y'] for x in Pt]), n_p90=len(Pt), c90=100*np.mean([x['y'] for x in Ct]), n_c90=len(Ct), ratio=r0, r_lo=lo2, r_hi=hi2)
             L.append(f"[R34b {cls}] pLDDT>=90: PTM {100*np.mean([x['y'] for x in Pt]):.0f}% (n={len(Pt)}) vs delta+ kanonik "
                      f"{100*np.mean([x['y'] for x in Ct]):.1f}% (n={len(Ct)}) | nisbat {r0:.1f}× [{lo2:.1f}, {hi2:.1f}]{v2}")
     # R34c: sinf bo'yicha UniProt-darajasidagi delta+ median
@@ -92,4 +96,8 @@ with open(f"{BM}/r34_sites.tsv", "w") as o:
     o.write("model\tsite\tuniprot\tchem\trmsd_added\tneighbour_dplus_median\td\tn_neighbours\tneighbour_wholesc_median\n")
     for x in sites_rows:
         o.write(f"{x['model']}\t{x['site']}\t{x['acc']}\t{x['chem']}\t{x['added']:.3f}\t{x['dplus']:.3f}\t{x['d']:.3f}\t{x['n']}\t{x['nb_all']:.3f}\n")
+K = ["model", "cls", "sites", "uniprot", "added", "nb_all", "dplus", "dplus_lo", "dplus_hi", "d", "d_lo", "d_hi", "p90", "n_p90", "c90", "n_c90", "ratio", "r_lo", "r_hi"]
+with open(f"{BM}/r34_summary.tsv", "w") as o:
+    o.write("\t".join(K) + "\n")
+    for x in SUM: o.write("\t".join(str(round(x[k], 4)) if isinstance(x.get(k), float) else str(x.get(k, "")) for k in K) + "\n")
 open(f"{BM}/r34_summary.txt", "w").write("\n".join(L) + "\n"); print("\n".join(L))

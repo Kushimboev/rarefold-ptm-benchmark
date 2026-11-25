@@ -14,12 +14,13 @@ rng = np.random.default_rng(7)
 data = {}
 for m in M:
     R = [r for r in MS.results_rows(m) if MS.main_ok(r) and r["chem"] == "oxidation"]
-    nb = [fl(r["neighbor_sc_rmsd_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/neighbors_{m}{MS.SUF}.tsv"), delimiter="\t") if r["chem"] == "oxidation"]
+    # R34 (2026-11-25): qo'shni kanonik qoldiqlarning distal (Cgamma dan keyingi) atomlari — qo'shilgan atomlarga chi-chuqurlik bo'yicha mos nazorat
+    nb = [fl(r["neighbour_dplus_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/r34_sites.tsv"), delimiter="\t") if r["model"] == m and r["chem"] == "oxidation"]
     data[m] = [[x for x in nb if x is not None], [fl(r["rmsd_canon_parent"]) for r in R if fl(r["rmsd_canon_parent"]) is not None],
                [fl(r["rmsd_added"]) for r in R if fl(r["rmsd_added"]) is not None]]
 fig = plt.figure(figsize=(7.4, 7.3))
 ax = fig.add_axes([0.08, 0.57, 0.53, 0.36]); bx = fig.add_axes([0.78, 0.57, 0.21, 0.36])
-cats = ["neighbouring\ncanonical side chains", "parent atoms\n(unmodified prediction)", "added atoms\nof the PTM"]
+cats = ["distal atoms of neigh-\nbouring canonical residues", "parent atoms\n(unmodified prediction)", "added atoms\nof the PTM"]
 for j in range(3):
     if j == 2: ax.axvspan(j - 0.48, j + 0.48, color=PALE, zorder=0, lw=0)
     for i, m in enumerate(M):
@@ -33,7 +34,7 @@ for v, lab, ls in ((FLOOR, "floor", "--"), (CATA, "catastrophic", "-"), (GUESS, 
     ax.axhline(v, color=MUTED, lw=0.8, ls=ls, zorder=1); ax.text(2.52, v, lab, fontsize=6.8, color=MUTED, va="center")
 ax.set_xticks(range(3)); ax.set_xticklabels(cats, fontsize=7.8); ax.tick_params(axis="x", length=0); ax.set_xlim(-0.5, 2.5)
 ax.set_ylabel("RMSD to crystal, local frame (Å)"); ax.grid(axis="y", color=GRID, lw=0.6); ax.set_axisbelow(True)
-title(ax, "A", "All-atom models err only at the added atoms", "dots: sites; bars: medians; RareFold misplaces every side chain")
+title(ax, "A", "All-atom models err at the added atoms", "dots: sites; bars: medians; canonical: atoms beyond Cγ; RareFold errs everywhere")
 ax.legend(handles=[Line2D([], [], marker=MK[m], ls="", color=COL[m], markersize=5.5, label=NAME[m]) for m in M], loc="upper left",
           ncol=2, frameon=False, fontsize=7.2, handletextpad=0.3, columnspacing=0.8)
 cl = [r for r in csv.DictReader(open(f"{BASE}/benchmark/r28_clash.tsv"), delimiter="\t") if r["chem"] == "oxidation" and float(r["rmsd_added"]) > 2]
