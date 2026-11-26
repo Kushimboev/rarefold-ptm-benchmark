@@ -1,0 +1,7 @@
+level	category	n	note
+site (n = 73)	chemical: ≥ 50 % of the lysines of the chain methylated	11	criterion (i)
+site (n = 73)	chemical: entry text mentions reductive methylation	0	criterion (ii)
+site (n = 73)	biological: UniProt annotates methylation at the position	46	every such annotation carries ECO:0007829 (imported from PDB structures)
+site (n = 73)	undetermined	16	neither criterion met
+protein (n = 6)	chemical by the pre-specified criterion	1	Q55410, methylated lysine fraction 0.83
+protein (n = 6)	evidence of biological methylation independent of the PDB	0	–

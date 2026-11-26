@@ -1,0 +1,6 @@
+level	category	n
+site (n = 34)	UniProt modified-residue annotation present, evidence ECO:0007829 only (imported from PDB)	12
+site (n = 34)	no modified-residue annotation at the mapped UniProt position	22
+protein (n = 25)	annotation present, PDB-derived evidence only	10
+protein (n = 25)	no annotation	15
+protein (n = 25)	evidence for the oxidation independent of the PDB	0
