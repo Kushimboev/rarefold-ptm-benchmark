@@ -60,11 +60,25 @@ for sd in sorted(glob.glob(f"{BM}/run_af3/*/")):
     if s.startswith("_"): continue
     for k in ("mod", "canon"):
         put("alphafold3", s, k, [x for x in glob.glob(f"{sd}{k}/{s}_{k}_*") if not x.endswith("_data.json")])
+# R37: qo'shimcha seedlar 1-4 (har biri 5 namuna; seed 42 = yuqoridagi *_5samples)
+for sd in sorted(glob.glob(f"{BM}/run_boltz_seeds/seed*/[A-Z]*/mod/boltz_results_*/predictions/*/")):
+    seed = sd.split("/run_boltz_seeds/")[1].split("/")[0]; s = os.path.basename(sd.rstrip("/"))[:-4]
+    put(f"boltz2_seeds/{seed}", s, "mod", [x for x in glob.glob(f"{sd}*") if not x.endswith(".p5.pdb") and not os.path.basename(x).startswith(("pae_", "pde_"))])
+for sd in sorted(glob.glob(f"{BM}/run_chai_seeds/seed*/[A-Z]*/")):
+    seed = sd.split("/run_chai_seeds/")[1].split("/")[0]; s = os.path.basename(sd.rstrip("/"))
+    put(f"chai1_seeds/{seed}", s, "mod", [x for x in glob.glob(f"{sd}mod/*") if x.endswith((".cif", ".npz", "selected.json"))])
+for sd in sorted(glob.glob(f"{BM}/run_af3_s5_seeds/_out/*_mod/")):
+    s = os.path.basename(sd.rstrip("/"))[:-4]
+    put("alphafold3_seeds", s, "mod", glob.glob(f"{sd}*_ranking_scores.csv"))
+    for smp in sorted(glob.glob(f"{sd}seed-*_sample-*/")):
+        put("alphafold3_seeds", s, "mod/" + os.path.basename(smp.rstrip("/")),
+            [x for x in glob.glob(f"{smp}*") if x.endswith(("_model.cif", "summary_confidences.json"))])
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
-for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")]:
+for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")] + glob.glob(f"{BM}/r3[4-9]_*.tsv") + glob.glob(f"{BM}/r3[4-9]_summary.txt"):
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)] + [f"{B}/paper/RareFold_PTM_supplement_v2.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)] + [f"{B}/paper/RareFold_PTM_supplement_v4.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
+shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
 for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"): cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
 for f in glob.glob(f"{B}/patches/*"):
@@ -90,3 +104,12 @@ tot = 0; cnt = 0
 for p in glob.glob(f"{OUT}/**/*", recursive=True):
     if os.path.isfile(p): tot += os.path.getsize(p); cnt += 1
 print(f"fayllar {cnt}, hajm {tot/1e6:.0f} MB")
+# arxiv + sha256 (Zenodo'ga shu uchta fayl yuklanadi: README.md, .tar.gz, .sha256)
+import subprocess
+TGZ = f"{OUT}.tar.gz"
+subprocess.run(["tar", "-C", os.path.dirname(OUT), "-czf", TGZ, os.path.basename(OUT)], check=True)
+h = hashlib.sha256()
+with open(TGZ, "rb") as fh:
+    for chunk in iter(lambda: fh.read(1 << 20), b""): h.update(chunk)
+open(f"{TGZ}.sha256", "w").write(f"{h.hexdigest()}  {os.path.basename(TGZ)}\n")
+print(f"arxiv {os.path.getsize(TGZ)/1e6:.0f} MB, sha256 {h.hexdigest()[:12]}")
