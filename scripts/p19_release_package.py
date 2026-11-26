@@ -80,13 +80,13 @@ for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)] 
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
-for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"): cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
+SKIP_SCRIPTS = {"p37_public_export.py", "p38_clean_sources.py", "sync.sh", "drive_sync.sh"}  # ichki/infratuzilma, relizga kirmaydi
+for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"):
+    if os.path.basename(f) not in SKIP_SCRIPTS: cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
 for f in glob.glob(f"{B}/patches/*"):
     if os.path.isfile(f): cp(f, f"{OUT}/code/patches/{os.path.basename(f)}")
-reja = open(f"{B}/REJA.md").read()
-m = re.search(r"^## §5\b.*?(?=^## §\d)", reja, re.S | re.M)
 os.makedirs(f"{OUT}/decision_rules", exist_ok=True)
-open(f"{OUT}/decision_rules/REJA_section5_decision_rules.md", "w").write(m.group(0) if m else "")
+cp(f"{B}/paper/decision_rules.md", f"{OUT}/decision_rules/decision_rules.md")
 # AF3 Output Terms §5: har AF3 papkasida shartlar nusxasi + "Legally Binding Terms of Use" matni
 LBT = ("By using this information, you agree to AlphaFold 3 Output Terms of Use found at\n"
        "https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md.\n\n"
