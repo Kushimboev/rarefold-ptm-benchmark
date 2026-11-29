@@ -43,7 +43,7 @@ def fig(name, h_cm, title, shows, read):
 p = d.add_paragraph(); r = p.add_run("Do AI structure predictors put modified residues where crystallography finds them?")
 r.bold = True; r.font.size = Pt(15); p.paragraph_format.space_after = Pt(2)
 P("An overview of the RareFold_PTM benchmark, written to be read before the manuscript.", 10.5, italic=True, after=2)
-P("S. Qoshimboyev, J. Razzokov  ·  26 November 2026  ·  preprint submitted to bioRxiv (BIORXIV/2026/769521)  ·  data and code: doi.org/10.5281/zenodo.24490115", 9, grey=True, after=10)
+P("S. Qoshimboyev, J. Razzokov  ·  26 November 2026  ·  preprint on bioRxiv: doi.org/10.64898/2026.11.26.769521  ·  data and code: doi.org/10.5281/zenodo.24490115", 9, grey=True, after=10)
 
 H("1. The question, and why it is ours", 13, 4)
 P("AI structure predictors now accept post-translationally modified residues. You declare the modification in the input "
@@ -155,7 +155,7 @@ P("Two reproducibility findings sit in the Methods rather than in the title: Rar
   "produces a different atom set in each.", after=8)
 
 H("9. Where it stands")
-P("The preprint is with bioRxiv (screening takes one to two days). The data package — inputs, alignments, all predictions "
+P("The preprint is posted on bioRxiv (27 November 2026, doi.org/10.64898/2026.11.26.769521). The data package — inputs, alignments, all predictions "
   "of all four models, per-site tables, scripts and the dated rules — is public at doi.org/10.5281/zenodo.24490115, and the "
   "analysis code at github.com/Kushimboev/rarefold-ptm-benchmark. The target journal is Proteins: Structure, Function, and "
   "Bioinformatics (Wiley; subscription route, no article-processing charge), with JCIM and JMGM as alternatives.")
