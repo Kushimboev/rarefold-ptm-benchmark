@@ -11,7 +11,8 @@ for MODE in 1s s5; do export RFPTM_MAIN=$MODE
   run p14_$MODE $P scripts/p14_r26_auroc.py
   run p15_$MODE $P scripts/p15_final_table.py
 done; export RFPTM_MAIN=s5
-for s in p11_calib_global_local p12_crystal_context p16_r28_clash p18_table1_ci p22_r30_allclass p23_sampling_ranking p26_filter_sensitivity p27_r34_matched_control p28_r35_density p29_r36_atom_plddt p31_r38_ox_origin; do run $s $P scripts/$s.py; done
+for s in p11_calib_global_local p16_r28_clash p18_table1_ci p22_r30_allclass p26_filter_sensitivity p27_r34_matched_control p31_r38_ox_origin; do run $s $P scripts/$s.py; done
+for s in p12_crystal_context p23_sampling_ranking p28_r35_density p29_r36_atom_plddt; do run $s $C scripts/$s.py; done   # gemmi -> chai1 muhiti
 run p24_r32_methyl_origin $C scripts/p24_r32_methyl_origin.py
 run p21_supplement_tables $P scripts/p21_supplement_tables.py
 run p32_supp_r34_r38 $P scripts/p32_supp_r34_r38.py

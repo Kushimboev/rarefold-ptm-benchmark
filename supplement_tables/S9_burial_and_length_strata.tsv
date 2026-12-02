@@ -1,8 +1,8 @@
 model	stratum	sites	median added-atom RMSD (Å)	> 2 Å (%)
-RareFold	buried (RSA < 20 %)	21	2.55	76
+RareFold	buried (RSA < 20 %)	20	2.55	75
 RareFold	exposed	8	3.82	100
 RareFold	chain ≤ 256	9	2.55	78
-RareFold	chain 257–600	17	3.15	82
+RareFold	chain 257–600	16	3.39	81
 RareFold	chain > 600	3	2.74	100
 Boltz-2	buried (RSA < 20 %)	23	1.39	35
 Boltz-2	exposed	9	2.29	56

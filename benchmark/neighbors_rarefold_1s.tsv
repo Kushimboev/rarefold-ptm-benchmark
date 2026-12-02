@@ -14,7 +14,6 @@ CSD_9n2w_A_119	oxidation	2.037	10
 CSD_9qcy_A_255	oxidation	1.902	12
 CSD_9rgu_D_225	oxidation	1.501	13
 CSD_9uu9_A_174	oxidation	2.062	12
-CSO_12lg_A_231	oxidation	1.009	11
 CSO_28ub_A_7	oxidation	1.789	13
 CSO_28ub_A_84	oxidation	2.742	14
 CSO_44nr_A_107	oxidation	2.058	14
@@ -38,7 +37,6 @@ CSO_9zqv_A_93	oxidation	2.242	14
 CSS_28mt_A_21	persulfide	1.349	12
 CSS_9ddd_A_373	persulfide	1.651	13
 LLP_10yn_A_224	other	1.612	13
-LLP_21ft_A_292	other	2.162	13
 LLP_21kb_A_210	other	2.004	12
 LLP_31ss_A_210	other	2.120	12
 LLP_36gy_A_42	other	1.600	13
@@ -46,11 +44,9 @@ LLP_9aub_A_337	other	1.833	13
 LLP_9ddd_A_233	other	2.386	10
 LLP_9gh9_A_289	other	1.633	13
 LLP_9j7q_A_196	other	1.622	13
-LLP_9lep_A_202	other	2.268	10
 LLP_9o50_A_224	other	1.665	13
 LLP_9pep_A_295	other	1.368	11
 LLP_9rj1_A_48	other	1.516	14
-LLP_9t6a_A_277	other	2.112	13
 LLP_9wro_A_293	other	2.098	12
 LLP_9x4u_A_222	other	2.605	14
 LLP_9x7y_A_50	other	1.972	15
@@ -70,8 +66,10 @@ MLY_9d1l_A_398	methyl	1.313	11
 MLY_9d1l_A_41	methyl	1.869	12
 MLY_9d1l_A_46	methyl	2.134	13
 MLY_9d1l_A_495	methyl	2.469	15
+MLY_9d1l_A_555	methyl	2.196	15
+MLY_9d1l_A_557	methyl	2.630	14
+MLY_9d1l_A_565	methyl	2.432	12
 MLY_9d1l_A_74	methyl	2.496	14
-MLY_9d1m_A_10	methyl	2.194	12
 MLY_9d1m_A_265	methyl	2.779	11
 MLY_9d1m_A_306	methyl	2.327	15
 MLY_9d1m_A_485	methyl	2.786	15
@@ -101,7 +99,8 @@ MLY_9wp7_A_68	methyl	2.304	14
 MLY_9wp7_A_98	methyl	1.925	15
 MLY_9wp7_B_265	methyl	2.237	11
 MLY_9wp7_B_280	methyl	2.631	13
-MLZ_21ee_B_9	methyl	1.808	3
+MLZ_8ye8_C_7	methyl	1.180	4
+MLZ_9d1k_B_269	methyl	2.273	15
 MLZ_9d1k_B_77	methyl	1.975	15
 MLZ_9d1k_C_207	methyl	2.469	13
 MLZ_9d1k_D_47	methyl	2.954	15
@@ -118,6 +117,7 @@ MLZ_9d1n_A_531	methyl	1.876	15
 MLZ_9d1n_A_557	methyl	2.220	14
 MLZ_9d1o_A_399	methyl	1.651	11
 MLZ_9d1o_A_41	methyl	2.214	13
+MLZ_9d1o_A_74	methyl	2.974	14
 MLZ_9d1r_A_537	methyl	1.881	16
 OCS_9ubf_A_46	oxidation	1.742	15
 PCA_9gxz_A_21	other	2.839	8

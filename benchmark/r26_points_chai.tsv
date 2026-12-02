@@ -139,7 +139,6 @@ ptm	Q25252	methyl	91.60	1
 ptm	Q25252	methyl	89.70	1
 ptm	A0A0D0G9C2	oxidation	82.70	0
 ptm	Q180M8	oxidation	88.30	0
-ptm	D3KU00	other	48.40	0
 ptm	A0A086T4F9	other	63.00	0
 ptm	A0ABC9N7E0	phospho	90.00	0
 ptm	Q9NUL5	phospho	78.00	0
@@ -1992,14 +1991,6 @@ canonical	Q180M8	oxidation	95.04	0
 canonical	Q180M8	oxidation	98.00	0
 canonical	Q180M8	oxidation	97.79	0
 canonical	Q180M8	oxidation	96.44	0
-canonical	D3KU00	other	45.12	1
-canonical	D3KU00	other	45.58	0
-canonical	D3KU00	other	46.24	1
-canonical	D3KU00	other	48.02	0
-canonical	D3KU00	other	48.85	0
-canonical	D3KU00	other	49.07	1
-canonical	D3KU00	other	50.71	1
-canonical	D3KU00	other	50.87	1
 canonical	A0A086T4F9	other	68.34	0
 canonical	A0A086T4F9	other	82.29	0
 canonical	A0A086T4F9	other	94.90	0

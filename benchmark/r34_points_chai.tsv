@@ -139,7 +139,6 @@ ptm	Q25252	methyl	-	91.60	-	1
 ptm	Q25252	methyl	-	89.70	-	1
 ptm	A0A0D0G9C2	oxidation	-	82.70	-	0
 ptm	Q180M8	oxidation	-	88.30	-	0
-ptm	D3KU00	other	-	48.40	-	0
 ptm	A0A086T4F9	other	-	63.00	-	0
 ptm	A0ABC9N7E0	phospho	-	90.00	-	0
 ptm	Q9NUL5	phospho	-	78.00	-	0
@@ -1403,14 +1402,6 @@ canonical_dplus	Q180M8	oxidation	LEU	98.36	0.214	0
 canonical_dplus	Q180M8	oxidation	GLN	95.04	0.188	0
 canonical_dplus	Q180M8	oxidation	TRP	98.00	0.306	0
 canonical_dplus	Q180M8	oxidation	TYR	96.44	0.380	0
-canonical_dplus	D3KU00	other	GLN	45.12	2.891	1
-canonical_dplus	D3KU00	other	GLU	45.58	0.848	0
-canonical_dplus	D3KU00	other	TYR	46.24	5.809	1
-canonical_dplus	D3KU00	other	LEU	48.02	1.718	0
-canonical_dplus	D3KU00	other	ASN	48.85	1.055	0
-canonical_dplus	D3KU00	other	ASN	49.07	3.130	1
-canonical_dplus	D3KU00	other	ASN	50.71	3.211	1
-canonical_dplus	D3KU00	other	GLN	50.87	4.469	1
 canonical_dplus	A0A086T4F9	other	GLU	68.34	0.676	0
 canonical_dplus	A0A086T4F9	other	LEU	94.90	0.049	0
 canonical_dplus	A0A086T4F9	other	ASN	92.02	1.296	0

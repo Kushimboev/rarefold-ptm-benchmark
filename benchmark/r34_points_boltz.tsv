@@ -1,4 +1,5 @@
 kind	uniprot	chem	resname	plddt	rmsd	catastrophic
+ptm	P0C6L3	acetyl	-	84.40	-	1
 ptm	P09769	adduct	-	87.80	-	0
 ptm	C3W5S0	adduct	-	97.70	-	0
 ptm	Q9NVS9	adduct	-	90.90	-	0
@@ -149,6 +150,7 @@ ptm	Q9NUL5	phospho	-	89.80	-	0
 ptm	Q13177	phospho	-	89.00	-	0
 ptm	P05164	adduct	-	76.80	-	1
 ptm	Q04UP1	adduct	-	93.30	-	1
+canonical_dplus	P0C6L3	acetyl	ARG	85.52	1.729	0
 canonical_dplus	P09769	adduct	LEU	95.61	1.303	0
 canonical_dplus	P09769	adduct	LYS	94.32	2.953	1
 canonical_dplus	P09769	adduct	ILE	95.60	0.390	0

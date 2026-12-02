@@ -1,6 +1,6 @@
 model	set	n	uniprot	added	cat	neigh
-rarefold	all sites (main analysis)	29	21	2.772	82.8	2.106
-rarefold	occupancy 1.0, B < 2 × median, chain ≤ 800	21	13	3.142	76.2	2.136
+rarefold	all sites (main analysis)	28	20	2.942	82.1	2.121
+rarefold	occupancy 1.0, B < 2 × median, chain ≤ 800	20	12	3.146	75.0	2.159
 boltz	all sites (main analysis)	32	24	1.510	40.6	0.242
 boltz	occupancy 1.0, B < 2 × median, chain ≤ 800	22	15	1.947	50.0	0.217
 chai	all sites (main analysis)	34	25	1.337	29.4	0.248

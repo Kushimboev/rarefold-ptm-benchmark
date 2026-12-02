@@ -76,6 +76,7 @@ MLY_9d1l_A_396	methyl	0.147	11
 MLY_9d1l_A_398	methyl	0.182	11
 MLY_9d1l_A_41	methyl	0.222	12
 MLY_9d1l_A_46	methyl	0.254	13
+MLY_9d1l_A_467	methyl	0.262	12
 MLY_9d1l_A_495	methyl	0.147	15
 MLY_9d1l_A_555	methyl	0.168	15
 MLY_9d1l_A_557	methyl	0.196	14
@@ -139,7 +140,6 @@ MLZ_9d1r_A_537	methyl	0.255	16
 OCS_9ubf_A_46	oxidation	0.117	15
 PCA_28tf_A_1	other	0.148	8
 PCA_9gxz_A_21	other	0.330	8
-PCA_9xm1_A_1	other	0.282	8
 SEP_9hi4_C_37	phospho	0.130	13
 SEP_9kbo_A_249	phospho	0.204	11
 SEP_9kbo_A_256	phospho	0.536	9
@@ -147,4 +147,5 @@ TPO_9gy2_A_190	phospho	0.202	14
 TPO_9kbo_A_250	phospho	0.258	10
 TPO_9kbo_A_253	phospho	0.536	9
 TPO_9ws3_A_179	phospho	0.242	15
+YCM_29to_B_41	adduct	0.531	9
 YCM_9cyn_A_140	adduct	0.263	13
