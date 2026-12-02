@@ -7,7 +7,10 @@ import os, glob, shutil, json, re, sys, tarfile, hashlib
 B = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{B}/benchmark"
 REL = os.environ.get("RFPTM_REL", "v2")   # v1 publish qilingan (2026-11-26); v2 — tashqi taqrizdan keyin (2026-12-02)
 OUT = f"{B}/release/RareFold_PTM_data_{REL}"
-BUG = "canon_bug_"   # 2026-12-02: eski (bug'li) canon chiqishlari — paketga KIRMAYDI
+BUG = "canon_bug_"
+import csv as _csv
+# 2-raund (2026-12-02): Chai-1/AF3 1-namunali run'lar faqat oksidlanish saytlarida ishlatiladi (Methods 2.3); qolganlari paketga kirmaydi
+OXS = {r["site"] for r in _csv.DictReader(open(f"{B}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if r["chem_class"] == "oxidation"}   # 2026-12-02: eski (bug'li) canon chiqishlari — paketga KIRMAYDI
 if os.path.exists(OUT): shutil.rmtree(OUT)
 def cp(src, dst):
     os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst)
@@ -23,9 +26,13 @@ for d in ("sites", "sites_seen", "sites2"):
 for sub, pat in (("boltz_yaml", "run_boltz/*/*/*.yaml"), ("boltz_yaml_5samples", "run_boltz_s5/*/*/*.yaml"), ("chai_fasta", "run_chai/*/*/*.fasta"),
                  ("chai_fasta_5samples", "run_chai_s5/*/*/*.fasta")):
     for f in glob.glob(f"{BM}/{pat}"):
-        if BUG not in f: cp(f, f"{OUT}/inputs/{sub}/{os.path.basename(f)}")
+        if BUG in f or (sub == "chai_fasta" and f.split("/run_chai/")[1].split("/")[0] not in OXS): continue
+        cp(f, f"{OUT}/inputs/{sub}/{os.path.basename(f)}")
 for f in glob.glob(f"{BM}/run_boltz_seeds/seed*/*/*/*.yaml"): cp(f, f"{OUT}/inputs/boltz_yaml_seeds/{f.split('/run_boltz_seeds/')[1].split('/')[0]}/{os.path.basename(f)}")
-for f in glob.glob(f"{BM}/run_chai_seeds/seed*/*/*/*.fasta"): cp(f, f"{OUT}/inputs/chai_fasta_seeds/{f.split('/run_chai_seeds/')[1].split('/')[0]}/{os.path.basename(f)}")
+for sd in glob.glob(f"{BM}/run_chai_seeds/seed*/[A-Z]*/"):   # seed FASTA = 5-namunali mod FASTA (ketma-ketlik bir xil); yo'q bo'lsa o'sha bilan to'ldiriladi
+    seed = sd.split("/run_chai_seeds/")[1].split("/")[0]; s = os.path.basename(sd.rstrip("/"))
+    src = glob.glob(f"{sd}mod/*.fasta") or glob.glob(f"{BM}/run_chai_s5/{s}/mod/*.fasta")
+    if src: cp(src[0], f"{OUT}/inputs/chai_fasta_seeds/{seed}/{s}_mod.fasta")
 # AlphaFold 3 JSON butun MSA ni o'z ichiga oladi (har biri bir necha MB) — paketga kirmaydi; `p13_af3.py prep` bilan msa/ va sites2/ dan aynan qayta yasaladi
 # 3. MSA (a3m + fasta + guruh xaritalari)
 for f in glob.glob(f"{BM}/msa/*.a3m") + glob.glob(f"{BM}/msa/*.fasta") + glob.glob(f"{BM}/msa/*.json"):
@@ -45,7 +52,7 @@ for tag, root in (("boltz2", "run_boltz"), ("boltz2_seen_control", "run_boltz_se
         put(tag, m.group(1), m.group(2), fs)
 for sd in sorted(glob.glob(f"{BM}/run_chai/*/")):
     s = os.path.basename(sd.rstrip("/"))
-    if s.startswith("_"): continue
+    if s.startswith("_") or s not in OXS: continue
     for k in ("mod", "canon"): put("chai1", s, k, glob.glob(f"{sd}{k}/pred.model_idx_0.cif") + glob.glob(f"{sd}{k}/scores.model_idx_0.npz"))
 for sd in sorted(glob.glob(f"{BM}/run_chai_s5/*/")):          # R29: hamma 5 namuna + ballar + tanlov
     s = os.path.basename(sd.rstrip("/"))
@@ -62,7 +69,7 @@ for sd in sorted(glob.glob(f"{BM}/run_af3_s5/_samples/*_mod/")):   # R31: AF3 ni
             [x for x in glob.glob(f"{smp}*") if x.endswith(("_model.cif", "summary_confidences.json"))])
 for sd in sorted(glob.glob(f"{BM}/run_af3/*/")):
     s = os.path.basename(sd.rstrip("/"))
-    if s.startswith("_"): continue
+    if s.startswith("_") or s not in OXS: continue
     for k in ("mod", "canon"):
         put("alphafold3", s, k, [x for x in glob.glob(f"{sd}{k}/{s}_{k}_*") if not x.endswith("_data.json")])
 # R37: qo'shimcha seedlar 1-4 (har biri 5 namuna; seed 42 = yuqoridagi *_5samples)
@@ -81,11 +88,13 @@ for sd in sorted(glob.glob(f"{BM}/run_af3_s5_seeds/_out/*_mod/")):
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
 for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/r33_*.tsv") + glob.glob(f"{BM}/r41_*.tsv") + glob.glob(f"{BM}/r42_*.json") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")] + glob.glob(f"{BM}/r3[4-9]_*.tsv") + glob.glob(f"{BM}/r3[4-9]_summary.txt"):
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x)] + [f"{B}/paper/RareFold_PTM_supplement_v5.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and os.path.basename(x) != "captions.json"] + [f"{B}/paper/RareFold_PTM_supplement_v5.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy|data)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
-SKIP_SCRIPTS = {"p37_public_export.py", "p38_clean_sources.py", "sync.sh", "drive_sync.sh", "watch_run.sh"}  # ichki/infratuzilma, relizga kirmaydi
+SKIP_SCRIPTS = {"p37_public_export.py", "p38_clean_sources.py", "sync.sh", "drive_sync.sh", "watch_run.sh",   # ichki/infratuzilma
+                "p19_release_package.py", "p25_zenodo.py", "p36_biorxiv_build.py", "p39_overview_doc.py", "chain_r37_4090.sh", "chain_r37_4090_chai.sh",
+                "fig1_modelfree.py", "fig2_failure_modes.py", "fig3_overconfidence.py", "fig4_anatomy.py"}   # 2-raund: paketga kirmaydi (eski v1 figuralari ham)  # ichki/infratuzilma, relizga kirmaydi
 for f in glob.glob(f"{B}/scripts/*.py") + glob.glob(f"{B}/scripts/*.sh"):
     if os.path.basename(f) not in SKIP_SCRIPTS: cp(f, f"{OUT}/code/scripts/{os.path.basename(f)}")
 for f in glob.glob(f"{B}/scripts/review25/*"): cp(f, f"{OUT}/code/scripts/review25/{os.path.basename(f)}")
