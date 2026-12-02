@@ -261,10 +261,11 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
             r_canpar = v if v is not None else ""
 
     # R18: backbone darvozasi (nishon atrofida, canon bashorati bo'yicha — u butun zanjirni beradi)
-    bbw, nwin = bb_window(pc, m["pdb"], m["chain"], int(m["res_num"]))
-    if bbw is None:
-        bbw2, _ = bb_window(pm, m["pdb"], m["chain"], int(m["res_num"]))
-        bbw = bbw2
+    bbw_c, nwin = bb_window(pc, m["pdb"], m["chain"], int(m["res_num"]))
+    bbw_m, nwin_m = bb_window(pm, m["pdb"], m["chain"], int(m["res_num"]))
+    # 2026-12-02 (tashqi taqriz, R18 talqini): R18_GATE=mod -> darvoza baholanadigan `mod` bashorat bo'yicha; canon -> eski xatti-harakat
+    if os.environ.get("R18_GATE", "canon") == "mod" and bbw_m is not None: bbw, nwin = bbw_m, nwin_m
+    else: bbw = bbw_c if bbw_c is not None else bbw_m
     gate = int(bbw is not None and bbw <= 1.0)
 
     fa, fp = FLOOR_A.get(code), FLOOR_P.get(code)
@@ -285,11 +286,12 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
                      plddt_canon=(round(pl_can, 1) if pl_can else ""),
                      dplddt=(round(pl_can - pl_mod, 1) if (pl_mod and pl_can) else ""),
                      floor_added=fa, oracle_added=orc, modal_added=mo, skill=S,
-                     bb_window=(round(bbw, 3) if bbw is not None else ""), bb_gate=gate))
+                     bb_window=(round(bbw, 3) if bbw is not None else ""), bb_gate=gate,
+                     bb_window_canon=(round(bbw_c, 3) if bbw_c is not None else ""), bb_window_mod=(round(bbw_m, 3) if bbw_m is not None else "")))
 
 cols = ("site code status group chem buried chain_len leak rmsd_added rmsd_parent rmsd_all "
         "n_added_exp n_added_pred complete mod_vs_canon_parent plddt_mod plddt_canon dplddt "
-        "floor_added oracle_added modal_added skill bb_window bb_gate rmsd_canon_parent").split()
+        "floor_added oracle_added modal_added skill bb_window bb_gate rmsd_canon_parent bb_window_canon bb_window_mod").split()
 with open(f"{BASE}/benchmark/results_{MODEL}.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
