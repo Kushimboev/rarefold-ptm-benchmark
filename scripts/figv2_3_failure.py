@@ -60,7 +60,7 @@ cx.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, 0.02), fontsize=7,
 dx.imshow(mpimg.imread(f"{FIG}/anatomy/OCS_9ubf_A_46_b.png")[230:790, 140:800]); dx.axis("off")
 title(dx, "D", "A dictionary flag deletes an oxygen", "OCS 46, PDB 9UBF, viewed down the sulfur")
 hb = [Line2D([], [], marker="o", ls="", color="red", label="crystal: three oxygens"),
-      Line2D([], [], marker="o", ls="", color=COL["af3"], label="AlphaFold 3, Chai-1: three"),
+      Line2D([], [], marker="o", ls="", color=COL["af3"], label="AlphaFold 3: three (Chai-1 likewise, not drawn)"),
       Line2D([], [], marker="o", ls="", color=COL["boltz"], label="Boltz-2: two (CCD leaving atom)")]
 dx.legend(handles=hb, loc="upper center", bbox_to_anchor=(0.5, 0.02), fontsize=7, frameon=False)
 save(fig, "fig3_failure"); print("ok", {m: [round(float(np.median(v)), 2) for v in data[m]] for m in M})

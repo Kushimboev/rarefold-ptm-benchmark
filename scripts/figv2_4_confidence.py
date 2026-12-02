@@ -28,24 +28,38 @@ ax.set_ylabel("catastrophic, > 2 Å (%)"); ax.set_ylim(0, 100); ax.grid(axis="y"
 title(ax, "A", "PTM error stays high at high confidence", "oxidised Cys/Met; solid: PTM, dashed: matched canonical atoms")
 ax.legend(handles=[Line2D([], [], marker=MK[m], ls="-", color=COL[m], markersize=5, label=NAME[m]) for m in M], loc="upper right",
           frameon=False, fontsize=7, ncol=2, columnspacing=0.8, handlelength=1.4, bbox_to_anchor=(1.0, 1.0))
+# v5 (2026-12-02, tashqi taqriz M4): har qatorda nisbat va 95 % CI (S14, oldindan yozilgan; metilsiz — R42, post hoc); CI 1 ni o'z ichiga olsa xira
+import json as _json
+S14 = {(r[0], r[1]): r for r in csv.reader(open(f"{BASE}/paper/supplement/S14_matched_distal_control.tsv"), delimiter="\t")}
+R42 = _json.load(open(f"{BASE}/benchmark/r42_strata.json"))
+def _ci(s):   # "2.3 [1.1–4.0]" -> (2.3, 1.1, 4.0)
+    a, b = s.split(" [", 1); lo, hi = b.rstrip("]").split("–"); return float(a), float(lo), float(hi)
 rowsB = []
-for grp, f in (("oxidation", lambda r: r["chem"] == "oxidation"), ("all classes", lambda r: True)):
+for grp, f, src in (("oxidised Cys/Met", lambda r: r["chem"] == "oxidation", "oxidised Cys/Met"), ("all PTM classes", lambda r: True, "all classes"),
+                    ("no methyl-lysine (post hoc)", lambda r: r["chem"] != "methyl", None)):
     for m in M[1:]:
         p, npn = rate([r for r in pts[m] if r["kind"] == "ptm" and f(r)], 90, 101)
         c, ncn = rate([r for r in pts[m] if r["kind"] == "canonical" and f(r)], 90, 101)
-        rowsB.append((grp, m, p, c, npn))
-for k, (grp, m, p, c, n) in enumerate(rowsB):
-    y = len(rowsB) - 1 - k - (0.6 if grp == "all classes" else 0)
+        if src: q, lo, hi = _ci(S14[(NAME[m], src)][10])
+        else: x = R42[m]["A2"]["no_methyl"]; q, lo, hi = x["ratio"], x["ratio_ci"][0], x["ratio_ci"][1]
+        rowsB.append((grp, m, p, c, npn, q, lo, hi))
+GAP = 0.7; ys = []
+for k, row in enumerate(rowsB):
+    g = [r[0] for r in rowsB].index(row[0]) // 3
+    ys.append(len(rowsB) - 1 - k - g * GAP)
+for y, (grp, m, p, c, n, q, lo, hi) in zip(ys, rowsB):
+    sig = round(lo, 1) > 1.0; col = INK if sig else MUTED
     bx.plot([c, p], [y, y], color=GRID, lw=4, solid_capstyle="round", zorder=1)
-    bx.scatter([c], [y], marker=MK[m], s=34, facecolor="white", edgecolor=COL[m], lw=1.4, zorder=3)
-    bx.scatter([p], [y], marker=MK[m], s=40, color=COL[m], zorder=3)
-    bx.text(p + 2.5, y, f"{p:.0f} %", va="center", fontsize=7.2, color=INK)
-    bx.text(-1.5, y, NAME[m], va="center", ha="right", fontsize=7.6, color=INK)
-for grp, y in (("oxidised Cys/Met", 5.45), ("all PTM classes", 1.85)):
-    bx.text(-1.5, y, grp, ha="right", va="center", fontsize=7.4, color=MUTED, fontstyle="italic")
-bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 62); bx.set_ylim(-1.1, 5.9)
+    bx.scatter([c], [y], marker=MK[m], s=30, facecolor="white", edgecolor=COL[m], lw=1.3, zorder=3, alpha=1 if sig else 0.55)
+    bx.scatter([p], [y], marker=MK[m], s=36, color=COL[m], zorder=3, alpha=1 if sig else 0.55)
+    bx.text(max(p, c) + 2.0, y, f"{p:.0f} %  {q:.1f}× [{lo:.1f}–{hi:.1f}]", va="center", fontsize=6.6, color=col)
+    bx.text(-1.5, y, NAME[m], va="center", ha="right", fontsize=7.2, color=INK)
+for gi, grp in enumerate(dict.fromkeys(r[0] for r in rowsB)):
+    y0 = ys[gi * 3] + 0.55
+    bx.text(-1.5, y0, grp, ha="right", va="center", fontsize=6.9, color=MUTED, fontstyle="italic")
+bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 80); bx.set_ylim(min(ys) - 0.7, max(ys) + 0.9)
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)"); bx.grid(axis="x", color=GRID, lw=0.6); bx.set_axisbelow(True)
-title(bx, "B", "Confident placements fail more often", "○ matched canonical atoms  ● PTM added atoms")
+title(bx, "B", "Catastrophic placements at pLDDT ≥ 90", "○ canonical  ● PTM; ratio [95 % CI], faded if CI reaches 1")
 S = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r31_samples.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation": S[(r["model"], r["site"])].append((int(r["top"]), float(r["rmsd_added"])))
@@ -69,4 +83,4 @@ cx.set_xlim(-1, x - 1.0); cx.set_ylim(0, 6.2); cx.set_ylabel("added-atom RMSD (�
 cx.text(x - 1.3, 0.5, "within 1 Å", ha="right", va="center", fontsize=7.2, color=MUTED); cx.text(x - 1.3, 2.15, "catastrophic", ha="right", va="bottom", fontsize=7.2, color=MUTED)
 title(cx, "C", "Within one seed, the correct rotamer is rarely sampled",
       "every top-ranked catastrophic oxidation site; ● top-ranked sample, ○ the other four; black ring: a sample within 1 Å")
-save(fig, "fig4_confidence"); print("ok", [(g, m, round(p), round(c, 1)) for g, m, p, c, n in rowsB])
+save(fig, "fig4_confidence"); print("ok", [(g, m, round(p), round(c, 1), round(q, 1)) for g, m, p, c, n, q, lo, hi in rowsB])
