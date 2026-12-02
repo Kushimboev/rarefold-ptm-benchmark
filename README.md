@@ -1,50 +1,39 @@
-# RareFold_PTM — do PTM-aware structure predictors actually place modified residues correctly?
+# RareFold_PTM — do structure predictors place post-translationally modified residues correctly?
 
-Independent benchmark: do structure predictors that advertise noncanonical / post-translationally
-modified residues (RareFold's 49-letter alphabet, Boltz-2 via CCD codes) place those side chains
-where crystallography says they are — and does their confidence know when they are wrong?
+A benchmark of how AI structure predictors place the side chains of post-translationally modified (PTM) residues,
+measured against crystal structures released after every model's training cut-off, and of whether the models'
+confidence reveals when the placement is wrong.
 
-**Ground truth is experimental**: PDB crystal structures, not another model's numbers.
-No wet lab, no GPU fine-tuning.
+- **Preprint:** bioRxiv, DOI [10.64898/2026.11.26.769521](https://doi.org/10.64898/2026.11.26.769521)
+- **Data package** (predictions, inputs, derived tables, code snapshot): Zenodo, DOI [10.5281/zenodo.24490115](https://doi.org/10.5281/zenodo.24490115)
 
-## The three questions
-1. **Placement** — is the modified side chain in the right place (all-atom RMSD, χ angles),
-   or does the model predict the canonical parent residue and graft the modification on?
-2. **Calibration** — does per-residue confidence (plDDT / Boltz confidence) predict the error
-   *at that residue*?
-3. **Physics link** — does the WT → modified change in prediction/confidence track the
-   destabilisation that MD measures? (A negative answer is a publishable result and useful to us:
-   "sequence models do not see oxidation ⇒ MD is still required".)
+## What is measured
+- **Models:** RareFold (49-letter alphabet), Boltz-2, Chai-1 and AlphaFold 3, with identical inputs: the same ColabFold
+  MMseqs2 alignment for every chain, no templates, monomers, five diffusion samples from one seed (RareFold is deterministic),
+  each model's own top-ranked sample analysed; four further seeds as a sampling check.
+- **Hold-out set:** 176 PTM sites in X-ray structures (≤ 2.0 Å) released on or after 1 July 2025, with no pre-cutoff
+  structure carrying the same modification at the same UniProt position. It is a census of the PDB, not a sample.
+- **A model-free ruler** built from experiment alone: the crystal-to-crystal noise floor of the added atoms, the closest
+  member of a pre-cutoff rotamer library (oracle) and the modal rotamer (model-free guess).
+- **Controls:** neighbouring canonical side chains in the same prediction, the same site predicted with the parent residue,
+  a steric-clash audit, the deposited electron density, and confidence (pLDDT) at residue and atom level.
 
-## Reference lines measured before any model was run
-These come from experiment alone, so they bound what any model can be credited with.
-
-| line | what it is | median side-chain RMSD |
-|---|---|---|
-| noise floor | same UniProt site, two independent crystal structures | see `benchmark/noise_floor_summary.txt` |
-| oracle rotamer | best member of a pre-cutoff rotamer library (chosen knowing the answer) | see `benchmark/baseline_summary.txt` |
-| modal rotamer | largest χ1 bin's medoid — the standard model-free method | see `benchmark/baseline_summary.txt` |
-
-The gap between *oracle* and *modal* is the benchmark's real question: a near-correct conformation
-is almost always present in the library, so the task is **selection**. A model near the oracle is
-computing geometry; a model near the modal line is guessing.
+All decision thresholds were written down before the corresponding numbers existed; `decision_rules.md` lists every rule
+with the date it was fixed, and rules added after a measurement are marked post hoc.
 
 ## Layout
 ```
-decision_rules.tsv       every decision rule with the date it was fixed, before the matching number existed
-scripts/p0_dataset.sh    PDBe harvest -> dataset/residues.tsv, counts.txt
-scripts/p0b_pairs.py     matched pairs via SIFTS -> dataset/pairs.tsv
-scripts/p0c_verify.sh    residue-name verification -> dataset/pairs_verified.tsv
-scripts/p0e_inputs.py    per-site prediction inputs -> benchmark/sites/, manifest.tsv
-scripts/p1a_msa.sh       MSA via local HHblits (superseded, see p1a2)
-scripts/p1a2_msa_colabfold.py  MSA via the ColabFold MMseqs2 server (resumable)
-scripts/p1b_geom.py      experimental geometry -> benchmark/geom_exp.tsv
-scripts/p1d_noise.py     experimental noise floor -> benchmark/noise_floor*
-scripts/p2a_baseline.py  model-free baselines -> benchmark/baseline*
+dataset/             census, verified hold-out sites, site QC, leakage annotation
+benchmark/           per-site results for every model (results_*.tsv), summary tables and controls
+supplement_tables/   the supporting-information tables as TSV
+scripts/             the whole pipeline, numbered in run order:
+  p0*–p2*            census, experimental pairs, noise floor, rotamer baselines, hold-out selection, inputs
+  p3_, p4_, p9_, p13_  predictions: RareFold, Boltz-2, Chai-1, AlphaFold 3
+  p5_analyse.py      per-site metrics for one model run (python3 scripts/p5_analyse.py <model>)
+  p6b–p42            controls, confidence, sampling, density, sensitivity analyses and the supplement tables
+patches/             the one-line fix to RareFold's predict_sc.py and the exact model versions
 ```
-Every decision rule was written **before** the corresponding number existed; `supplement_tables/S10_decision_rules.tsv`
-lists each rule, the date it was fixed and its outcome.
 
-## Not in this repo
-Raw PDBe API dumps, MSAs, third-party code (`tools/`) and weights, and the source preprint PDF.
-Weights live outside the project tree with `SHA256SUMS.txt` + `PROVENANCE.txt`; see `supplement_tables/S10_decision_rules.tsv`.
+## Not in this repository
+Structure predictions, model inputs and the electron-density maps are in the Zenodo package; third-party code and
+model weights are not redistributed (AlphaFold 3 outputs are subject to its Output Terms of Use, included in the package).
