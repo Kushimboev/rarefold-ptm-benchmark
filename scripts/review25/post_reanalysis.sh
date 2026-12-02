@@ -18,5 +18,6 @@ run p21_supplement_tables $P scripts/p21_supplement_tables.py
 run p32_supp_r34_r38 $P scripts/p32_supp_r34_r38.py
 run p41_r41_altloc $P scripts/p41_r41_altloc.py
 run p42_r42_review_strata $P scripts/p42_r42_review_strata.py
+run p43_supp_v5 $P scripts/p43_supp_v5.py
 rm -rf $S/snap_$GATE; mkdir -p $S/snap_$GATE; cp -r benchmark/*.tsv benchmark/*.txt benchmark/*.json $S/snap_$GATE/ 2>/dev/null; cp -r paper/supplement $S/snap_$GATE/supplement
 echo "POST_DONE $GATE"
