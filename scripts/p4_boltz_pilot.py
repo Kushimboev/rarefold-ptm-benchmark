@@ -66,10 +66,10 @@ def build(site, h, kind, workdir):
     canon_seq, mods = parse_ncaa(read_fasta(f"{d}/{site}.fasta"))
     tgt = int(site.rsplit("_", 1)[1])
     code = site.split("_")[0]
-    # nishonning pozitsiyasini kodi bo'yicha topamiz (fasta tartibida)
-    tgt_pos = None
-    for p, c in mods:
-        if c == code and tgt_pos is None: tgt_pos = p
+    # 2026-12-02 tuzatish (tashqi taqriz C1): avval shu koddagi BIRINCHI modifikatsiya olinardi — bir xil kodli
+    # ko'p saytli zanjirlarda (72 sayt) canon nishonni emas, boshqa saytni kanonik qilardi. Endi nishon = sayt nomidagi pozitsiya.
+    tgt_pos = tgt
+    assert (tgt_pos, code) in mods, f"{site}: nishon {tgt_pos} {code} modifikatsiyalar ro'yxatida yo'q"
     use = mods if kind == "mod" else [(p, c) for p, c in mods if p != tgt_pos]
     os.makedirs(workdir, exist_ok=True)
     a3m = f"{workdir}/{site}.a3m"

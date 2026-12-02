@@ -21,7 +21,8 @@ def sites_and_seq():
 G = sites_and_seq(); SITES, h_of, pick = G["SITES"], G["h_of"], G["pick"]
 def build(site, kind):
     canon, mods = P.parse_ncaa(P.read_fasta(f"{P.SITES}/{site}/{site}.fasta"))
-    code = site.split("_")[0]; tgt = next(p for p, c in mods if c == code)
+    code = site.split("_")[0]; tgt = int(site.rsplit("_", 1)[1])   # 2026-12-02 (C1): birinchi emas, aynan nishon
+    assert (tgt, code) in mods, f"{site}: nishon {tgt} {code} modifikatsiyalar ro'yxatida yo'q"
     use = mods if kind == "mod" else [(p, c) for p, c in mods if p != tgt]
     tmp = f"{IN}/{site}_{kind}.a3m"; P.write_a3m(f"{P.MSA}/{h_of[site]}.a3m", tmp, canon)
     a3m = open(tmp).read(); os.remove(tmp)
@@ -59,7 +60,7 @@ elif cmd == "collect":
     for d in glob.glob(f"{RAW}/*/"):
         name = os.path.basename(d.rstrip("/")); cif = glob.glob(f"{d}{name}_model.cif")
         if not cif: continue
-        s, k = name.rsplit("_", 1); wd = f"{OUT}/{s}/{k}"
+        s, k = name.rsplit("_", 1); s = {x.lower(): x for x in SITES}.get(s, s); wd = f"{OUT}/{s}/{k}"   # AF3 nomni kichik harfga o'tkazishi mumkin
         if done(s, k): continue
         os.makedirs(wd, exist_ok=True)
         for f in glob.glob(f"{d}{name}_*"):

@@ -26,7 +26,8 @@ SET = (valid - ox) if os.environ.get("CHAI_SET") == "rest" else (valid & ox)
 SITES = sorted(SET - ALTB, key=lambda s: len(P.read_fasta(f"{P.SITES}/{s}/{s}_X.fasta")))
 def chai_seq(site, kind):
     canon, mods = P.parse_ncaa(P.read_fasta(f"{P.SITES}/{site}/{site}.fasta"))
-    code = site.split("_")[0]; tgt = next(p for p, c in mods if c == code)
+    code = site.split("_")[0]; tgt = int(site.rsplit("_", 1)[1])   # 2026-12-02 (C1): birinchi emas, aynan nishon
+    assert (tgt, code) in mods, f"{site}: nishon {tgt} {code} modifikatsiyalar ro'yxatida yo'q"
     use = dict(mods if kind == "mod" else [(p, c) for p, c in mods if p != tgt])
     return canon, "".join(f"({use[i+1]})" if (i + 1) in use else a for i, a in enumerate(canon))
 def pick(argv):
