@@ -1,0 +1,41 @@
+site	model	altlocs	rmsd_A	rmsd_min	rescued
+CSD_9kah_A_186	rarefold	A:4.626;B:4.251	4.626	4.251	0
+CSD_9kah_A_186	boltz_s5	A:0.808;B:1.791	0.808	0.808	0
+CSD_9kah_A_186	chai_s5	A:1.272;B:1.19	1.272	1.19	0
+CSD_9kah_A_186	af3_s5	A:1.662;B:0.724	1.662	0.724	0
+CSD_9n2w_A_119	rarefold	A:2.076;B:unmodified	2.076	2.076	0
+CSD_9n2w_A_119	boltz_s5	A:1.386;B:unmodified	1.386	1.386	0
+CSD_9n2w_A_119	chai_s5	A:0.643;B:unmodified	0.643	0.643	0
+CSD_9n2w_A_119	af3_s5	A:1.895;B:unmodified	1.895	1.895	0
+CSO_10qh_A_504	rarefold	A:4.244;B:4.007;C:1.688	4.244	1.688	1
+CSO_10qh_A_504	boltz_s5	A:1.247;B:2.213;C:3.574	1.247	1.247	0
+CSO_10qh_A_504	chai_s5	A:3.14;B:3.658;C:2.331	3.14	2.331	0
+CSO_10qh_A_504	af3_s5	A:0.899;B:1.878;C:3.488	0.899	0.899	0
+CSO_9gx9_A_175	rarefold	A:unmodified;B:4.769		4.769	0
+CSO_9gx9_A_175	boltz_s5	A:unmodified;B:2.744		2.744	0
+CSO_9qxq_A_844	rarefold	A:4.537;B:2.636	4.537	2.636	0
+CSO_9qxq_A_844	boltz_s5	A:0.715;B:4.404	0.715	0.715	0
+CSO_9qxq_A_844	chai_s5	A:1.286;B:4.265	1.286	1.286	0
+CSO_9qxq_A_844	af3_s5	A:0.945;B:4.523	0.945	0.945	0
+CSO_9s60_A_29	rarefold	A:3.585;B:2.143	3.585	2.143	0
+CSO_9s60_A_29	boltz_s5	A:1.0;B:2.025	1.0	1.0	0
+CSO_9s60_A_29	chai_s5	A:0.524;B:2.182	0.524	0.524	0
+CSO_9s60_A_29	af3_s5	A:0.54;B:2.546	0.54	0.54	0
+CSO_9s7x_A_54	rarefold	A:2.549;B:3.81	2.549	2.549	0
+CSO_9s7x_A_54	boltz_s5	A:2.523;B:1.014	2.523	1.014	1
+CSO_9s7x_A_54	chai_s5	A:1.788;B:1.615	1.788	1.615	0
+CSO_9s7x_A_54	af3_s5	A:2.788;B:1.694	2.788	1.694	1
+CSO_9s8y_A_52	rarefold	A:2.176;B:4.655;C:3.879;D:3.626	2.176	2.176	0
+CSO_9s8y_A_52	boltz_s5	A:1.649;B:2.813;C:1.366;D:1.398	1.649	1.366	0
+CSO_9s8y_A_52	chai_s5	A:2.892;B:1.518;C:2.887;D:3.589	2.892	1.518	1
+CSO_9s8y_A_52	af3_s5	A:2.583;B:3.452;C:1.606;D:0.781	2.583	0.781	1
+CSO_9tel_A_273	rarefold	A:2.741	2.741	2.741	0
+CSO_9tel_A_273	boltz_s5	A:3.847	3.847	3.847	0
+CSO_9tel_A_273	chai_s5	A:2.01	2.01	2.01	0
+CSO_9tel_A_273	af3_s5	A:3.691	3.691	3.691	0
+CSO_9tkv_A_25	rarefold	A:2.552	2.552	2.552	0
+CSO_9tkv_A_25	boltz_s5	A:0.553	0.553	0.553	0
+CSO_9tkv_A_25	chai_s5	A:0.562	0.562	0.562	0
+CSO_9tkv_A_25	af3_s5	A:1.188	1.188	1.188	0
+CSO_9ygw_A_109	rarefold	A:unmodified;B:2.863		2.863	0
+CSO_9ygw_A_109	boltz_s5	A:unmodified;B:0.878		0.878	0
