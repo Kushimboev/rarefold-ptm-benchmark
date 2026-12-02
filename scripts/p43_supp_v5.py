@@ -15,7 +15,7 @@ pct = lambda a, b: f"{100*a/b:.0f} %" if b else "–"; md = lambda v: f"{st.medi
 # ---- S20: muqobil konformerlar (R41) ----
 A = T("benchmark/r41_altloc.tsv"); rows = []
 for m, f in (("rarefold", "rarefold"), ("boltz", "boltz_s5"), ("chai", "chai_s5"), ("af3", "af3_s5")):
-    x = [r for r in A if r["model"] == f and r["rmsd_A"]]
+    x = [r for r in A if r["model"] == f and r["rmsd_A"] and r["site"] in R[m]]   # R18 darvozasidan o'tganlar (2-raund B8)
     rows.append([NAME[m], len(x), sum(float(r["rmsd_A"]) > 2 for r in x), sum(r["rescued"] == "1" for r in x),
                  md([float(r["rmsd_A"]) for r in x]), md([float(r["rmsd_min"]) for r in x])])
 wr("S20_alternate_conformers.tsv", ["model", "oxidation sites with alternate conformers", "catastrophic vs conformer A", "rescued by another modified conformer (≤ 2 Å)",
@@ -25,8 +25,11 @@ rows = []
 for m in NAME:
     ox = [r for r in R[m].values() if r["code"] in OX]; cat = [r for r in ox if float(r["rmsd_added"]) > 2]; good = [r for r in ox if float(r["rmsd_added"]) <= 2]
     par = lambda rr: [float(r["rmsd_parent"]) for r in rr if r["rmsd_parent"] not in ("", "None")]
-    rows.append([NAME[m], len(ox), len(cat), f"{sum(v > 1 for v in par(cat))}/{len(par(cat))}", md(par(cat)), md(par(good))])
-wr("S21_parent_atoms_modified_prediction.tsv", ["model", "oxidation sites", "catastrophic", "parent atoms > 1 Å at catastrophic sites",
+    one = {r["site"]: r for r in T(f"benchmark/results_{m}.tsv")}
+    hi = [r for r in cat if r["rmsd_parent"] not in ("", "None") and float(r["rmsd_parent"]) > 1]
+    pre = [r for r in hi if one.get(r["site"], {}).get("rmsd_canon_parent", "") not in ("", "None") and float(one[r["site"]]["rmsd_canon_parent"]) > 1]
+    rows.append([NAME[m], len(ox), len(cat), f"{len(hi)}/{len(par(cat))}", f"{len(pre)}/{len(hi)}", md(par(cat)), md(par(good))])
+wr("S21_parent_atoms_modified_prediction.tsv", ["model", "oxidation sites", "catastrophic", "parent atoms > 1 Å at catastrophic sites", "of which already > 1 Å in the unmodified prediction",
    "parent atoms, median at catastrophic sites (Å)", "parent atoms, median at correctly placed sites (Å)"], rows)
 # ---- S22: oqsil yangiligi (R40) ----
 L = {r["site"]: r for r in T("benchmark/r40_holdout_leakage.tsv")}; CUT = {"rarefold": "2021-09-30", "boltz": "2023-06-01", "chai": "2021-01-12", "af3": "2021-09-30"}
@@ -34,11 +37,13 @@ rows = []
 for m in NAME:
     nb = {r["site"]: float(r["neighbor_sc_rmsd_median"]) for r in T(f"benchmark/neighbors_{m}.tsv")}
     for sub, f in (("oxidised Cys/Met", lambda r: r["code"] in OX), ("all classes", lambda r: True)):
-        for lab, cl in (("same protein released before the cut-off", ("seen_exact",)), ("no earlier structure of the protein", ("homolog", "novel"))):
-            x = [r for r in R[m].values() if f(r) and L[r["site"]][f"class_{m}"] in cl]
+        mx = lambda s: float(L[s][f"maxid_{m}"]); se = lambda s: L[s][f"class_{m}"] == "seen_exact"
+        for lab, cl in (("same protein, or ≥ 90 % identical, before the cut-off", lambda s: se(s) or mx(s) >= 0.90),
+                        ("homologue of 30–90 % identity only", lambda s: not se(s) and 0.30 <= mx(s) < 0.90),
+                        ("no homologue of ≥ 30 % identity", lambda s: not se(s) and mx(s) < 0.30)):
+            x = [r for r in R[m].values() if f(r) and cl(r["site"])]
             v = [float(r["rmsd_added"]) for r in x]; nn = [nb[r["site"]] for r in x if r["site"] in nb]
-            nh = sum(L[r["site"]][f"class_{m}"] == "novel" for r in x)
-            rows.append([NAME[m], CUT[m], sub, lab, f"{len(x)} ({len({L[r['site']]['acc'] for r in x})})" + (f"; {nh} without homologue ≥ 30 %" if cl != ("seen_exact",) else ""),
+            rows.append([NAME[m], CUT[m], sub, lab, f"{len(x)} ({len({L[r['site']]['acc'] for r in x})})",
                          md(v), pct(sum(a > 2 for a in v), len(v)), md(nn)])
 wr("S22_protein_novelty.tsv", ["model", "training cut-off", "class", "protein", "sites (proteins)", "added atoms, median (Å)", "catastrophic", "neighbouring canonical side chains, median (Å)"], rows)
 # ---- S23: ishonch qatlamlari (R42) ----
@@ -54,9 +59,9 @@ for m in ("boltz", "chai", "af3"):
 wr("S23_confidence_by_class.tsv", ["model", "subset", "PTM catastrophic at pLDDT ≥ 90 (n)", "counting each protein once (proteins)", "matched canonical atoms (n)", "ratio [95 % CI]"], rows)
 rows = []
 for m in ("boltz", "chai", "af3"):
-    for k, lab in (("rigid_oxidation", "rigid (F, Y, W, H, I, L, V)"), ("polar_flexible_oxidation", "polar or flexible (R, N, D, Q, E, K, M, S, T, C)"), ("Met_oxidation", "methionine only")):
+    for k, lab in (("rigid_oxidation", "rigid (F, Y, W, H, I, L)"), ("polar_flexible_oxidation", "polar or flexible (R, N, D, Q, E, K, M)"), ("Met_oxidation", "methionine only")):
         x = Q[m]["A3"][k]; rows.append([NAME[m], lab, x["n"], f"{x['median_rmsd']:.2f}", f"{100*x['cat_at_90']:.0f} % ({x['n90']})" if x["cat_at_90"] is not None else "–"])
-wr("S23b_canonical_by_chemistry.tsv", ["model", "matched distal canonical atoms near oxidation sites", "atoms", "median RMSD (Å)", "catastrophic at pLDDT ≥ 90 (n)"], rows)
+wr("S23b_canonical_by_chemistry.tsv", ["model", "matched distal canonical atoms near oxidation sites", "residues", "median RMSD (Å)", "catastrophic at pLDDT ≥ 90 (n)"], rows)
 # ---- S5 davomi: kontaktlar bo'yicha halokat (A7) ----
 lc = {r["site"]: r["contacts_5A"] for r in T("benchmark/lattice_contacts.tsv")}; rows = []
 for m in NAME:
@@ -88,6 +93,37 @@ for r in s10[1:]:
                 "scored / unmodified prediction (corrected inputs): RareFold 28/29, Boltz-2 32/32, Chai-1 34/33, AlphaFold 3 33/33.")
     if r[0] == "R30": r[3] = r[3].replace("catastrophic PTM vs canonical 46/6.4 %, 27/2.4 %, 24/2.3 % (Boltz-2/Chai-1/AF3).",
                                           "catastrophic PTM vs whole canonical side chains 46/6.4 %, 27/2.4 %, 24/2.3 % (Boltz-2/Chai-1/AF3); against matched distal atoms (R34, Table S14) 13.1 %, 5.3 %, 6.0 %.")
+S13 = list(csv.reader(open(f"{S}/S13_filter_sensitivity.tsv"), delimiter="\t")); S16 = list(csv.reader(open(f"{S}/S16_atom_level_plddt.tsv"), delimiter="\t"))
+S3 = list(csv.reader(open(f"{S}/S3_clash_audit_by_class.tsv"), delimiter="\t")); S6 = {(r[0], r[1]): r for r in csv.reader(open(f"{S}/S6_all_classes_four_models.tsv"), delimiter="\t")}
+S14r = {(r[0], r[1]): r for r in csv.reader(open(f"{S}/S14_matched_distal_control.tsv"), delimiter="\t")}
+strict = [r for r in S13 if r[1].startswith("occupancy")]
+ns = [int(r[2].split()[0]) for r in strict]; nprot = [int(r[2].split("(")[1].rstrip(")")) for r in strict]
+rf3 = next(r for r in S3 if r[0] == "RareFold" and r[1] == "oxidation")
+s16 = {r[0]: r for r in S16 if r[1] == "all classes"}
+lo14 = [float(S14r[(nm, "all classes")][10].split(" [")[1].split("–")[0]) for nm in ("Boltz-2", "Chai-1", "AlphaFold 3")]
+cell = T("benchmark/noise_floor_cell.tsv")
+def cellmed(same): return st.median(float(r["loc_added"]) for r in cell if r["code"] in OX and r["same_cell"] in (("1", "True", "true") if same else ("0", "False", "false")) and r["loc_added"] not in ("", "None"))
+S4r = {(r[0], r[1]): r for r in csv.reader(open(f"{S}/S4_calibration_global_vs_local.tsv"), delimiter="\t")}
+rho_rf = S4r[("RareFold", "CSO")][4].split(" (")[0].replace("-", "−"); p_rf = S4r[("RareFold", "CSO")][4].split("p=")[1].split(",")[0]
+mvc = {m: float(FT[m]["mod_vs_canon"]) for m in ("rarefold", "boltz", "chai", "af3")}
+met = [NAME[m] + f" ({mvc[m]:.2f})" for m in ("boltz", "af3", "rarefold", "chai") if mvc[m] < 0.25]; nmet = [NAME[m] + f" ({mvc[m]:.2f})" for m in ("rarefold", "boltz", "chai", "af3") if mvc[m] >= 0.25]
+for r in s10[1:]:
+    if r[0] == "R6a–e": r[3] = f"Applied; R6d met by {', '.join(met)}, not by {', '.join(nmet)} (one-sample predictions with the corrected parent-residue inputs, 2026-12-02)"
+    if r[0] == "R3a": r[3] = (f"Within CSO all three all-atom models show a weak association of similar size (ρ = −0.35 to −0.43, p = 0.04–0.09; AlphaFold 3 alone "
+                              f"reaches p < 0.05); RareFold {rho_rf} (p {p_rf})")
+    if r[0] == "R25": r[3] = r[3].replace("Oxidation 1.35", f"Oxidation {cellmed(False)/cellmed(True):.2f}")
+    if r[0] == "R28": r[3] = r[3].replace("RareFold 6/24 (25 %)", f"RareFold {rf3[3]}/{rf3[2]} ({rf3[4]} %)")
+    if r[0] == "R30": r[3] = r[3].replace("AF3 1.13 A", f"AF3 {float(S6[('AlphaFold 3', 'other')][6]):.2f} A")
+    if r[0] == "R33": r[3] = (f"Strict subset {min(ns)}–{max(ns)} oxidation sites in {min(nprot)}–{max(nprot)} proteins: added-atom medians " +
+                              ", ".join(f"{r2[3]} ({r2[0]})" for r2 in strict) + " Å; every verdict unchanged (Table S13)")
+    if r[0] == "R34": r[3] = r[3].replace("CI lower 1.5–2.3", f"CI lower {min(lo14):.1f}–{max(lo14):.1f}")
+    if r[0] == "R36": r[3] = (f"AlphaFold 3 AUROC {s16['AlphaFold 3'][9]}, Chai-1 {s16['Chai-1'][9]} → no recommendation; catastrophic at added-atom pLDDT ≥ 90: "
+                              f"{s16['AlphaFold 3'][7]}/{s16['AlphaFold 3'][6]} and {s16['Chai-1'][7]}/{s16['Chai-1'][6]} → no 'also fails' claim; Boltz-2 reports one value per residue (Table S16)")
+s1 = list(csv.reader(open(f"{S}/S1_model_versions.tsv"), delimiter="\t"))
+for r in s1:
+    if r[0] == "Chai-1": r[4] = r[4].replace("One 1189-residue chain (1061 residues observed) run with a host-overflow allocator (identical settings)",
+                                             "One 1189-residue chain (1061 residues observed), and eight further sites run on 12 GB cards, used a host-overflow allocator (identical settings)")
+with open(f"{S}/S1_model_versions.tsv", "w") as o: [o.write("\t".join(r) + "\n") for r in s1]
 s10 = [r for r in s10 if r[0] not in ("R40", "R41", "R42")]
 s10 += [["R40", "2026-12-02", "POST HOC (external review). Leakage of the 176 hold-out sites against each model's own training cut-off: same UniProt entry (SIFTS) and homologue ≥ 30 % identity (RCSB sequence search); results stratified by protein novelty",
          "Gap not explained by familiarity: neighbours and added atoms are placed alike in proteins with and without an earlier structure (Table S22)"],
@@ -105,6 +141,7 @@ for t in C["tables"]:
                          f"'biological' label covers {q['n']} sites in {q['n_prot']} proteins (added-atom medians " +
                          ", ".join(f"{Q[m]['A9']['biological_without_Q25252']['median']:.2f}" for m in ("boltz", "chai", "af3")) + " Å for Boltz-2, Chai-1 and AlphaFold 3).")
     if t["file"].startswith("S4_"): t["caption"] += " Chai-1 and AlphaFold 3 rows use the one-sample runs, which cover the oxidation sites only."
+    if t["file"].startswith("S15_"): t["caption"] = t["caption"].replace("benchmark/r35_density.tsv of the data package", "results/r35_density.tsv of the data package")
 i5 = next(i for i, t in enumerate(C["tables"]) if t["file"].startswith("S5_"))
 C["tables"].insert(i5 + 1, {"title": "Table S5 (continued). ", "file": "S5b_contacts_catastrophic.tsv",
     "caption": "Post hoc (R42): catastrophic fraction at oxidation sites with and without any ligand, metal, other-chain or lattice contact within 5 Å of the modified residue."})

@@ -5,7 +5,7 @@ measured against crystal structures released after every model's training cut-of
 confidence reveals when the placement is wrong.
 
 - **Preprint:** bioRxiv, DOI [10.64898/2026.11.26.769521](https://doi.org/10.64898/2026.11.26.769521)
-- **Data package** (predictions, inputs, derived tables, code snapshot): Zenodo, DOI [10.5281/zenodo.24490115](https://doi.org/10.5281/zenodo.24490115)
+- **Data package** (predictions, inputs, derived tables, code snapshot): Zenodo, all versions DOI [10.5281/zenodo.24490114](https://doi.org/10.5281/zenodo.24490114)
 
 ## What is measured
 - **Models:** RareFold (49-letter alphabet), Boltz-2, Chai-1 and AlphaFold 3, with identical inputs: the same ColabFold

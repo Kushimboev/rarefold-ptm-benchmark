@@ -48,18 +48,19 @@ for k, row in enumerate(rowsB):
     g = [r[0] for r in rowsB].index(row[0]) // 3
     ys.append(len(rowsB) - 1 - k - g * GAP)
 for y, (grp, m, p, c, n, q, lo, hi) in zip(ys, rowsB):
-    sig = round(lo, 1) > 1.0; col = INK if sig else MUTED
+    sig = lo > 1.0; col = INK if sig else MUTED   # 2-raund: aniq qiymat bo'yicha
     bx.plot([c, p], [y, y], color=GRID, lw=4, solid_capstyle="round", zorder=1)
     bx.scatter([c], [y], marker=MK[m], s=30, facecolor="white", edgecolor=COL[m], lw=1.3, zorder=3, alpha=1 if sig else 0.55)
     bx.scatter([p], [y], marker=MK[m], s=36, color=COL[m], zorder=3, alpha=1 if sig else 0.55)
-    bx.text(max(p, c) + 2.0, y, f"{p:.0f} %  {q:.1f}× [{lo:.1f}–{hi:.1f}]", va="center", fontsize=6.6, color=col)
+    _f = lambda v: f"{v:.2f}" if 0.95 < v < 1.05 else f"{v:.1f}"
+    bx.text(max(p, c) + 2.0, y, f"{p:.0f} %  {q:.1f}× [{_f(lo)}–{hi:.1f}]", va="center", fontsize=6.6, color=col)
     bx.text(-1.5, y, NAME[m], va="center", ha="right", fontsize=7.2, color=INK)
 for gi, grp in enumerate(dict.fromkeys(r[0] for r in rowsB)):
     y0 = ys[gi * 3] + 0.55
     bx.text(-1.5, y0, grp, ha="right", va="center", fontsize=6.9, color=MUTED, fontstyle="italic")
 bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 80); bx.set_ylim(min(ys) - 0.7, max(ys) + 0.9)
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)"); bx.grid(axis="x", color=GRID, lw=0.6); bx.set_axisbelow(True)
-title(bx, "B", "Catastrophic placements at pLDDT ≥ 90", "○ canonical  ● PTM; ratio [95 % CI], faded if CI reaches 1")
+title(bx, "B", "Catastrophic placements at pLDDT ≥ 90", "○ canonical  ● PTM; ratio [95 % CI], faded if CI includes 1")
 S = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r31_samples.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation": S[(r["model"], r["site"])].append((int(r["top"]), float(r["rmsd_added"])))

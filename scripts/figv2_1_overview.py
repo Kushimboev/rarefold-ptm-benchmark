@@ -12,7 +12,7 @@ ax.text(0.6, 49, "A  One benchmark, four steps", fontweight="bold", fontsize=9.5
 boxes = [
  ("1  Census of the PDB", ["212 022 PTM residues", "X-ray, ≤ 2.0 Å", "released ≥ 2025-07-01,", "after all training cut-offs", "PTM unseen at the site"],
   "176 sites; oxidised Cys/Met:\n35 sites, 25 proteins"),
- ("2  Predict twice", ["with the modification", "with the parent residue", "identical MSA, no templates", "5 samples (RareFold: 1),", "model's own top-ranked"],
+ ("2  Predict", ["with the modification", "with the parent residue", "identical MSA, no templates", "5 samples (RareFold: 1),", "model's own top-ranked"],
   "RareFold · Boltz-2\nChai-1 · AlphaFold 3"),
  ("3  Measure locally", ["local residue frame", "backbone gate ≤ 1 Å (±5)", "neighbour side chains", "parent and added atoms", "residue pLDDT"],
   "PTM-specific error:\nadded atoms vs neighbours"),

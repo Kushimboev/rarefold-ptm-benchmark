@@ -11,12 +11,14 @@ for MODE in 1s s5; do export RFPTM_MAIN=$MODE
   run p14_$MODE $P scripts/p14_r26_auroc.py
   run p15_$MODE $P scripts/p15_final_table.py
 done; export RFPTM_MAIN=s5
-for s in p11_calib_global_local p16_r28_clash p18_table1_ci p22_r30_allclass p26_filter_sensitivity p27_r34_matched_control p31_r38_ox_origin; do run $s $P scripts/$s.py; done
+run p11_calib_global_local $P scripts/p11_calib_global_local.py rarefold boltz chai af3   # S4: to'rtala model (sukut faqat 2 ta)
+for s in p16_r28_clash p18_table1_ci p22_r30_allclass p26_filter_sensitivity p27_r34_matched_control p31_r38_ox_origin; do run $s $P scripts/$s.py; done
 for s in p12_crystal_context p23_sampling_ranking p28_r35_density p29_r36_atom_plddt; do run $s $C scripts/$s.py; done   # gemmi -> chai1 muhiti
 run p24_r32_methyl_origin $C scripts/p24_r32_methyl_origin.py
 run p21_supplement_tables $P scripts/p21_supplement_tables.py
 run p32_supp_r34_r38 $P scripts/p32_supp_r34_r38.py
 run p41_r41_altloc $P scripts/p41_r41_altloc.py
+run p35_supp_v4b $P scripts/p35_supp_v4b.py
 run p42_r42_review_strata $P scripts/p42_r42_review_strata.py
 run p43_supp_v5 $P scripts/p43_supp_v5.py
 rm -rf $S/snap_$GATE; mkdir -p $S/snap_$GATE; cp -r benchmark/*.tsv benchmark/*.txt benchmark/*.json $S/snap_$GATE/ 2>/dev/null; cp -r paper/supplement $S/snap_$GATE/supplement

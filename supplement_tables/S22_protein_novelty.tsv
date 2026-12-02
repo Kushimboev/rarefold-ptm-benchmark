@@ -1,17 +1,25 @@
 model	training cut-off	class	protein	sites (proteins)	added atoms, median (Å)	catastrophic	neighbouring canonical side chains, median (Å)
-RareFold	2021-09-30	oxidised Cys/Met	same protein released before the cut-off	18 (12)	3.15	83 %	2.08
-RareFold	2021-09-30	oxidised Cys/Met	no earlier structure of the protein	10 (8); 2 without homologue ≥ 30 %	2.55	80 %	2.17
-RareFold	2021-09-30	all classes	same protein released before the cut-off	71 (22)	4.16	90 %	2.07
-RareFold	2021-09-30	all classes	no earlier structure of the protein	56 (33); 5 without homologue ≥ 30 %	4.72	89 %	2.11
-Boltz-2	2023-06-01	oxidised Cys/Met	same protein released before the cut-off	20 (14)	1.66	45 %	0.20
-Boltz-2	2023-06-01	oxidised Cys/Met	no earlier structure of the protein	12 (10); 1 without homologue ≥ 30 %	1.27	33 %	0.26
-Boltz-2	2023-06-01	all classes	same protein released before the cut-off	81 (27)	2.14	53 %	0.21
-Boltz-2	2023-06-01	all classes	no earlier structure of the protein	70 (41); 8 without homologue ≥ 30 %	2.59	59 %	0.21
-Chai-1	2021-01-12	oxidised Cys/Met	same protein released before the cut-off	19 (13)	1.35	26 %	0.26
-Chai-1	2021-01-12	oxidised Cys/Met	no earlier structure of the protein	15 (12); 3 without homologue ≥ 30 %	1.29	33 %	0.23
-Chai-1	2021-01-12	all classes	same protein released before the cut-off	77 (24)	1.95	48 %	0.24
-Chai-1	2021-01-12	all classes	no earlier structure of the protein	73 (42); 9 without homologue ≥ 30 %	1.64	30 %	0.20
-AlphaFold 3	2021-09-30	oxidised Cys/Met	same protein released before the cut-off	19 (13)	1.46	32 %	0.24
-AlphaFold 3	2021-09-30	oxidised Cys/Met	no earlier structure of the protein	14 (11); 3 without homologue ≥ 30 %	0.96	29 %	0.22
-AlphaFold 3	2021-09-30	all classes	same protein released before the cut-off	77 (24)	1.66	40 %	0.23
-AlphaFold 3	2021-09-30	all classes	no earlier structure of the protein	73 (42); 10 without homologue ≥ 30 %	1.43	34 %	0.20
+RareFold	2021-09-30	oxidised Cys/Met	same protein, or ≥ 90 % identical, before the cut-off	21 (14)	3.14	81 %	2.05
+RareFold	2021-09-30	oxidised Cys/Met	homologue of 30–90 % identity only	5 (5)	2.18	80 %	2.20
+RareFold	2021-09-30	oxidised Cys/Met	no homologue of ≥ 30 % identity	2 (1)	4.18	100 %	2.39
+RareFold	2021-09-30	all classes	same protein, or ≥ 90 % identical, before the cut-off	80 (30)	4.16	90 %	2.05
+RareFold	2021-09-30	all classes	homologue of 30–90 % identity only	42 (21)	4.90	90 %	2.13
+RareFold	2021-09-30	all classes	no homologue of ≥ 30 % identity	5 (4)	3.96	80 %	2.38
+Boltz-2	2023-06-01	oxidised Cys/Met	same protein, or ≥ 90 % identical, before the cut-off	25 (18)	1.65	44 %	0.20
+Boltz-2	2023-06-01	oxidised Cys/Met	homologue of 30–90 % identity only	6 (5)	1.18	17 %	0.29
+Boltz-2	2023-06-01	oxidised Cys/Met	no homologue of ≥ 30 % identity	1 (1)	2.84	100 %	0.26
+Boltz-2	2023-06-01	all classes	same protein, or ≥ 90 % identical, before the cut-off	93 (38)	2.23	55 %	0.21
+Boltz-2	2023-06-01	all classes	homologue of 30–90 % identity only	50 (25)	2.45	58 %	0.21
+Boltz-2	2023-06-01	all classes	no homologue of ≥ 30 % identity	8 (5)	1.89	50 %	0.24
+Chai-1	2021-01-12	oxidised Cys/Met	same protein, or ≥ 90 % identical, before the cut-off	23 (16)	1.35	30 %	0.24
+Chai-1	2021-01-12	oxidised Cys/Met	homologue of 30–90 % identity only	8 (7)	1.54	38 %	0.32
+Chai-1	2021-01-12	oxidised Cys/Met	no homologue of ≥ 30 % identity	3 (2)	0.56	0 %	0.23
+Chai-1	2021-01-12	all classes	same protein, or ≥ 90 % identical, before the cut-off	87 (33)	1.94	46 %	0.23
+Chai-1	2021-01-12	all classes	homologue of 30–90 % identity only	54 (28)	1.70	31 %	0.21
+Chai-1	2021-01-12	all classes	no homologue of ≥ 30 % identity	9 (5)	1.31	22 %	0.23
+AlphaFold 3	2021-09-30	oxidised Cys/Met	same protein, or ≥ 90 % identical, before the cut-off	23 (16)	1.46	35 %	0.23
+AlphaFold 3	2021-09-30	oxidised Cys/Met	homologue of 30–90 % identity only	7 (6)	0.98	29 %	0.25
+AlphaFold 3	2021-09-30	oxidised Cys/Met	no homologue of ≥ 30 % identity	3 (2)	0.76	0 %	0.23
+AlphaFold 3	2021-09-30	all classes	same protein, or ≥ 90 % identical, before the cut-off	87 (33)	1.59	38 %	0.22
+AlphaFold 3	2021-09-30	all classes	homologue of 30–90 % identity only	53 (27)	1.73	40 %	0.19
+AlphaFold 3	2021-09-30	all classes	no homologue of ≥ 30 % identity	10 (6)	0.91	20 %	0.26

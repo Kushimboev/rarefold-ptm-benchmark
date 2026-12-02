@@ -19,13 +19,24 @@ def rates(pts):   # pts: list of (uniprot, catastrophic)
     site = sum(c for _, c in pts) / len(pts)
     byu = collections.defaultdict(list); [byu[u].append(c) for u, c in pts]
     return site, st.mean(sum(v) / len(v) for v in byu.values()), len(pts), len(byu)
-def boot_ratio(ptm, can, n=2000):
-    us = sorted({u for u, _ in ptm} | {u for u, _ in can}); P = collections.defaultdict(list); C = collections.defaultdict(list)
-    [P[u].append(c) for u, c in ptm]; [C[u].append(c) for u, c in can]; R = []
+import numpy as np
+def boot_ratio(ptm, can, n=2000, seed=1):
+    """p27_r34_matched_control.cl_boot bilan AYNAN bir xil sxema: UniProt klaster, n resample, default_rng(seed), 2.5/97.5 persentil."""
+    items = [dict(acc=u, y=c, k="p") for u, c in ptm] + [dict(acc=u, y=c, k="c") for u, c in can]
+    by = collections.defaultdict(list); [by[x["acc"]].append(x) for x in items]
+    keys = list(by); rng = np.random.default_rng(seed); vals = []
     for _ in range(n):
-        smp = [random.choice(us) for _ in us]; a = [c for u in smp for c in P[u]]; b = [c for u in smp for c in C[u]]
-        if a and b and sum(b): R.append((sum(a) / len(a)) / (sum(b) / len(b)))
-    R.sort(); return (R[int(.025 * len(R))], R[int(.975 * len(R))]) if R else (None, None)
+        smp = [x for k in rng.choice(keys, len(keys)) for x in by[k]]
+        a = [x["y"] for x in smp if x["k"] == "p"]; b = [x["y"] for x in smp if x["k"] == "c"]
+        if a and b and np.mean(b) > 0: vals.append(np.mean(a) / np.mean(b))
+    return tuple(float(v) for v in np.percentile(vals, [2.5, 97.5])) if vals else (None, None)
+# S14 da oldindan yozilgan (R34) qatorlar uchun CI aynan o'sha jadvaldan olinadi — ikki jadval bir xil bo'lsin
+S14 = {(r[0], r[1]): r[10] for r in csv.reader(open(f"{BASE}/paper/supplement/S14_matched_distal_control.tsv"), delimiter="\t")}
+NM = {"boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
+def s14_ci(m, k):
+    v = S14.get((NM[m], {"all": "all classes", "oxidation": "oxidised Cys/Met"}.get(k, "")))
+    if not v: return None
+    lo, hi = v.split(" [")[1].rstrip("]").split("–"); return float(lo), float(hi)
 for m in MODELS:
     pts = T(f"{BASE}/benchmark/r34_points_{m}.tsv"); hi = [p for p in pts if float(p["plddt"]) >= 90]
     cat = lambda p: p["catastrophic"] in ("1", "True", "true")
@@ -36,7 +47,7 @@ for m in MODELS:
         cn = [(p["uniprot"], cat(p)) for p in hi if p["kind"] != "ptm" and f(p)]
         rp, rc = rates(ptm), rates(cn)
         if not rp or not rc: continue
-        lo, up = boot_ratio(ptm, cn) if len(ptm) >= 5 else (None, None)
+        lo, up = s14_ci(m, name) or (boot_ratio(ptm, cn) if len(ptm) >= 5 else (None, None))
         res[name] = dict(ptm_site=rp[0], ptm_uniprot=rp[1], n_ptm=rp[2], n_ptm_prot=rp[3], can_site=rc[0], can_uniprot=rc[1], n_can=rc[2],
                          ratio=rp[0] / rc[0] if rc[0] else None, ratio_ci=[lo, up])
     rigid, polar = set("FYWHILV"), set("RNDQEKMSTC")
