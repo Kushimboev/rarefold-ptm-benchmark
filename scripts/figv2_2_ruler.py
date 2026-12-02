@@ -6,7 +6,7 @@ import csv, collections, sys
 import numpy as np
 sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
 from figstyle import *
-OX = set("CSO CSD OCS MHO CSX".split())
+OX = set("CSO CSD OCS MHO".split())   # v5 (2026-12-02): maqoladagi ta'rif bilan bir xil — 4 kod (CSX "Other" da)
 CLASS = {**{c: "Cys/Met oxidation" for c in OX}, **{c: "Phosphorylation" for c in "SEP TPO PTR".split()},
          **{c: "Lys methyl/acetyl" for c in "MLY MLZ M3L ALY".split()}}
 cls = lambda c: CLASS.get(c, "Other")
@@ -17,7 +17,7 @@ for r in csv.DictReader(open(f"{BASE}/benchmark/noise_floor.tsv"), delimiter="\t
     if fl(r["loc_added"]) is not None: by[r["code"]].append(fl(r["loc_added"]))
 rows = sorted([(c, np.median(v), np.percentile(v, 25), np.percentile(v, 75), len(v)) for c, v in by.items() if len(v) >= 5 and c != "MSE"], key=lambda r: r[1])
 s2 = [r for r in csv.reader(open(f"{BASE}/paper/supplement/S2_noise_floor_crystal_form.tsv"), delimiter="\t")][1:]
-s2 = sorted([(c, float(a), float(b), int(n1), int(n2)) for c, n1, a, n2, b, *_ in s2 if int(n1) >= 10 and int(n2) >= 10], key=lambda r: r[2] / r[1])
+s2 = sorted([(c, float(a), float(b), int(n1), int(n2), float(q)) for c, n1, a, n2, b, q, *_ in s2 if int(n1) >= 10 and int(n2) >= 10], key=lambda r: r[5])   # v5: nisbat S2 dagi yaxlitlanmagan qiymatdan
 base = list(csv.DictReader(open(f"{BASE}/benchmark/baseline_trivial.tsv"), delimiter="\t"))
 lad = {}
 for k in ["Cys/Met oxidation", "Phosphorylation", "Lys methyl/acetyl", "Other"]:
@@ -36,11 +36,11 @@ for t, r in zip(ax.get_yticklabels(), rows): t.set_color(INK if r[0] in OX else 
 ax.set_xlim(0, 3.4); ax.grid(axis="x", color=GRID, lw=0.7); ax.set_axisbelow(True)
 ax.set_xlabel("Added-atom RMSD, crystal vs crystal (Å)")
 title(ax, "A", "Small PTMs reproduce to 0.2–0.3 Å", "median and IQR per code; oxidised Cys/Met in black")
-for i, (c, same, diff, n1, n2) in enumerate(s2):
+for i, (c, same, diff, n1, n2, q) in enumerate(s2):
     col = INK if c in OX else "#a9a8a2"
     bx.plot([same, diff], [i, i], color=GRID if c not in OX else "#bdbcb6", lw=3, solid_capstyle="round", zorder=1)
     bx.scatter([same], [i], s=30, color=col, zorder=3); bx.scatter([diff], [i], s=30, facecolor="white", edgecolor=col, lw=1.4, zorder=3)
-    if diff / same >= 2.4: bx.text(diff + 0.07, i, f"{diff/same:.1f}×", va="center", fontsize=7.2, color=INK)
+    if q >= 2.4: bx.text(diff + 0.07, i, f"{q:.1f}×", va="center", fontsize=7.2, color=INK)
 bx.set_yticks(range(len(s2))); bx.set_yticklabels([r[0] for r in s2], fontsize=7.4)
 for t, r in zip(bx.get_yticklabels(), s2): t.set_color(INK if r[0] in OX else MUTED); t.set_fontweight("bold" if r[0] in OX else "normal")
 bx.set_xlim(0, 3.0); bx.grid(axis="x", color=GRID, lw=0.7); bx.set_axisbelow(True); bx.set_xlabel("Added-atom RMSD (Å)")

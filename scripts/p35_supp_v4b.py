@@ -47,7 +47,7 @@ cap12 = ("Origin of methylation for the methyl-lysine class (R32), from deposite
  "biological label is not independent of the deposited structures and the class is described as deposited. One of the six proteins meets the "
  f"chemical criterion. Per-site rows for all {n} sites: r32_methyl_origin.tsv in the data package.")
 cap18 = ("UniProt annotation of the oxidised Cys/Met sites (R38), summarised. ECO:0007829 marks annotations imported from PDB structures. No "
- "protein has evidence for the oxidation that is independent of the PDB. Per-site rows for all %d sites, with the mapped UniProt position, entry "
+ f"protein has evidence for the oxidation that is independent of the PDB. Per-site rows for all {n2} sites, with the mapped UniProt position, entry "
  f"type and evidence code: r38_ox_origin.tsv in the data package.")
 for t in d["tables"]:
     if t["file"].startswith("S12_"): t["file"], t["caption"], t["widths"] = "S12_methyl_origin_summary.tsv", cap12, [1.5, 4.2, 0.6, 3.7]
