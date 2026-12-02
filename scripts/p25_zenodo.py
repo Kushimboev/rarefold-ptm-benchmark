@@ -7,7 +7,7 @@
                          inherited files with the v2 package (NOT published; publish v2 with RFPTM_REL=v2 ... publish --yes-publish, only after Shavkat's OK)
 State: release/zenodo_state.json (v1), release/zenodo_state_<rel>.json (later versions)."""
 import json, os, sys, subprocess, urllib.request
-B = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; API = "https://zenodo.org/api"
+B = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); API = "https://zenodo.org/api"
 REL = os.environ.get("RFPTM_REL", "v1")
 ST = f"{B}/release/zenodo_state.json" if REL == "v1" else f"{B}/release/zenodo_state_{REL}.json"
 TOK = open(os.path.expanduser("~/.config/zenodo_token")).read().strip()

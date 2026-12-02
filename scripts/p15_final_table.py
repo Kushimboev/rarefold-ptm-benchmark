@@ -2,9 +2,10 @@
 """Yakuniy jadval — oksidlanish sinfi (to'rt model umumiy qamrovi), R18 dan o'tgan saytlar; juftlik taqqoslovlari sayt darajasida va
 klaster-mustahkam (har UniProt bir marta, saytlar medianasi), Wilcoxon. Chiqish: benchmark/final_table_oxidation.tsv + stdout."""
 import csv, itertools, collections
+import os
 import numpy as np
 from scipy.stats import wilcoxon
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 M = ["rarefold", "boltz", "chai", "af3"]
 import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS

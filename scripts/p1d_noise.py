@@ -11,9 +11,9 @@ import geom_common as G
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF, OUT = "/home/md/rarefold_db/cif", f"{BASE}/benchmark"
-SIFTS = "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF, OUT = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif"), f"{BASE}/benchmark"
+SIFTS = os.environ.get("RFPTM_SIFTS", "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz")
 BB = {"N", "CA", "C", "O", "OXT"}
 GAMMA = ["CG", "CG1", "OG", "OG1", "SG", "CG2"]
 WIN, MAXSTRUCT = 5, 3
@@ -168,7 +168,7 @@ if res_rows:
     bc = collections.defaultdict(list)
     for r in res_rows: bc[r["code"]].append(r["sc_rmsd"])
     for c, v in sorted(bc.items(), key=lambda x: -len(x[1])):
-        L.append(f"{c}\t{len(v)}\t{sorted(v)[len(v)//2]:.2f}")
+        L.append(f"{c}\t{len(v)}\t{float(np.median(v)):.2f}")
 open(f"{OUT}/noise_floor_summary.txt", "w").write("\n".join(L) + "\n")
 print("\n".join(L), flush=True)
 print("NOISE_DONE", flush=True)

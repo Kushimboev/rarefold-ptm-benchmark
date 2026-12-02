@@ -3,7 +3,7 @@
 V = (CG-SD)·((CE-SD)×(OD1-SD)) belgisi (qattiq jism superpozitsiyasiga bog'liq emas); |V| < 1.0 A^3 => aniqlanmagan. Model vs kristall; CCD ideal.
 -> benchmark/r39_mho_config.tsv"""
 import os, sys, csv, gzip, urllib.request, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
 src = open(f"{BASE}/scripts/p28_r35_density.py").read().split("rows = []")[0]; g = {}; exec(src, g)
 MS, ann, deposited, dep_res, pred_res = g["MS"], g["ann"], g["deposited"], g["dep_res"], g["pred_res"]
 def vol(A):

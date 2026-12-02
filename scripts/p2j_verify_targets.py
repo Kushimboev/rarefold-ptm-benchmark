@@ -15,7 +15,7 @@ qoldiq nomi NCAA sifatida yozilmagan bo'lishi shart. O'tmaganlar tahlildan chiqa
 Chiqish: benchmark/target_verify.tsv (site, ok, sabab)
 """
 import os, re
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 STD = set("ALA ARG ASN ASP CYS GLN GLU GLY HIS ILE LEU LYS MET PHE PRO SER THR TRP TYR VAL".split())
 rows = []
 for s in sorted(os.listdir(f"{BASE}/benchmark/sites2")):

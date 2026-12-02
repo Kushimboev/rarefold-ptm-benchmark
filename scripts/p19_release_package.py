@@ -4,7 +4,7 @@ Kiradi: hold-out/seen ro'yxatlari, kirishlar (FASTA/YAML/JSON), ColabFold MSA, 4
 natija jadvallari, Supplement, skriptlar, patch va versiyalar, qoidalar (REJA §5).
 KIRMAYDI: model vaznlari (AF3 vaznlari — hech qachon), PDB xom fayllari (qayta yuklanadi), shaxsiy reja/muhokamalar."""
 import os, glob, shutil, json, re, sys, tarfile, hashlib
-B = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{B}/benchmark"
+B = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{B}/benchmark"
 REL = os.environ.get("RFPTM_REL", "v2")   # v1 publish qilingan (2026-11-26); v2 — tashqi taqrizdan keyin (2026-12-02)
 OUT = f"{B}/release/RareFold_PTM_data_{REL}"
 BUG = "canon_bug_"
@@ -18,7 +18,7 @@ n = {}
 # 1. dataset
 for f in ("holdout_sites.tsv", "holdout_sites_annot.tsv", "target_reps.json", "seen_reps.json", "pairs_verified.tsv", "noise_sites.tsv", "chain_lengths.json", "site_qc.tsv"):
     if os.path.exists(f"{B}/dataset/{f}"): cp(f"{B}/dataset/{f}", f"{OUT}/dataset/{f}")
-for f in ("leakage_tier3.tsv", "leakage.tsv", "noise_floor.tsv", "noise_floor_cell.tsv", "baseline_trivial.tsv", "invalid_mod_sites.json", "manifest.tsv", "target_verify.tsv", "r40_holdout_leakage.tsv"):
+for f in ("leakage_tier3.tsv", "leakage.tsv", "noise_floor.tsv", "noise_floor_cell.tsv", "baseline_trivial.tsv", "baseline_trivial_pairs.tsv", "invalid_mod_sites.json", "manifest.tsv", "target_verify.tsv", "r40_holdout_leakage.tsv"):
     if os.path.exists(f"{BM}/{f}"): cp(f"{BM}/{f}", f"{OUT}/dataset/{f}")
 # 2. kirishlar
 for d in ("sites", "sites_seen", "sites2"):
@@ -86,9 +86,9 @@ for sd in sorted(glob.glob(f"{BM}/run_af3_s5_seeds/_out/*_mod/")):
         put("alphafold3_seeds", s, "mod/" + os.path.basename(smp.rstrip("/")),
             [x for x in glob.glob(f"{smp}*") if x.endswith(("_model.cif", "summary_confidences.json"))])
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
-for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/r33_*.tsv") + glob.glob(f"{BM}/r41_*.tsv") + glob.glob(f"{BM}/r42_*.json") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")] + glob.glob(f"{BM}/r3[4-9]_*.tsv") + glob.glob(f"{BM}/r3[4-9]_summary.txt"):
+for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/r33_*.tsv") + glob.glob(f"{BM}/r41_*.tsv") + glob.glob(f"{BM}/r43_*.tsv") + glob.glob(f"{BM}/r43_*.json") + glob.glob(f"{BM}/r42_*.json") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")] + glob.glob(f"{BM}/r3[4-9]_*.tsv") + glob.glob(f"{BM}/r3[4-9]_summary.txt"):
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and os.path.basename(x) != "captions.json"] + [f"{B}/paper/RareFold_PTM_supplement_v5.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and os.path.basename(x) != "captions.json"] + [f"{B}/paper/RareFold_PTM_supplement_v6.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy|data)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")

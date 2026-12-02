@@ -5,9 +5,10 @@ Qoidalar REJA.md §5 da raqamlardan OLDIN qotirilgan; bu skript faqat ularni qo'
 Sinf qatori: darvozadan (R18) o'tgan saytlar bo'yicha per-sayt qiymatlarning medianasi.
 Ikki model berilsa: IKKALASIDA HAM darvozadan o'tgan umumiy saytlarda juftlik taqqoslovi (Wilcoxon)."""
 import sys, collections
+import os
 import numpy as np
 from scipy.stats import spearmanr, wilcoxon
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 
 def load(m):
     with open(f"{BASE}/benchmark/results_{m}.tsv") as f:

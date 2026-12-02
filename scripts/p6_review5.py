@@ -3,10 +3,11 @@
 Q2 canon ota atomlari · Q4 uzunlik/ko'milganlik qatlamlari · Q5 kristall konteksti (metall, ligand,
 interfeys, 5 A) · Q6 oqsil bo'yicha klaster-mustahkam boshma-bosh · Q7 ortiqcha ishonch."""
 import csv, gzip, collections, sys
+import os
 import numpy as np
 from scipy.stats import wilcoxon, mannwhitneyu
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts"); import geom_common as G
 def L(m): return [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_{m}.tsv"), delimiter="\t") if r["status"] == "OK"]
 def f(x):

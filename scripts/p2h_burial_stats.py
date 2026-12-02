@@ -17,9 +17,10 @@ R14b (bitta kod ichida — eng o'tkir nazorat, kimyoviy uzunlik effektini chiqar
 Chiqish: benchmark/burial_stats.txt
 """
 import collections, math
+import os
 import numpy as np
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 
 def load(p):
     out = []
@@ -32,7 +33,7 @@ def fl(x):
     try: return float(x)
     except (TypeError, ValueError): return None
 
-def med(a): a = sorted(a); return a[len(a)//2] if a else None
+def med(a): return float(np.median(a)) if a else None   # 2026-12-02: avval yuqori median edi
 
 ann = load(f"{BASE}/dataset/holdout_sites_annot.tsv")
 noise = load(f"{BASE}/benchmark/noise_floor.tsv")

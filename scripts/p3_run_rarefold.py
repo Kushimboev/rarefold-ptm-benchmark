@@ -12,7 +12,7 @@ Yangi MSA tayyor bo'lgan sayri qayta yugurtirilsa, faqat qolganlari ketadi.
 """
 import os, sys, json, hashlib, subprocess, collections, time
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 FLEET = "/home/md/Desktop/Shavkat_PhD/Fleet"
 M, S = f"{BASE}/benchmark/msa", f"{BASE}/benchmark/sites2"
 OUT = f"{BASE}/benchmark/run_rarefold"

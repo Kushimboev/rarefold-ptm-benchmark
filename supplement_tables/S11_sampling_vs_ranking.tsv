@@ -3,21 +3,21 @@ Boltz-2	oxidation	32	13	2	15	1.51	1.13	25	0.80
 Boltz-2	acetyl	1	1	0	0	9.02	7.91	100	1.59
 Boltz-2	adduct	13	7	0	0	2.23	1.42	31	1.07
 Boltz-2	methyl	73	42	9	21	2.37	1.25	30	1.67
-Boltz-2	other	23	20	0	0	4.96	3.90	87	1.47
+Boltz-2	other	23	20	0	0	4.91	3.86	87	1.43
 Boltz-2	persulfide	2	0	0	–	0.68	0.63	0	0.20
 Boltz-2	phospho	7	1	0	0	1.27	0.70	0	0.52
-Boltz-2	all classes	151	84	11	13	2.29	1.42	36	1.16
+Boltz-2	all classes	151	84	11	13	2.29	1.42	36	1.18
 Chai-1	oxidation	34	10	1	10	1.34	0.85	18	0.96
 Chai-1	adduct	13	6	0	0	1.68	1.19	23	0.74
 Chai-1	methyl	73	40	3	8	2.17	1.66	33	1.04
-Chai-1	other	21	2	0	0	1.51	1.23	5	0.47
+Chai-1	other	21	1	0	0	1.09	1.06	5	0.36
 Chai-1	persulfide	2	0	0	–	0.69	0.28	0	0.58
 Chai-1	phospho	7	1	0	0	0.88	0.79	14	0.31
-Chai-1	all classes	150	59	4	7	1.73	1.34	23	0.84
+Chai-1	all classes	150	58	4	7	1.70	1.30	23	0.84
 AlphaFold 3	oxidation	33	10	2	20	1.19	0.78	18	0.43
 AlphaFold 3	adduct	13	5	0	0	1.71	1.11	23	0.92
 AlphaFold 3	methyl	73	40	2	5	2.12	1.74	34	1.17
-AlphaFold 3	other	22	0	0	–	1.15	0.84	0	0.51
+AlphaFold 3	other	22	0	0	–	0.60	0.56	0	0.14
 AlphaFold 3	persulfide	2	0	0	–	0.38	0.31	0	0.15
 AlphaFold 3	phospho	7	1	0	0	0.68	0.67	14	0.10
-AlphaFold 3	all classes	150	56	4	7	1.59	1.10	23	0.76
+AlphaFold 3	all classes	150	56	4	7	1.58	1.05	23	0.69

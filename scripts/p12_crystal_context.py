@@ -5,7 +5,7 @@ Chiqish: benchmark/lattice_contacts.tsv, benchmark/noise_floor_cell.tsv, jadvall
 import csv, gzip, os, sys, collections
 import numpy as np, gemmi
 from scipy.stats import mannwhitneyu
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; CIF = "/home/md/rarefold_db/cif"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 def fl(x):
     try: return float(x)
     except: return None

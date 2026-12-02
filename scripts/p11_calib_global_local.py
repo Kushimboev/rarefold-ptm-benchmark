@@ -9,7 +9,7 @@ import sys, os, csv, glob, gzip, collections
 import numpy as np
 from scipy.stats import spearmanr
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts"); import geom_common as G
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 def fl(x):

@@ -2,9 +2,10 @@
 """Fig. 4 — anatomiya: (a) CSO_9szn_A_271 (lokal ±5 backbone bo'yicha eksperimentga tekislangan; yon zanjirlar; O — sharcha);
 (b) OCS_9ubf_A_46 — Boltz-2 OD2 ni o'chiradi (CCD leaving belgisi), AF3 uchala O ni quradi. Raqamlar results_<model>.tsv dan."""
 import csv, matplotlib
+import os
 matplotlib.use("Agg"); import matplotlib.pyplot as plt, matplotlib.image as mpimg
 from matplotlib.lines import Line2D
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e87ba4"}
 NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
 import sys; sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS   # R29: 5 namuna

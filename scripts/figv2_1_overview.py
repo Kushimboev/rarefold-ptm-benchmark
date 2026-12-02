@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Manuscript v2, Fig. 1 — benchmark at a glance. A: workflow (census -> paired predictions -> local-frame measurement -> ruler).
 B: the ruler (floor, oracle, guess) with each model's oxidised-Cys/Met added-atom median and 95 % UniProt-cluster CI (table1_ci.tsv)."""
+import os
 import csv, sys
-sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figstyle import *
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 ci = {(r["model"], r["measure"]): r for r in csv.DictReader(open(f"{BASE}/benchmark/table1_ci.tsv"), delimiter="\t")}
@@ -33,13 +34,13 @@ bx.axvspan(0, ORACLE, color="#dfeee6", lw=0, zorder=0); bx.axvspan(CATA, 4.6, co
 bx.text((CATA + 4.6) / 2, 4.45, "catastrophic (> 2 Å)", ha="center", va="center", fontsize=6.8, color=MUTED)
 for v, lab in ((FLOOR, f"floor {FLOOR}"), (ORACLE, f"oracle {ORACLE}"), (GUESS, f"guess {GUESS}")):
     bx.axvline(v, color=MUTED, lw=0.9, ls="--" if v != GUESS else ":", zorder=1)
-for v, lab, ha in ((FLOOR, "floor 0.32", "right"), (ORACLE, "oracle 0.41", "left"), (GUESS, "model-free guess 4.17", "right")):
+for v, lab, ha in ((FLOOR, "floor 0.32", "right"), (ORACLE, "oracle 0.41", "left"), (GUESS, f"model-free guess {GUESS:.2f}", "right")):
     bx.text(v + (0.04 if ha == "left" else -0.04), -0.75, lab, ha=ha, va="center", fontsize=7, color=MUTED)
 for j, m in enumerate(M):
     y = 3 - j; r = ci[(m, "median_rmsd_added")]; md, lo, hi = float(r["value"]), float(r["ci_lo"]), float(r["ci_hi"])
     bx.plot([lo, hi], [y, y], color=COL[m], lw=2.2, solid_capstyle="round", zorder=2)
     bx.scatter([md], [y], marker=MK[m], s=52, color=COL[m], edgecolor="white", lw=1.2, zorder=3)
-    if hi + 0.55 < 4.17: bx.text(hi + 0.08, y, f"{md:.2f} Å", va="center", fontsize=7.6, color=INK)
+    if hi + 0.55 < GUESS: bx.text(hi + 0.08, y, f"{md:.2f} Å", va="center", fontsize=7.6, color=INK)
     else: bx.text(md, y + 0.32, f"{md:.2f} Å", ha="center", va="bottom", fontsize=7.6, color=INK)   # v5: 4.17 chizig'i bilan to'qnashmasin
 bx.set_yticks([3, 2, 1, 0]); bx.set_yticklabels([NAME[m] for m in M])
 bx.set_xlim(0, 4.6); bx.set_ylim(-1.2, 5.0); bx.spines["left"].set_visible(False); bx.tick_params(axis="y", length=0)

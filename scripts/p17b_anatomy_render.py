@@ -2,7 +2,7 @@
 # Ko'rinish: yon zanjir (CA-CB-SG-O*) tekisligiga perpendikulyar; faqat yon zanjirlar; qo'shilgan O atomlari sharcha.
 from pymol import cmd
 import os
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/paper/figures/anatomy"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM") + "/paper/figures/anatomy"
 COL = {"rarefold": "0xeb6834", "boltz": "0x2a78d6", "chai": "0x1baf7a", "af3": "0xe87ba4"}
 SC = "name CA+CB+SG+OD+OD1+OD2+OD3+SD+CE+CG"
 for site in ["CSO_9szn_A_271", "OCS_9ubf_A_46"]:

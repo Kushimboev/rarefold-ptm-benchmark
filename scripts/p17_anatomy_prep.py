@@ -5,7 +5,7 @@ qoldiqlar), eksperimental nishon, har model nishon qoldig'i (B = qoldiq pLDDT). 
 import csv, glob, gzip, os, sys, collections
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 P5 = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}
 sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS   # R29: asosiy (5 namuna, o'z ranjiri) bashorat

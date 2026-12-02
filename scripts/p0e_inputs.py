@@ -11,8 +11,8 @@ Chiqish: benchmark/sites/<site_id>/ va benchmark/manifest.tsv
 import os, gzip, sys, collections
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF, OUT = "/home/md/rarefold_db/cif", f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF, OUT = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif"), f"{BASE}/benchmark"
 CODES = set("MHO CSO CSD OCS CSX CSS CME YCM SEP TPO PTR MLZ M3L MLY ALY HYP KCX CGU PCA LLP HIC YOF PFF FTR CAS CAF CMH".split())
 PARENT = dict(MHO="MET", CSO="CYS", CSD="CYS", OCS="CYS", CSX="CYS", CSS="CYS", CME="CYS", YCM="CYS",
               SEP="SER", TPO="THR", PTR="TYR", MLZ="LYS", M3L="LYS", MLY="LYS", ALY="LYS", KCX="LYS",

@@ -16,13 +16,13 @@
 ===== chai =====
 [R34a oxidation] sayt 34 (25 UniProt) | added median 1.34 | qo'shni butun-yon-zanjir 0.25 | qo'shni delta+ 0.38 | d median +0.83 [+0.43, +1.46]  ⇒ R34a: PTM-specific gap UPHELD (CI quyi > 0)
 [R34b oxidation] pLDDT>=90: PTM 25% (n=20) vs delta+ kanonik 6.7% (n=224) | nisbat 3.7× [0.6, 10.2]  ⇒ R34b: 'more often' da'vosi OLIB TASHLANADI
-[R34a ALL] sayt 150 (66 UniProt) | added median 1.73 | qo'shni butun-yon-zanjir 0.22 | qo'shni delta+ 0.38 | d median +1.35 [+1.01, +1.55]
-[R34b ALL] pLDDT>=90: PTM 27% (n=56) vs delta+ kanonik 5.3% (n=972) | nisbat 5.0× [2.0, 9.0]  ⇒ R34b: 'more often' saqlanadi
+[R34a ALL] sayt 150 (66 UniProt) | added median 1.70 | qo'shni butun-yon-zanjir 0.22 | qo'shni delta+ 0.38 | d median +1.30 [+0.81, +1.49]
+[R34b ALL] pLDDT>=90: PTM 25% (n=56) vs delta+ kanonik 5.3% (n=972) | nisbat 4.7× [1.8, 8.5]  ⇒ R34b: 'more often' saqlanadi
 [R34c] delta+ qo'shni, UniProt-median: adduct 0.44 (U=11) · methyl 0.42 (U=6) · other 0.30 (U=21) · oxidation 0.37 (U=25) · persulfide 0.36 (U=2) · phospho 0.42 (U=4)
 
 ===== af3 =====
 [R34a oxidation] sayt 33 (24 UniProt) | added median 1.19 | qo'shni butun-yon-zanjir 0.23 | qo'shni delta+ 0.35 | d median +0.81 [+0.46, +1.53]  ⇒ R34a: PTM-specific gap UPHELD (CI quyi > 0)
 [R34b oxidation] pLDDT>=90: PTM 23% (n=26) vs delta+ kanonik 7.8% (n=230) | nisbat 2.9× [0.7, 5.3]  ⇒ R34b: 'more often' da'vosi OLIB TASHLANADI
-[R34a ALL] sayt 150 (66 UniProt) | added median 1.59 | qo'shni butun-yon-zanjir 0.21 | qo'shni delta+ 0.36 | d median +1.20 [+0.84, +1.38]
+[R34a ALL] sayt 150 (66 UniProt) | added median 1.58 | qo'shni butun-yon-zanjir 0.21 | qo'shni delta+ 0.36 | d median +1.18 [+0.60, +1.36]
 [R34b ALL] pLDDT>=90: PTM 24% (n=85) vs delta+ kanonik 6.0% (n=973) | nisbat 3.9× [1.6, 6.9]  ⇒ R34b: 'more often' saqlanadi
 [R34c] delta+ qo'shni, UniProt-median: adduct 0.39 (U=11) · methyl 0.36 (U=6) · other 0.30 (U=22) · oxidation 0.35 (U=24) · persulfide 0.39 (U=2) · phospho 0.52 (U=4)

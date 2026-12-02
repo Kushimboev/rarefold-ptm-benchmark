@@ -41,6 +41,7 @@ PERM = {
  "SEP": [("O1P", "O2P", "O3P")],          # fosfat
  "TPO": [("O1P", "O2P", "O3P")],
  "PTR": [("O1P", "O2P", "O3P")],
+ "LLP": [("OP1", "OP2", "OP3")],         # PLP fosfati (2026-12-02, 3-raund: avval yo'q edi)
  "M3L": [("CM1", "CM2", "CM3")],          # trimetil
  "MLY": [("CH1", "CH2")],                 # dimetil
  "KCX": [("OQ1", "OQ2")],                 # karbamat

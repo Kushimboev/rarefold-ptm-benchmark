@@ -13,7 +13,7 @@ Methods uchun: server api.colabfold.com, mode=env (UniRef30 + ColabFoldDB), olin
 """
 import os, sys, time, json, tarfile, random, threading, urllib.request, urllib.parse, urllib.error
 
-M   = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/benchmark/msa"
+M   = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM") + "/benchmark/msa"
 HOST = "https://api.colabfold.com"
 MODE = "env"
 UA   = "RareFoldPTM-benchmark/0.1"

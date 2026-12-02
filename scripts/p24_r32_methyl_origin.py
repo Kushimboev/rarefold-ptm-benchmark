@@ -4,7 +4,7 @@ import os, sys, csv, gzip, re, json, statistics, urllib.request, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import main_sel as M
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = M.BASE; BM = M.BM; CIF = "/home/md/rarefold_db/cif"
+BASE = M.BASE; BM = M.BM; CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 METH = {"MLY", "MLZ", "M3L"}
 RX = re.compile(r"reductive(ly)?\s+(di)?methylat\w*|methylated\s+lysines?", re.I)
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}

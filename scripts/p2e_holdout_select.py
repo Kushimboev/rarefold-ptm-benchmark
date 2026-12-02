@@ -22,9 +22,9 @@ Chiqish: dataset/holdout_sites.tsv (har sayt uchun ikkala bayroq) + counts
 """
 import os, gzip, collections, json, urllib.request, time
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF = "/home/md/rarefold_db/cif"
-SIFTS = "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
+SIFTS = os.environ.get("RFPTM_SIFTS", "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz")
 CUT = 20250701
 MAXRES = 2.0
 UA = "RareFoldPTM-benchmark/0.1"

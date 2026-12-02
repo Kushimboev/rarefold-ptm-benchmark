@@ -3,7 +3,7 @@
 Aynan shu UniProt pozitsiyasida "Modified residue" (sulfenic/sulfinic/sulfonic acid, methionine sulfoxide) va dalil kodlari.
 PDB/avtomatik bo'lmagan dalil (ECO:0007829 va ECO:0007744 dan boshqa) bor oqsillar soni k/n. -> benchmark/r38_ox_origin.tsv"""
 import os, sys, csv, json, time, urllib.request
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
 import main_sel as MS
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 S = sorted({r["site"] for m in ("rarefold", "boltz", "chai", "af3") for r in MS.results_rows(m) if MS.main_ok(r) and r["chem"] == "oxidation"})

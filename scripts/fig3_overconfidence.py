@@ -3,8 +3,9 @@
 yon zanjirlar (uzuq chiziq), har model; (B) pLDDT >= 90 da halokatli ulush — PTM vs kanonik (asosiy raqam). Ma'lumot: r26_points_<model>.tsv
 (R26 skripti, R18 dan o'tgan saytlar). Chiqish: paper/figures/fig3_overconfidence.{png,pdf} + fig3_data.tsv"""
 import csv, numpy as np, matplotlib
+import os
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 M = ["rarefold", "boltz", "chai", "af3"]; NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
 COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e87ba4"}; MK = {"rarefold": "s", "boltz": "o", "chai": "^", "af3": "D"}
 INK, MUTED, GRID = "#1f1f1e", "#6b6a64", "#e6e5e0"

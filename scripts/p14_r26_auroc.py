@@ -6,7 +6,7 @@ klaster-bootstrap (2 000). Reliability: pLDDT bin (<70, 70-80, 80-90, >=90) bo'y
 Hukm: PTM CI yuqori < 0.70 => "ajratmaydi"; + kanonik AUROC >= 0.70 va CI kesishmasa => "ko'r nuqta PTM ga xos"; kanonik ham < 0.70 => "umuman ma'lumot bermaydi"."""
 import csv, sys, glob, collections, os
 import numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts")
 src = open(f"{BASE}/scripts/p6b_sidechain_control.py").read().split("out = {}")[0]; g = {}; exec(src, g)
 G, STD, ann, pdb_res, exp_chain = g["G"], g["STD"], g["ann"], g["pdb_res"], g["exp_chain"]

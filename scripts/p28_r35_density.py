@@ -5,7 +5,7 @@ bashoratidagi qo'shilgan atomlar (±5 N/CA/C oynasi bo'yicha deposited ga Kabsch
 Reference qo'llab-quvvatlangan: 2mFo-DFc o'rtacha >= 1.0 sigma va mFo-DFc min > -3.0 sigma. Bashorat qo'llab-quvvatlangan: mFo-DFc max >= +3.0 sigma.
 Ishlatish: ~/miniconda3/envs/chai1/bin/python scripts/p28_r35_density.py -> benchmark/r35_density.tsv, r35_summary.txt"""
 import os, sys, csv, collections, numpy as np, gemmi
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"; MAPS = "/home/md/rarefold_db/maps"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"; MAPS = os.environ.get("RFPTM_MAPS", "/home/md/rarefold_db/maps")
 sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
 import main_sel as MS, geom_common as G
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}

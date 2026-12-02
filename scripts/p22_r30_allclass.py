@@ -6,7 +6,7 @@ R30a: n >= 10 R18-gated sayti bor har oksidlanishdan boshqa sinf: uchala all-ato
 Kirish: results_<tag>.tsv (main_sel), neighbors_<m>.tsv, r26_points_<m>.tsv, r28_clash.tsv (p6b/p14/p16 asosiy rejimda yurgizilgan bo'lsin).
 Chiqish: benchmark/r30_allclass.tsv + ekranga hukm."""
 import csv, os, sys, collections, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"
 sys.path.insert(0, f"{BASE}/scripts"); os.environ.setdefault("RFPTM_MAIN", "s5"); import main_sel as MS
 M = ["rarefold", "boltz", "chai", "af3"]; AA = ["boltz", "chai", "af3"]
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}

@@ -5,7 +5,7 @@ og'ir atomlar (delta+), lokal ramka, simmetriya. R34a: d = RMSD_added - median(d
 R34b: pLDDT >= 90 da halokatli ulush PTM vs delta+ kanonik, nisbat UniProt bootstrap 2 000. R34c: sinf bo'yicha UniProt-darajasidagi delta+ median.
 Ishlatish: ~/miniconda3/bin/python3 scripts/p27_r34_matched_control.py  -> benchmark/r34_sites.tsv, r34_points_<m>.tsv, r34_summary.txt"""
 import sys, os, collections, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"
 sys.path.insert(0, f"{BASE}/scripts")
 src = open(f"{BASE}/scripts/p6b_sidechain_control.py").read().split("out = {}")[0]; g = {}; exec(src, g)
 G, ann, pdb_res, exp_chain = g["G"], g["ann"], g["pdb_res"], g["exp_chain"]

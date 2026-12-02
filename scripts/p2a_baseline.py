@@ -36,8 +36,8 @@ import geom_common as G
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF  = "/home/md/rarefold_db/cif"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF  = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 OUT  = f"{BASE}/benchmark"
 BB   = {"N", "CA", "C", "O", "OXT"}
 GAMMA = ["CG", "CG1", "OG", "OG1", "SG", "CG2"]
@@ -138,6 +138,21 @@ with open(f"{BASE}/dataset/pairs_verified.tsv") as f:
         t = targets.setdefault(sid, dict(r, wt_pdbs=set()))
         t["wt_pdbs"].add(r["wt_pdb"])
 print(f"nishon sayt: {len(targets)}", flush=True)
+# 2026-12-02 (3-raund): avval baseline pairs_verified dagi 212 saytda hisoblangan (yakuniy 176 bilan 49 tasi umumiy).
+# P2A_TARGETS=holdout (sukut) -> yakuniy 176 hold-out saytning o'zida; P2A_TARGETS=pairs -> eski 212 sayt, chiqish *_pairs fayllarga.
+TMODE = os.environ.get("P2A_TARGETS", "holdout")   # 2026-12-02: sukut = yakuniy hold-out saytlar; eski usul P2A_TARGETS=pairs
+SUF = "" if TMODE == "holdout" else "_pairs"
+if TMODE == "holdout":
+    fin = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/results_boltz_s5.tsv").read().splitlines()[1:]}
+    targets = {}
+    with open(f"{BASE}/dataset/holdout_sites_annot.tsv") as f:
+        h = f.readline().rstrip("\n").split("\t")
+        for line in f:
+            r = dict(zip(h, line.rstrip("\n").split("\t")))
+            if r["site"] not in fin: continue
+            targets[r["site"]] = dict(code=r["code"], parent=G.PARENT.get(r["code"], ""), mod_pdb=r["pdb"], mod_chain=r["chain"],
+                                      mod_res=r["res_num"], acc=r["acc"], unp_pos=r["unp_pos"], wt_pdbs=set())
+    print(f"nishon sayt (holdout): {len(targets)}", flush=True)
 
 # o'sha UniProt saytining boshqa PDB yozuvlari (leakage uchun chiqariladi)
 same_site = collections.defaultdict(set)
@@ -360,7 +375,7 @@ cols = ("site code parent status n_lib n_atom_cmp rmsd_modal modal_bin modal_fra
         "rmsd_medoid_parent n_parent rmsd_oracle medoid_src oracle_src chi1_exp chi1_medoid "
         "dchi1 dchi1_modal dchi1_oracle rmsd_modal_added rmsd_medoid_added rmsd_oracle_added "
         "rmsd_medoid_parentonly n_added n_parent_at tgt_full").split()
-with open(f"{OUT}/baseline_trivial.tsv", "w") as o:
+with open(f"{OUT}/baseline_trivial{SUF}.tsv", "w") as o:
     o.write("\t".join(cols) + "\n")
     for r in rows: o.write("\t".join(str(r.get(c, "")) for c in cols) + "\n")
 
@@ -419,6 +434,6 @@ if ok:
     L += ["", "R2 uchun: modelning median yon zanjir RMSD'si bu medoid qiymatidan kamida 0.3 A",
           "kichik bo'lishi kerak, aks holda 'model NCAA uchun qo'shimcha qiymat bermaydi'.",
           "R2b uchun: shovqin poli benchmark/noise_floor_summary.txt da."]
-open(f"{OUT}/baseline_summary.txt", "w").write("\n".join(L) + "\n")
+open(f"{OUT}/baseline_summary{SUF}.txt", "w").write("\n".join(L) + "\n")
 print("\n".join(L), flush=True)
 print("BASELINE_DONE", flush=True)

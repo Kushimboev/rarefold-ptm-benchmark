@@ -3,9 +3,10 @@
 (solid) vs neighbouring canonical side chains of the same proteins (dashed) (r26_points_<model>.tsv). B: catastrophic rate at
 pLDDT >= 90, canonical -> PTM, oxidation and all classes (R30b). C: R31 — the five samples at every top-ranked catastrophic
 oxidation site (r31_samples.tsv); best-of-5 is a diagnostic only."""
+import os
 import csv, sys, collections
 import numpy as np
-sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figstyle import *
 from matplotlib.lines import Line2D
 import main_sel as MS

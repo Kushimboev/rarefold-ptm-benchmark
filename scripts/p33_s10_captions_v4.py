@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """S10 ga R34-R38 qatorlari (qayta ishga tushirsa bo'ladi) va captions.json ga S14-S18. R37 natijasi benchmark/r37_verdict.txt dan (bo'lsa)."""
 import json, os
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; S = f"{BASE}/paper/supplement"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); S = f"{BASE}/paper/supplement"
 r37 = open(f"{BASE}/benchmark/r37_verdict.txt").read().strip() if os.path.exists(f"{BASE}/benchmark/r37_verdict.txt") else "PENDING"
 NEW = [
  ["R34", "2026-11-25", "Matched distal control: neighbouring canonical atoms beyond Cγ (δ and further); per-site added − distal, UniProt-bootstrap CI lower bound > 0 → PTM-specific gap upheld; catastrophic rate at pLDDT ≥ 90 PTM vs distal atoms, ratio CI lower bound ≤ 1 → no 'more often' claim",

@@ -4,7 +4,7 @@ AF3 (model.cif, top-ranked) va Chai-1 (pred.model_idx_<selected>.cif); Boltz-2 q
 Ishlatish: ~/miniconda3/envs/chai1/bin/python scripts/p29_r36_atom_plddt.py -> benchmark/r36_atom_plddt.tsv, r36_summary.txt"""
 import os, sys, json, collections, numpy as np, gemmi
 from scipy.stats import spearmanr, rankdata
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"
 sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"
 import main_sel as MS, geom_common as G, csv
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}

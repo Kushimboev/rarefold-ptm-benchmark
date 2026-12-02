@@ -15,7 +15,7 @@ Chiqish: benchmark/pilot_compare.tsv va stdout jadvali
 import glob, os, collections
 import numpy as np
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 
 def parse(p):
     ch = collections.defaultdict(lambda: collections.defaultdict(dict))

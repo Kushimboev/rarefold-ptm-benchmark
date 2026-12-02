@@ -3,9 +3,10 @@
 Har model, R18 dan o'tgan saytlar, `mod` bashorati. Bir xil raqamli qoldiq (RareFold A/B nusxasi ham) chiqariladi.
 Nazorat: o'sha saytlarning eksperimental strukturasi (shu zanjir, vodorodsiz, altloc A). Chiqish: benchmark/r28_clash.tsv + stdout."""
 import csv, glob, gzip, collections, sys
+import os
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts"); import geom_common as G
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 P5 = {"chai": "pred.model_idx_0.cif.p5.pdb", "af3": "model.cif.p5.pdb"}

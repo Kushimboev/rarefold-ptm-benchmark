@@ -16,8 +16,9 @@ qayta hisoblanadi, aks holda taqqoslash adolatsiz.
 Chiqish: benchmark/signal_summary.txt
 """
 import collections
+import os
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 OUT  = f"{BASE}/benchmark"
 GATE = 0.5
 GRP = {"oksidlangan Cys/Met": {"CSO","CSD","CSS","OCS","CSX","CME","YCM","CAS","CAF","MHO"},

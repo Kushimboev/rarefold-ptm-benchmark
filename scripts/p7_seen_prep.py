@@ -6,7 +6,7 @@
 - MSA: sha1(X-ketma-ketlik)[:12] xeshi (p1b qoidasi); a3m bor bo'lsa qayta ishlatiladi, yo'q bo'lsa jobs.txt ga qo'shiladi.
 Chiqish: benchmark/sites_seen/, benchmark/msa/groups_seen.json, dataset/seen_reps.json"""
 import os, csv, json, hashlib, collections
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 src = open(f"{BASE}/scripts/p2i_inputs_full.py").read().split("rows, seen, man = [], set(), []")[0]
 src = src.replace('os.makedirs(f"{OUT}/sites2", exist_ok=True)', "")
 exec(src)

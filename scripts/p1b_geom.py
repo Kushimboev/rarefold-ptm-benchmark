@@ -12,8 +12,8 @@ import os, gzip, math, hashlib, collections, itertools, json
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF, OUT = "/home/md/rarefold_db/cif", f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF, OUT = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif"), f"{BASE}/benchmark"
 BB = {"N", "CA", "C", "O", "OXT"}
 GAMMA = ["CG", "CG1", "OG", "OG1", "SG", "CG2"]
 WIN = 5

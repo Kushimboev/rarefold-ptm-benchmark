@@ -7,9 +7,9 @@ API faqat sheriklar uchun: /entry/experiment (rezolyutsiya) va /entry/modified_A
 """
 import json, os, gzip, collections, subprocess
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 D, R2 = f"{BASE}/dataset", f"{BASE}/dataset/raw2"
-SIFTS = "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"
+SIFTS = os.environ.get("RFPTM_SIFTS", "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz")
 API = "https://www.ebi.ac.uk/pdbe/api"
 MAXRES, MINDATE, CAP = 2.5, "20250701", 12
 os.makedirs(R2, exist_ok=True)

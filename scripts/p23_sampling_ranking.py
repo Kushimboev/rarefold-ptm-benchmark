@@ -3,7 +3,7 @@
 Har namuna uchun qo'shilgan atomlar RMSD (p5_analyse bilan aynan bir xil: lokal ramka, simmetriya). best-of-5 — faqat diagnostika.
 Ishlatish (gemmi kerak): envs/chai1/bin/python scripts/p23_sampling_ranking.py  -> benchmark/r31_samples.tsv + hukm"""
 import os, sys, glob, csv, json, tempfile, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"
 sys.path.insert(0, f"{BASE}/scripts")
 sys.argv = [sys.argv[0], "af3_s5"]
 src = open(f"{BASE}/scripts/p5_analyse.py").read().split('for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):')[0]

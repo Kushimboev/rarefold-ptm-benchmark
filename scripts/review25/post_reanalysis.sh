@@ -1,8 +1,8 @@
 #!/bin/bash
 # Foydalanish: post.sh <mod|canon>  — butun tahlilni qayta yurgizadi; benchmark/ va paper/supplement/ snapshot'ini S/snap_<gate>/ ga oladi
 set -u; GATE=$1; export R18_GATE=$GATE
-B=/home/md/Desktop/Shavkat_PhD/RareFold_PTM; S=${WORK:-/tmp/rfptm_review25}
-P=/home/md/miniconda3/bin/python3; C=/home/md/miniconda3/envs/chai1/bin/python; L=$S/post_$GATE; mkdir -p $L; cd $B
+B=${RFPTM_BASE:-/home/md/Desktop/Shavkat_PhD/RareFold_PTM}; S=${WORK:-/tmp/rfptm_review25}
+P=${PY:-/home/md/miniconda3/bin/python3}; C=${PY_GEMMI:-/home/md/miniconda3/envs/chai1/bin/python};   # PY: biopython bor python; PY_GEMMI: gemmi bor python L=$S/post_$GATE; mkdir -p $L; cd $B
 run(){ local name=$1; shift; "$@" > $L/$name.log 2>&1; echo "$name exit=$?"; }
 for m in rarefold boltz chai af3 boltz_s5 chai_s5 af3_s5 boltz_seen; do run p5_$m $P scripts/p5_analyse.py $m; done
 run p5b $P scripts/p5b_summary.py rarefold boltz chai af3
@@ -21,5 +21,7 @@ run p41_r41_altloc $P scripts/p41_r41_altloc.py
 run p35_supp_v4b $P scripts/p35_supp_v4b.py
 run p42_r42_review_strata $P scripts/p42_r42_review_strata.py
 run p43_supp_v5 $P scripts/p43_supp_v5.py
+run p45_r43_llp_geometry $C scripts/p45_r43_llp_geometry.py
+run p44_supp_v6 $P scripts/p44_supp_v6.py
 rm -rf $S/snap_$GATE; mkdir -p $S/snap_$GATE; cp -r benchmark/*.tsv benchmark/*.txt benchmark/*.json $S/snap_$GATE/ 2>/dev/null; cp -r paper/supplement $S/snap_$GATE/supplement
 echo "POST_DONE $GATE"

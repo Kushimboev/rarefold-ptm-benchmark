@@ -9,7 +9,7 @@ Chiqish: benchmark/r40_holdout_leakage.tsv, benchmark/r40_strata.tsv"""
 import os, sys, gzip, json, csv, time, collections, urllib.request
 BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); sys.path.insert(0, f"{BASE}/scripts")
 import p4_boltz_pilot as P
-SIFTS = "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"; UA = "RareFoldPTM-benchmark/0.1"
+SIFTS = os.environ.get("RFPTM_SIFTS", "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"); UA = "RareFoldPTM-benchmark/0.1"
 CUT = {"rarefold": 20210930, "boltz": 20230601, "chai": 20210112, "af3": 20210930}
 CACHE = f"{BASE}/benchmark/r40_cache.json"
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {"rel": {}, "seq": {}}

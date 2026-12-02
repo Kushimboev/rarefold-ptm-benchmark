@@ -14,9 +14,9 @@ Chiqish: dataset/site_qc.tsv, benchmark/r33_filter_sensitivity.tsv, paper/supple
 """
 import csv, gzip, statistics, collections, sys, os
 import numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts"); import main_sel as MS
-CIF = "/home/md/rarefold_db/cif"
+CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 man = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/manifest2.tsv"), delimiter="\t")}
 tv = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/target_verify.tsv"), delimiter="\t")}

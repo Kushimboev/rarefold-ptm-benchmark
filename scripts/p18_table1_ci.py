@@ -2,7 +2,8 @@
 """1-jadval uchun 95 % CI: UniProt bo'yicha klaster-bootstrap (10 000), oksidlanish, R18 dan o'tgan saytlar.
 Median RMSD_added, halokatli ulush, median qo'shni kanonik. Chiqish: benchmark/table1_ci.tsv"""
 import csv, collections, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+import os
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}
 rng = np.random.default_rng(42)
 def ci(cl, f, n=10000):

@@ -18,8 +18,8 @@ Chiqish: benchmark/leakage.tsv, benchmark/leakage_summary.txt
 """
 import os, gzip, json, collections, urllib.request, time
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-SIFTS = "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+SIFTS = os.environ.get("RFPTM_SIFTS", "/home/md/rarefold_db/sifts/uniprot_segments_observed.tsv.gz")
 CUTOFF = 20250701
 UA = "RareFoldPTM-benchmark/0.1"
 

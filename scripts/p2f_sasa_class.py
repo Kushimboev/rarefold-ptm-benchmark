@@ -24,8 +24,8 @@ warnings.filterwarnings("ignore")
 from Bio.PDB import MMCIFParser
 from Bio.PDB.SASA import ShrakeRupley
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
-CIF = "/home/md/rarefold_db/cif"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
+CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 RSA_CUT = 0.20          # RSA < 20% = ko'milgan (standart chegara)
 
 # Gly-X-Gly tripeptiddagi maksimal ASA (Tien et al. 2013, theoretical) — ota qoldiq bo'yicha

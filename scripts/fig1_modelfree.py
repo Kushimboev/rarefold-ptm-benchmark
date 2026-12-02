@@ -6,9 +6,10 @@ B: the four-point ruler per class from benchmark/baseline_trivial.tsv + noise fl
    floor (experiment vs experiment) · oracle (best pre-cutoff library rotamer) · modal (standard model-free guess).
 Output: paper/figures/fig1_modelfree.png (+ .pdf) and fig1_data.tsv"""
 import csv, collections
+import os
 import numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 CLASS = {}
 for c in "CSO CSD OCS MHO CSX".split(): CLASS[c] = "Cys/Met oxidation"  # = chem_class "oxidation"; CSS (persulfide) -> Other
 for c in "SEP TPO PTR".split(): CLASS[c] = "Phosphorylation"

@@ -2,7 +2,7 @@
 """Supplement S14-S18 (R34-R38) va S10 ga R33-R38 qatorlari. Kirish: benchmark/r34_summary.tsv, r35_density.tsv, r36_summary.tsv,
 r37_summary.tsv (bo'lsa), r38_ox_origin.tsv. Chiqish: paper/supplement/S14..S18 *.tsv; S10_decision_rules.tsv (R33-R38 qatorlari yangilanadi)."""
 import csv, os, numpy as np
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"; OUT = f"{BASE}/paper/supplement"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"; OUT = f"{BASE}/paper/supplement"
 NM = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
 CL = {"oxidation": "oxidised Cys/Met", "ALL": "all classes"}
 rd = lambda f: list(csv.DictReader(open(f), delimiter="\t"))

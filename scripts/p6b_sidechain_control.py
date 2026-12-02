@@ -6,7 +6,7 @@ Natija: har sayt uchun median, keyin model bo'yicha median; va ikki modelda umum
 import csv, gzip, glob, collections, sys, os
 import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 sys.path.insert(0, f"{BASE}/scripts"); import geom_common as G
 STD = set("ARG ASN ASP CYS GLN GLU HIS ILE LEU LYS MET PHE PRO SER THR TRP TYR VAL".split())
 ann = {r["site"]: r for r in csv.DictReader(open(f"{BASE}/dataset/holdout_sites_annot.tsv"), delimiter="\t")}

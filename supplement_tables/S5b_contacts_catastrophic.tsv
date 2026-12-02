@@ -1,9 +1,13 @@
-model	oxidation sites	sites	added atoms, median (Å)	catastrophic
-RareFold	no contact within 5 Å	19	3.15	84 %
-RareFold	ligand, metal, other chain or lattice contact	9	2.55	78 %
-Boltz-2	no contact within 5 Å	20	1.34	30 %
-Boltz-2	ligand, metal, other chain or lattice contact	12	2.39	58 %
-Chai-1	no contact within 5 Å	22	1.12	18 %
-Chai-1	ligand, metal, other chain or lattice contact	12	2.08	50 %
-AlphaFold 3	no contact within 5 Å	21	1.19	24 %
-AlphaFold 3	ligand, metal, other chain or lattice contact	12	1.44	42 %
+model	contacts of the modified residue in the crystal	oxidation sites	added atoms, median (Å)	catastrophic
+RareFold	none within 5 Å	19	3.15	16/19 (84 %)
+RareFold	crystal lattice only	2	3.14	2/2 (100 %)
+RareFold	ligand, metal or other chain	7	2.55	5/7 (71 %)
+Boltz-2	none within 5 Å	20	1.34	6/20 (30 %)
+Boltz-2	crystal lattice only	3	2.25	2/3 (67 %)
+Boltz-2	ligand, metal or other chain	9	2.52	5/9 (56 %)
+Chai-1	none within 5 Å	22	1.12	4/22 (18 %)
+Chai-1	crystal lattice only	3	1.26	1/3 (33 %)
+Chai-1	ligand, metal or other chain	9	2.33	5/9 (56 %)
+AlphaFold 3	none within 5 Å	21	1.19	5/21 (24 %)
+AlphaFold 3	crystal lattice only	3	0.58	0/3 (0 %)
+AlphaFold 3	ligand, metal or other chain	9	2.13	5/9 (56 %)

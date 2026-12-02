@@ -4,7 +4,7 @@ S2 pol: bir xil/turli panjara (R25) · S3 to'qnashuv sinf bo'yicha (R28) · S4 g
 S6 to'rt model barcha sinflar (R30) · S11 sampling vs ranking (R31) · S12 metil kelib chiqishi (R32) · S7 AUROC (R26; asosiy + 1 namuna) · S8 1 vs 5 namuna (R20/R29) · S9 ko'milgan/sirt + uzunlik (R10/R7)"""
 import csv, os, sys, collections, numpy as np
 from scipy.stats import spearmanr, mannwhitneyu
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"; BM = f"{BASE}/benchmark"; OUT = f"{BASE}/paper/supplement"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); BM = f"{BASE}/benchmark"; OUT = f"{BASE}/paper/supplement"
 sys.path.insert(0, f"{BASE}/scripts"); os.environ["RFPTM_MAIN"] = "s5"; import main_sel as MS
 os.makedirs(OUT, exist_ok=True)
 NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}; M = list(NAME)

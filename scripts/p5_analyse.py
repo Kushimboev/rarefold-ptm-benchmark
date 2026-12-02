@@ -20,11 +20,11 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom_common as G
 
-BASE = "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"
+BASE = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM")
 # Ishlatish: p5_analyse.py [rarefold|boltz]   (2026-11-22: Boltz-2 armi qo'shildi)
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "rarefold"
 assert MODEL in ("rarefold", "boltz", "chai", "af3", "boltz_seen", "boltz_s5", "chai_s5", "af3_s5"), MODEL
-CIF = "/home/md/rarefold_db/cif"
+CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 GATE_FLOOR = 0.5
 
 def load_tsv(p, key=None):
@@ -38,7 +38,7 @@ def fl(x):
     try: return float(x)
     except (TypeError, ValueError): return None
 
-def med(a): a = sorted(a); return a[len(a)//2] if a else None
+def med(a): return float(np.median(a)) if a else None   # 2026-12-02: avval yuqori median (a[len//2]) edi
 
 # ---------- mos yozuv chiziqlari ----------
 noise = load_tsv(f"{BASE}/benchmark/noise_floor.tsv")
@@ -271,7 +271,8 @@ for d in sorted(glob.glob(f"{BASE}/benchmark/{RUN}/*/")):
     fa, fp = FLOOR_A.get(code), FLOOR_P.get(code)
     mo, orc = MODAL_A.get(code), ORACLE_A.get(code)
     S = ""
-    if r_add is not None and mo and orc and (mo - orc) > 1e-6:
+    # 2026-12-02 (3-raund): guess oracle'dan kodning shovqin polidan ko'proq uzoq bo'lmasa S aniqlanmagan (MHO: 1.16 vs 1.09 Å)
+    if r_add is not None and mo and orc and (mo - orc) > max(1e-6, fa or 0):
         S = round((mo - r_add) / (mo - orc), 3)
     rows.append(dict(site=s, code=code, status="OK", group=m["group"], chem=m["chem_class"],
                      buried=m["buried"], chain_len=m["chain_len"], leak=m["leak"],

@@ -3,9 +3,10 @@
 A: per-site RMSD (dots) and median (bar) for neighbouring canonical side chains, parent atoms (unmodified prediction), added atoms.
 B: physical-validity audit (R28): closest approach of added atoms to another residue, catastrophic placements only.
 C, D: anatomy renders (paper/figures/anatomy, made by p17/fig4 pipeline)."""
+import os
 import csv, sys
 import numpy as np, matplotlib.image as mpimg
-sys.path.insert(0, "/home/md/Desktop/Shavkat_PhD/RareFold_PTM/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figstyle import *
 from matplotlib.lines import Line2D
 import main_sel as MS
@@ -50,9 +51,9 @@ def val(m, s):
     for r in MS.results_rows(m):
         if r["site"] == s: return float(r["rmsd_added"]), float(r["plddt_mod"])
 cx = fig.add_axes([0.02, 0.07, 0.52, 0.36]); dx = fig.add_axes([0.60, 0.07, 0.36, 0.36])
-cx.imshow(mpimg.imread(f"{FIG}/anatomy/MHO_9ubf_A_67.png")[170:760, 120:1020]); cx.axis("off")   # v4: R35 dan keyin toza misol (9SZN o'rniga)
+cx.imshow(mpimg.imread(f"{FIG}/anatomy/MHO_9ubf_A_67_v5.png")[110:890, 200:1080]); cx.axis("off")   # v6 (2026-12-02): density to'ri + atom nomlari (p17e)
 title(cx, "C", "Confidently wrong: MHO 67, PDB 9UBF", "oxygen misplaced; Boltz-2 and AlphaFold 3 invert the sulfur")
-h = [Line2D([], [], marker="o", ls="-", color="#3a3a3a", markerfacecolor="red", label="crystal structure")]
+h = [Line2D([], [], marker="o", ls="-", color="#3a3a3a", markerfacecolor="red", label="crystal; mesh 2mFo−DFc 1.0σ")]
 for m in M:
     r, p = val(m, "MHO_9ubf_A_67"); h.append(Line2D([], [], marker=MK[m], ls="-", color=COL[m], label=f"{NAME[m]}  {r:.2f} Å · pLDDT {p:.0f}"))
 cx.legend(handles=h, loc="upper center", bbox_to_anchor=(0.5, 0.02), fontsize=7, frameon=False, ncol=2, handlelength=1.5, columnspacing=1.0)
