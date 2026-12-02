@@ -359,3 +359,11 @@
 - **R3 (ishonch kalibratsiyasi):** ishonch ↔ RMSD Spearman |ρ| < 0.3 → "NCAA uchun ishonch ma'lumot bermaydi".
 - **R4 (MD ko'prigi):** ≥ 8 tizimda bashorat o'zgarishi ↔ MD ΔΔG korrelyatsiyasi |ρ| < 0.3 → "MD o'rnini bosmaydi".
 - Hamma raqam **avval skript bilan**, keyin matnga; har jadval o'z `.csv` siga bog'lanadi.
+
+- **R18 amalga oshirilishi tuzatildi (2026-12-02, tashqi taqrizdan keyin; qoida matni o'zgarmadi):** darvoza baholanadigan bashorat bo'yicha
+  hisoblanadi (avval canon bashorat bo'yicha hisoblangan edi). Oksidlanish saytlari (baholanadigan / canon): RareFold 28/29, Boltz-2 32/32, Chai-1 34/33, AF3 33/33.
+- **R40 (POST HOC, 2026-12-02, tashqi taqrizdan keyin):** 176 hold-out sayt uchun har modelning o'z o'quv cut-off'i bo'yicha leakage — o'sha UniProt
+  (SIFTS) va ≥ 30 % identlikdagi gomolog (RCSB sequence search); natijalar oqsil yangiligi bo'yicha qatlamlanadi. Hukm bermaydi, faqat tavsiflaydi.
+- **R41 (POST HOC, 2026-12-02):** muqobil konformerli oksidlanish saytlari har bir modifikatsiyalangan konformerga nisbatan baholanadi; minimum beriladi.
+- **R42 (POST HOC, 2026-12-02):** R34 ishonch tahlili sinf bo'yicha, metil-lizinsiz va har oqsil bir marta sanalib; kanonik nazorat kimyo bo'yicha;
+  modifikatsiyalangan bashoratda ota atomlar siljishi; kontaktlar. Oldindan yozilgan R34 hukmlarini o'zgartirmaydi.
