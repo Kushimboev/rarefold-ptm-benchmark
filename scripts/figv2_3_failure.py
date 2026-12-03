@@ -93,8 +93,7 @@ for k, m in enumerate(("boltz", "chai", "af3")):
     ad = [r for r in rows if r["atoms"] == "added"][0]; c3.scatter([dx_], [float(ad["rmsd"])], s=40, marker=MK[m], color=COL[m], edgecolor="white", lw=0.6, zorder=4)
 c3.set_xlim(-8.6, 8.6); c3.set_ylim(0, 3.6); c3.set_yticks([0, 1, 2, 3]); c3.set_xticks([-8, -4, 0, 4, 8]); c3.set_xticklabels(["−8", "−4", "MHO 67", "+4", "+8"], fontsize=7.2)
 c3.set_xlabel("residue position", fontsize=7.6); c3.set_ylabel("RMSD (Å)", fontsize=7.6); c3.tick_params(axis="y", labelsize=7.2); c3.grid(axis="y", color=GRID, lw=0.6); c3.set_axisbelow(True)
-c3.text(8.5, CATA + 0.08, "catastrophic", ha="right", va="bottom", fontsize=7.2, color=MUTED)
-c3.text(-8.4, 3.35, "side chains: small; added O: large", fontsize=7.2, color=MUTED, va="center")
+c3.text(-8.4, CATA + 0.08, "catastrophic", ha="left", va="bottom", fontsize=7.2, color=MUTED)
 for r in [r for r in PR if r["model"] == "af3"]:
     p_ = float(r["plddt"]); cl = "#0053D6" if p_ > 90 else "#65CBF3" if p_ > 70 else "#FFDB13" if p_ > 50 else "#FF7D45"
     c3.add_patch(Rectangle((int(r["offset"]) - 0.45, 3.85), 0.9, 0.35, color=cl, clip_on=False, lw=0))

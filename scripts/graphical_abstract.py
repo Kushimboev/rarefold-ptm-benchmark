@@ -24,7 +24,7 @@ r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * 
 for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZW))):
     fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.7, ls=(0, (3, 2))))
 a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=0.9))
-a1.text(0.02, 1.0, "AlphaFold 3 model by pLDDT (blue > 90)", transform=a1.transAxes, fontsize=7.4, color=INK, va="bottom")
+a1.text(0.02, 1.0, "AlphaFold 3, by pLDDT", transform=a1.transAxes, fontsize=7.4, color=INK, va="bottom")
 a2.text(0.0, 1.01, "crystal O in its density; models' O outside", transform=a2.transAxes, fontsize=7.4, color=INK, va="bottom")
 a2.legend(handles=[Line2D([], [], marker="o", ls="", color="#d62728", markersize=5.5, label="crystal")] + [Line2D([], [], marker="o", ls="", color=COL[m], markersize=5.5, label=NAME[m]) for m in ("boltz", "chai", "af3")],
           loc="upper left", bbox_to_anchor=(-0.03, 0.0), ncol=4, frameon=False, fontsize=7.0, handletextpad=0.05, columnspacing=0.4)
