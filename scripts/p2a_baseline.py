@@ -179,7 +179,7 @@ with open(f"{BASE}/dataset/residues.tsv") as f:
             if float(r["res"]) > MAXRES: continue
             if int(r["release"]) >= CUTOFF: continue
         except ValueError: continue
-        pool[r["code"]].append((float(r["res"]), r["pdb_id"], r["chain"], int(r["res_num"])))
+        pool[r["code"]].append((float(r["res"]), r["pdb_id"], r.get("auth_chain") or r["chain"], int(r["res_num"])))   # blind audit 2026-12-03: read_cif auth_asym_id bo'yicha
 
 # kod bo'yicha eng yaxshi rezolyutsiyadan LIBCAP ta
 LIB = {}

@@ -60,34 +60,36 @@ def stats(S):
     return dict(sites=len(S), prot=len({x["acc"] for x in S}), added_site=float(np.median([x["added"] for x in S])) if S else np.nan,
                 added_u=umed(S, "added"), nbw_u=umed(S, "nbw"), nbw_site=float(np.nanmedian([x["nbw"] for x in S])) if S else np.nan,
                 d=md, d_lo=float(lo), d_hi=float(hi), n_d=len(Sd), cat=cat, cat_lo=float(clo), cat_hi=float(chi))
-def verdict(st):
+def verdict(st, oracle=None):
+    oracle = ORACLE if oracle is None else oracle
     if any(st[m]["prot"] < 10 for m in MODELS): return "NOANIQ (< 10 oqsil kamida bitta modelda)"
     i = {m: st[m]["d_lo"] > 0 for m in MODELS}
-    a = {m: st[m]["added_u"] > 2 * ORACLE for m in MODELS}; nbr = {m: st[m]["nbw_u"] <= 0.50 for m in MODELS}
+    a = {m: st[m]["added_u"] > 2 * oracle for m in MODELS}; nbr = {m: st[m]["nbw_u"] <= 0.50 for m in MODELS}
     ii = {m: a[m] and nbr[m] for m in MODELS}
     if not all(i.values()):
         f = [m for m in MODELS if not i[m]]
         return f"TAKRORLANMADI — (i) o'tmagan: {', '.join(f)} ({len(f)} model); (ii) {'o`tgan' if all(ii.values()) else 'o`tmagan: ' + ', '.join(m for m in MODELS if not ii[m])}"
     if all(ii.values()): return "TAKRORLANDI"
-    A = any(nbr[m] and not a[m] for m in MODELS); B = any(a[m] and not nbr[m] for m in MODELS)
+    A = any(not a[m] for m in MODELS); B = any(not nbr[m] for m in MODELS)
     return "QISMAN-" + ("AB" if A and B else ("A" if A else "B")) + " — (ii) o'tmagan: " + ", ".join(m for m in MODELS if not ii[m])
 L = [f"R44b tahlili · BASE={BASE} · kodlar {sorted(CODES)} · oracle (uzluksiz, tasdiqlangan saytlar) {ORACLE:.3f} Å ⇒ 2×oracle {2*ORACLE:.3f} Å · kod bo'yicha {per_code_oracle}"]
-def block(label, SS):
+def block(label, SS, oracle=None):
+    oracle = ORACLE if oracle is None else oracle
     st = {m: stats(SS[m]) for m in MODELS}
     L.append(f"\n== {label} ==")
     for m in MODELS:
         s = st[m]
         L.append(f"{m:6} sayt {s['sites']:3} ({s['prot']} oqsil) | qo'shilgan: sayt-median {s['added_site']:.2f}, UniProt-median {s['added_u']:.2f} "
-                 f"{'>' if s['added_u'] > 2*ORACLE else '≤'} {2*ORACLE:.2f} | qo'shnilar (butun YZ) UniProt {s['nbw_u']:.2f} (sayt {s['nbw_site']:.2f}) | "
+                 f"{'>' if s['added_u'] > 2*oracle else '≤'} {2*oracle:.2f} | qo'shnilar (butun YZ) UniProt {s['nbw_u']:.2f} (sayt {s['nbw_site']:.2f}) | "
                  f"d median {s['d']:+.2f} [{s['d_lo']:+.2f}, {s['d_hi']:+.2f}] (n={s['n_d']}) | >2 Å {100*s['cat']:.0f}% [{100*s['cat_lo']:.0f}–{100*s['cat_hi']:.0f}]")
-    L.append("HUKM: " + verdict(st)); return st
+    L.append("HUKM: " + verdict(st, oracle)); return st
 main = block("BIRLAMCHI", SITES)
 if SENS:
     common = set.intersection(*[{x["site"] for x in SITES[m]} for m in MODELS])
     block(f"sezgirlik: uch model umumiy kesishmasi ({len(common)} sayt)", {m: [x for x in SITES[m] if x["site"] in common] for m in MODELS})
     block("sezgirlik: faqat ko'milgan (RSA < 0.20)", {m: [x for x in SITES[m] if x["rsa"] < 0.20] for m in MODELS})
     for c in sorted(CODES):
-        if sum(x["code"] == c for x in SITES["chai"]) >= 3: block(f"sezgirlik: faqat {c}", {m: [x for x in SITES[m] if x["code"] == c] for m in MODELS})
+        if sum(x["code"] == c for x in SITES["chai"]) >= 3: block(f"sezgirlik: faqat {c} (kod oracle {per_code_oracle.get(c, ORACLE):.3f})", {m: [x for x in SITES[m] if x["code"] == c] for m in MODELS}, oracle=per_code_oracle.get(c, ORACLE))
     # asosiy oksidlanish oqsillariga < 40 % identlik (faqat BASE asosiy bo'lmasa)
     if os.path.realpath(BASE) != os.path.realpath(PRIMARY):
         from Bio import Align
@@ -95,7 +97,7 @@ if SENS:
         al = Align.PairwiseAligner(); al.mode = "global"; al.substitution_matrix = substitution_matrices.load("BLOSUM62")
         al.open_gap_score, al.extend_gap_score = -10, -0.5
         rd = lambda f: "".join(l.strip() for l in open(f) if not l.startswith(">"))
-        pa = {r["site"]: r for r in csv.DictReader(open(f"{PRIMARY}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if r["chem_class"] == "oxidation"}
+        pa = {r["site"]: r for r in csv.DictReader(open(f"{PRIMARY}/dataset/holdout_sites_annot.tsv"), delimiter="\t") if (r["chem_class"] == "oxidation" if CODES <= {"CSO", "CSD", "OCS", "MHO"} else r["code"] in CODES)}   # R44b (5): oksidlanish uchun — asosiyning barcha oksidlanish oqsillari
         pseq = {}
         for s in pa:
             f = f"{PRIMARY}/benchmark/sites2/{s}/{s}_canonX.fasta"
@@ -104,7 +106,7 @@ if SENS:
             aln = al.align(a, b)[0]; c = aln.counts(); return c.identities / min(len(a), len(b))
         maxid = {}
         for s in {x["site"] for m in MODELS for x in SITES[m]}:
-            q = rd(f"{BM}/../benchmark/sites2/{s}/{s}_canonX.fasta"); maxid[s] = max(ident(q, p) for p in pseq.values())
+            q = rd(f"{BM}/sites2/{s}/{s}_canonX.fasta"); maxid[s] = max(ident(q, p) for p in pseq.values())
         nr = {s for s, v in maxid.items() if v < 0.40}
         L.append(f"\nasosiy oksidlanish oqsillariga maksimal identlik ≥ 40 %: {sorted((s, round(v, 3)) for s, v in maxid.items() if v >= 0.40)}")
         block(f"sezgirlik: asosiyga < 40 % identlik ({len(nr)} sayt)", {m: [x for x in SITES[m] if x["site"] in nr] for m in MODELS})

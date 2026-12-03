@@ -70,28 +70,26 @@ for pdb, rs in sorted(by_pdb.items()):
     except Exception as e:
         for r in rs: r["sasa"] = r["rsa"] = ""; r["buried"] = ""
         continue
-    # auth_chain + auth_seq orqali topish qiyin => label_seq emas, residue id bo'yicha qidiramiz
+    # R44b/blind audit (2026-12-03): Biopython qoldiqlari auth_seq_id bo'yicha; bizdagi res_num = label_seq_id. Avval auth==label deb faraz
+    # qilinib, topilmasa shu koddagi BIRINCHI qoldiq olinardi (noto'g'ri qoldiq). Endi _atom_site dan aniq xarita, zaxira yo'q.
+    from Bio.PDB.MMCIF2Dict import MMCIF2Dict
+    with gzip.open(f, "rt", errors="replace") as fh: dd = MMCIF2Dict(fh)
+    amap = {}
+    for c_, ls_, as_, ic_ in zip(dd["_atom_site.auth_asym_id"], dd["_atom_site.label_seq_id"], dd["_atom_site.auth_seq_id"], dd.get("_atom_site.pdbx_PDB_ins_code", ["?"] * len(dd["_atom_site.auth_asym_id"]))):
+        if ls_ in (".", "?"): continue
+        try: amap[(c_, int(ls_))] = (int(as_), " " if ic_ in ("?", ".") else ic_)
+        except ValueError: pass
     for r in rs:
         r["sasa"] = r["rsa"] = ""; r["buried"] = ""
         try:
             ch = model[r["chain"]]
         except KeyError:
             continue
-        target = None
-        for res in ch:
-            if res.get_resname().strip() == r["code"]:
-                if target is None: target = res
-        # aniqroq: label_seq_id bo'yicha tartibdagi pozitsiya
-        polys = [res for res in ch if res.id[0] != "W"]
-        idx = int(r["res_num"])
+        key = amap.get((r["chain"], int(r["res_num"])))
         cand = None
-        for res in polys:
-            if res.get_resname().strip() == r["code"] and res.id[1] == idx:
-                cand = res; break
-        if cand is None and 0 < idx <= len(polys):
-            c2 = polys[idx-1]
-            if c2.get_resname().strip() == r["code"]: cand = c2
-        if cand is None: cand = target
+        if key:
+            for res in ch:
+                if res.id[1] == key[0] and res.id[2] == key[1] and res.get_resname().strip() == r["code"]: cand = res; break
         if cand is None or not hasattr(cand, "sasa"): continue
         a = float(cand.sasa)
         mx = MAXASA.get(PARENT.get(r["code"], ""), 0)
