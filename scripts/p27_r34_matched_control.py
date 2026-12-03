@@ -53,12 +53,12 @@ for model in ("rarefold", "boltz", "chai", "af3"):
         if not nb: continue
         acc = ann[s]["acc"]; ra = float(r["rmsd_added"]); med = float(np.median([v for _, v, _, _ in nb]))
         sites.append(dict(site=s, acc=acc, chem=r["chem"], added=ra, dplus=med, d=ra - med, n=len(nb), nb_all=nb_all.get(s, np.nan)))
-        ptm.append(dict(acc=acc, chem=r["chem"], p=fl(r["plddt_mod"]), y=ra > 2))
-        for rn, v, n, p in nb: can.append(dict(acc=acc, chem=r["chem"], p=p, y=v > 2, rn=rn, v=v))
+        ptm.append(dict(acc=acc, chem=r["chem"], p=fl(r["plddt_mod"]), y=ra > 2, site=s, code=r["code"]))
+        for rn, v, n, p in nb: can.append(dict(acc=acc, chem=r["chem"], p=p, y=v > 2, rn=rn, v=v, site=s, code=r["code"]))
     with open(f"{BM}/r34_points_{model}.tsv", "w") as o:
-        o.write("kind\tuniprot\tchem\tresname\tplddt\trmsd\tcatastrophic\n")
-        for x in ptm: o.write(f"ptm\t{x['acc']}\t{x['chem']}\t-\t{x['p']:.2f}\t-\t{int(x['y'])}\n")
-        for x in can: o.write(f"canonical_dplus\t{x['acc']}\t{x['chem']}\t{x['rn']}\t{x['p']:.2f}\t{x['v']:.3f}\t{int(x['y'])}\n")
+        o.write("kind\tuniprot\tchem\tresname\tplddt\trmsd\tcatastrophic\tsite\tcode\n")   # v7: site, code (faqat chiqish)
+        for x in ptm: o.write(f"ptm\t{x['acc']}\t{x['chem']}\t-\t{x['p']:.2f}\t-\t{int(x['y'])}\t{x['site']}\t{x['code']}\n")
+        for x in can: o.write(f"canonical_dplus\t{x['acc']}\t{x['chem']}\t{x['rn']}\t{x['p']:.2f}\t{x['v']:.3f}\t{int(x['y'])}\t{x['site']}\t{x['code']}\n")
     for x in sites: sites_rows.append(dict(model=model, **x))
     L.append(f"\n===== {model} =====")
     for cls in ("oxidation", "ALL"):

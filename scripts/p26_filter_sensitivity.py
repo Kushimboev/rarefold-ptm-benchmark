@@ -62,7 +62,8 @@ print(f"176 sayt: okkupantlik < 1 (og'ir atomlar, A konformer) {sum(1 for q in a
       f"faqat B konformer {sum(1 for q in allq if q['note'])} · eng uzun zanjir {max(q['chain_len'] for q in allq)}")
 
 NAME = {"rarefold": "RareFold", "boltz": "Boltz-2", "chai": "Chai-1", "af3": "AlphaFold 3"}
-GUESS, ORACLE = 4.165, 0.406
+_ox = [r for r in csv.DictReader(open(f"{BASE}/benchmark/results_boltz_s5.tsv"), delimiter="\t") if r["status"] == "OK" and r["code"] in ("CSO", "CSD", "OCS", "MHO")]
+GUESS, ORACLE = (float(np.median([float(r[k]) for r in _ox])) for k in ("modal_added", "oracle_added"))   # v7: avval 4.165, 0.406 qattiq yozilgan edi
 L = [["Model", "Set", "Sites (proteins)", "Added atoms, median (Å)", "Catastrophic (> 2 Å)", "Neighbouring canonical (Å)", "R6 verdict", "PTM-specific gap (R22a/R27a)"]]
 out = ["model\tset\tn\tuniprot\tadded\tcat\tneigh"]
 for m in ("rarefold", "boltz", "chai", "af3"):

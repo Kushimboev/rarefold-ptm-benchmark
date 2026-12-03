@@ -33,20 +33,43 @@ if not any(r and r[0] == "R44" for r in rows):
               "beside, never instead of, the verdict",
               f"Partial: (i) met by all three models (d {v['boltz']['d']:+.2f}, {v['chai']['d']:+.2f}, {v['af3']['d']:+.2f} Å); (ii) met by Boltz-2 and Chai-1, not by AlphaFold 3 "
               f"({f2(v['af3']['added_u'])} vs {f2(2*K['oracle_cc'])} Å) (Table 3, Tables S24–S27)"]]
+import statistics as _st
+_ox = [r for r in csv.DictReader(open(f"{B}/benchmark/results_boltz_s5.tsv"), delimiter="\t") if r["status"] == "OK" and r["code"] in ("CSO", "CSD", "OCS", "MHO")]
+_G, _O = (_st.median(float(r[k]) for r in _ox) for k in ("modal_added", "oracle_added"))
+_bu = {}
+for _m, _f in (("RareFold", "rarefold"), ("Boltz-2", "boltz_s5"), ("Chai-1", "chai_s5"), ("AlphaFold 3", "af3_s5")):
+    _v = [float(r["rmsd_added"]) for r in csv.DictReader(open(f"{B}/benchmark/results_{_f}.tsv"), delimiter="\t") if r["status"] == "OK" and r["bb_gate"] == "1" and r.get("complete", "1") == "1" and r["code"] in ("CSO", "CSD", "OCS", "MHO") and r["buried"] == "1"]
+    _bu[_m] = _st.median(_v)
+_c90 = {r["model"]: float(r["c90"]) for r in csv.DictReader(open(f"{B}/benchmark/r34_summary.tsv"), delimiter="\t") if r["cls"] == "ALL" and r["model"] in ("boltz", "chai", "af3")}
+for r in rows:
+    if r and r[0] == "R6 ladder":
+        r[3] = r[3].replace("Oxidised Cys/Met: all four models R6b-weak (RareFold 2.94, Boltz-2 1.51, Chai-1 1.34, AlphaFold 3 1.19 Å; five samples).",
+            f"Oxidised Cys/Met: the three all-atom models R6b-weak (Boltz-2 1.51, Chai-1 1.34, AlphaFold 3 1.19 Å; five samples); RareFold R6c (2.94 Å, not below the model-free guess {_G:.2f} Å minus 0.3 Å; v7, after the rotamer-library correction).")
+    if r and r[0] == "R10":
+        r[3] = f"Buried oxidation sites: RareFold {_bu['RareFold']:.2f}, Boltz-2 {_bu['Boltz-2']:.2f}, Chai-1 {_bu['Chai-1']:.2f}, AlphaFold 3 {_bu['AlphaFold 3']:.2f} Å — all-atom models R6b-weak, RareFold R6c; exposed sites reported separately (Table S9)"
+    if r and r[0] == "R30":
+        r[3] = r[3].replace("13.1 %, 5.3 %, 6.0 %", f"{_c90['boltz']:.1f} %, {_c90['chai']:.1f} %, {_c90['af3']:.1f} %")
+for _t in cap["tables"]:
+    if _t["title"].startswith("Table S13"): _t["caption"] = _t["caption"].replace("2 × oracle, 0.81 Å", f"2 × oracle, {2*_O:.2f} Å")
 with open(f"{S}/S10_decision_rules.tsv", "w") as o:
     for r in rows: o.write("\t".join(r) + "\n")
 cap["tables"] += [
     {"title": "Table S24. ", "file": "S24_r44_census.tsv", "size": 13,
-     "caption": "Independent replication set (R44–R44b): every census site with its stratum, structure, release date, resolution, relative accessibility, input check, altloc check, "
-                "backbone gate in each all-atom model, crystal contacts within 5 Å and novelty relative to the AlphaFold 3 training cut-off.",
-     "widths": [1.9, 1.3, 0.6, 1.1, 0.6, 0.6, 0.6, 0.9, 0.7, 0.6, 1.4, 1.2, 0.8, 0.8, 0.8, 1.0, 0.8, 0.8]},
+     "caption": "Independent replication set (R44–R44b): every census site (code_PDB_chain_residue, chain by author identifier) with its stratum, UniProt entry, release date, "
+                "resolution, relative accessibility, inclusion, backbone gate in each all-atom model (incomplete: OD2 of OCS omitted by Boltz-2; not run: the 1235-residue chain exceeded "
+                "Boltz-2's memory), crystal contacts within 5 Å and novelty relative to the AlphaFold 3 training cut-off (rule of Table S22).",
+     "widths": [1.7, 1.2, 1.1, 0.9, 0.7, 0.8, 1.6, 0.9, 0.8, 0.9, 1.1, 1.8]},
     {"title": "Table S25. ", "file": "S25_r44_verdict.tsv", "size": 14,
      "caption": "Replication verdict by the pre-set rule (R44b) for the primary CSO+CSD stratum, its pre-specified sensitivity analyses and the secondary OCS and LLP strata. "
-                "Sensitivity rows for one code use that code's oracle. d: added-atom RMSD minus the median RMSD of matched distal canonical neighbours.",
+                "Sensitivity rows for one code use that code's oracle. d: added-atom RMSD minus the median RMSD of matched distal canonical neighbours. The pre-set identity measure (identical positions "
+                "over the shorter chain, global alignment) inflates identity against a 38-residue peptide and a 1189-residue chain of the primary set; the post hoc row uses identical positions "
+                "over aligned columns, by which three proteins are ≥ 40 % identical to a primary protein. The two LLP entries with identical sequences are counted as one protein. "
+                "The pre-2024 LLP library (the 120 best-resolved conformations, not clustered) is dominated by one rotamer, which raises the LLP oracle of this set.",
      "widths": [2.6, 1.0, 0.9, 1.0, 1.0, 0.8, 1.2, 1.6, 1.2, 1.8]},
     {"title": "Table S26. ", "file": "S26_pooled_primary_r44.tsv", "size": 15,
      "caption": "Primary, replication and pooled sets, reported beside and never instead of the separate results: catastrophic fraction with UniProt-clustered 95 % CI and, "
-                "for all oxidised Cys/Met, the rate of catastrophic placements at pLDDT ≥ 90 against matched distal canonical atoms (rule R34b).",
+                "the rate of catastrophic placements at pLDDT ≥ 90 against matched distal canonical atoms (rule R34b). Pooled A includes the replication's OCS sites, which Boltz-2 lacks "
+                "(OD2 omitted); pooled B combines all primary oxidation sites with the replication's CSO and CSD sites, the same strata for all three models; pooled C uses CSO and CSD only in both sets.",
      "widths": [2.2, 1.0, 1.0, 1.2, 1.4, 1.8, 1.2]},
     {"title": "Table S27. ", "file": "S27_r44_controls.tsv", "size": 15,
      "caption": "Replication set, descriptive controls on CSO+CSD sites: protein novelty against each model's training cut-off, crystal contacts, electron density at catastrophic "

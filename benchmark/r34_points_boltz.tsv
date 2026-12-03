@@ -1,1463 +1,1463 @@
-kind	uniprot	chem	resname	plddt	rmsd	catastrophic
-ptm	P0C6L3	acetyl	-	84.40	-	1
-ptm	P09769	adduct	-	87.80	-	0
-ptm	C3W5S0	adduct	-	97.70	-	0
-ptm	Q9D6Y7	adduct	-	86.40	-	1
-ptm	P24280	adduct	-	93.40	-	0
-ptm	Q47MA6	adduct	-	93.40	-	1
-ptm	P63165	adduct	-	94.10	-	0
-ptm	P63000	adduct	-	81.00	-	1
-ptm	O14717	adduct	-	89.80	-	1
-ptm	O14717	adduct	-	96.00	-	0
-ptm	O14717	adduct	-	91.60	-	1
-ptm	Q2VAZ3	oxidation	-	87.10	-	0
-ptm	A0A1H9CZH3	oxidation	-	96.50	-	0
-ptm	Q9RFN5	oxidation	-	98.60	-	0
-ptm	P14604	oxidation	-	98.00	-	1
-ptm	A2ZEX7	oxidation	-	94.00	-	0
-ptm	Q748R4	oxidation	-	79.00	-	1
-ptm	Q73QH2	oxidation	-	93.20	-	0
-ptm	P65168	oxidation	-	81.50	-	1
-ptm	Q6GWS2	oxidation	-	90.10	-	1
-ptm	Q6GWS2	oxidation	-	88.00	-	1
-ptm	Q9D6Y7	oxidation	-	90.30	-	1
-ptm	P15104	oxidation	-	94.60	-	0
-ptm	E9JVD4	oxidation	-	93.30	-	0
-ptm	Q86U44	oxidation	-	96.90	-	1
-ptm	Q9RFN5	oxidation	-	98.60	-	0
-ptm	Q9L877	oxidation	-	94.00	-	0
-ptm	Q9L877	oxidation	-	90.10	-	0
-ptm	P14604	oxidation	-	98.30	-	0
-ptm	P14604	oxidation	-	86.00	-	0
-ptm	P10605	oxidation	-	97.90	-	0
-ptm	B2ULS2	oxidation	-	94.40	-	1
-ptm	B2UR15	oxidation	-	97.00	-	0
-ptm	O14717	oxidation	-	92.10	-	0
-ptm	O14717	oxidation	-	82.70	-	1
-ptm	Q93009	oxidation	-	93.20	-	1
-ptm	Q93009	oxidation	-	92.60	-	0
-ptm	Q93009	oxidation	-	97.70	-	1
-ptm	G0YYQ5	oxidation	-	89.40	-	1
-ptm	D3TI84	oxidation	-	94.70	-	0
-ptm	Q06187	oxidation	-	96.90	-	0
-ptm	G5ELA4	persulfide	-	92.30	-	0
-ptm	P9WQ69	persulfide	-	83.00	-	0
-ptm	Q72IH2	other	-	80.40	-	1
-ptm	Q94CE5	other	-	62.50	-	1
-ptm	Q0ZBA0	other	-	78.80	-	1
-ptm	A0ABQ6UBW2	other	-	77.20	-	1
-ptm	A0A7V4WV16	other	-	84.50	-	1
-ptm	Q5LCB1	other	-	68.60	-	1
-ptm	A0ABZ1KN95	other	-	69.80	-	1
-ptm	P9WQ69	other	-	61.00	-	1
-ptm	A0A7Y6F089	other	-	64.70	-	1
-ptm	Q2G0V3	other	-	61.10	-	1
-ptm	O15382	other	-	85.40	-	1
-ptm	A0AAD1KUU5	other	-	84.40	-	1
-ptm	A0A443I7W9	other	-	49.40	-	1
-ptm	V7BIJ9	other	-	74.70	-	1
-ptm	I6YG46	other	-	70.80	-	1
-ptm	A0A1L3IA00	other	-	67.20	-	1
-ptm	I6TX79	other	-	58.00	-	1
-ptm	A0A1C3YKE0	other	-	70.90	-	1
-ptm	A0A6P5X2C9	other	-	84.00	-	1
-ptm	P00505	other	-	77.10	-	1
-ptm	Q25252	methyl	-	85.10	-	1
-ptm	Q25252	methyl	-	84.00	-	1
-ptm	Q25252	methyl	-	93.00	-	0
-ptm	Q6B0K9	oxidation	-	83.10	-	0
-ptm	Q180M8	oxidation	-	95.80	-	1
-ptm	Q7PPB0	methyl	-	97.20	-	0
-ptm	Q7PPB0	methyl	-	89.90	-	0
-ptm	Q25252	methyl	-	91.80	-	1
-ptm	Q25252	methyl	-	92.60	-	0
-ptm	Q25252	methyl	-	90.60	-	0
-ptm	Q25252	methyl	-	91.50	-	0
-ptm	Q25252	methyl	-	94.40	-	0
-ptm	Q25252	methyl	-	92.30	-	0
-ptm	Q25252	methyl	-	97.30	-	0
-ptm	Q25252	methyl	-	90.50	-	1
-ptm	Q25252	methyl	-	97.30	-	0
-ptm	Q25252	methyl	-	86.80	-	0
-ptm	Q25252	methyl	-	91.60	-	1
-ptm	Q25252	methyl	-	88.00	-	0
-ptm	Q25252	methyl	-	94.90	-	1
-ptm	Q25252	methyl	-	88.90	-	0
-ptm	Q25252	methyl	-	97.80	-	0
-ptm	Q25252	methyl	-	73.00	-	1
-ptm	Q25252	methyl	-	94.50	-	0
-ptm	Q25252	methyl	-	89.70	-	1
-ptm	Q25252	methyl	-	87.20	-	1
-ptm	Q25252	methyl	-	89.70	-	1
-ptm	Q25252	methyl	-	97.20	-	1
-ptm	Q25252	methyl	-	96.60	-	0
-ptm	Q25252	methyl	-	97.20	-	0
-ptm	Q25252	methyl	-	98.10	-	0
-ptm	Q25252	methyl	-	95.90	-	1
-ptm	Q55410	methyl	-	97.60	-	1
-ptm	Q55410	methyl	-	97.40	-	1
-ptm	Q55410	methyl	-	97.00	-	0
-ptm	Q55410	methyl	-	90.20	-	1
-ptm	Q55410	methyl	-	97.80	-	1
-ptm	A0A913ZKG6	methyl	-	95.50	-	0
-ptm	Q55199	methyl	-	86.60	-	1
-ptm	Q55199	methyl	-	91.90	-	1
-ptm	Q55199	methyl	-	88.30	-	0
-ptm	Q55199	methyl	-	85.60	-	1
-ptm	Q55199	methyl	-	80.10	-	1
-ptm	Q55199	methyl	-	80.00	-	0
-ptm	Q55199	methyl	-	92.00	-	0
-ptm	Q55200	methyl	-	98.20	-	1
-ptm	Q55200	methyl	-	97.20	-	1
-ptm	Q55200	methyl	-	96.90	-	1
-ptm	Q55200	methyl	-	82.80	-	1
-ptm	Q55200	methyl	-	87.30	-	0
-ptm	Q55200	methyl	-	93.00	-	0
-ptm	Q55200	methyl	-	94.60	-	1
-ptm	Q55200	methyl	-	89.00	-	1
-ptm	Q55200	methyl	-	92.50	-	0
-ptm	Q7PPB0	methyl	-	87.00	-	0
-ptm	Q7PPB0	methyl	-	91.40	-	0
-ptm	Q7PPB0	methyl	-	96.50	-	1
-ptm	Q7PPB0	methyl	-	89.80	-	0
-ptm	Q7PPB0	methyl	-	76.50	-	1
-ptm	Q25252	methyl	-	87.30	-	1
-ptm	Q25252	methyl	-	97.60	-	1
-ptm	Q25252	methyl	-	80.20	-	1
-ptm	Q25252	methyl	-	93.00	-	0
-ptm	Q25252	methyl	-	93.10	-	1
-ptm	Q25252	methyl	-	97.00	-	1
-ptm	Q25252	methyl	-	90.10	-	1
-ptm	Q25252	methyl	-	94.80	-	0
-ptm	Q25252	methyl	-	95.90	-	1
-ptm	Q25252	methyl	-	96.30	-	1
-ptm	Q25252	methyl	-	83.50	-	1
-ptm	Q25252	methyl	-	91.60	-	1
-ptm	Q25252	methyl	-	94.00	-	1
-ptm	Q25252	methyl	-	92.40	-	1
-ptm	Q25252	methyl	-	95.90	-	1
-ptm	Q25252	methyl	-	94.10	-	1
-ptm	D3KU00	other	-	80.50	-	0
-ptm	G7K7K0	other	-	67.70	-	0
-ptm	A0A086T4F9	other	-	50.50	-	0
-ptm	A0ABC9N7E0	phospho	-	89.80	-	0
-ptm	Q9NUL5	phospho	-	77.30	-	1
-ptm	Q9NUL5	phospho	-	90.90	-	0
-ptm	P15713	phospho	-	86.90	-	0
-ptm	Q9NUL5	phospho	-	81.30	-	0
-ptm	Q9NUL5	phospho	-	89.80	-	0
-ptm	Q13177	phospho	-	89.00	-	0
-ptm	P05164	adduct	-	76.80	-	1
-ptm	Q04UP1	adduct	-	93.30	-	1
-canonical_dplus	P0C6L3	acetyl	ARG	85.52	1.729	0
-canonical_dplus	P09769	adduct	LEU	95.61	1.303	0
-canonical_dplus	P09769	adduct	LYS	94.32	2.953	1
-canonical_dplus	P09769	adduct	ILE	95.60	0.390	0
-canonical_dplus	P09769	adduct	ASN	89.74	0.428	0
-canonical_dplus	P09769	adduct	TYR	95.46	0.351	0
-canonical_dplus	C3W5S0	adduct	MET	97.54	0.119	0
-canonical_dplus	C3W5S0	adduct	GLU	97.79	0.214	0
-canonical_dplus	C3W5S0	adduct	ASP	97.50	0.644	0
-canonical_dplus	C3W5S0	adduct	PHE	98.12	0.470	0
-canonical_dplus	C3W5S0	adduct	ARG	98.49	0.980	0
-canonical_dplus	C3W5S0	adduct	GLN	97.38	3.856	1
-canonical_dplus	C3W5S0	adduct	PHE	98.25	0.253	0
-canonical_dplus	C3W5S0	adduct	ASN	94.47	0.190	0
-canonical_dplus	C3W5S0	adduct	MET	94.01	4.680	1
-canonical_dplus	C3W5S0	adduct	ILE	96.38	2.140	1
-canonical_dplus	C3W5S0	adduct	GLU	97.42	3.738	1
-canonical_dplus	C3W5S0	adduct	LEU	96.11	0.418	0
-canonical_dplus	Q9D6Y7	adduct	GLN	96.90	2.224	1
-canonical_dplus	Q9D6Y7	adduct	MET	96.00	2.255	1
-canonical_dplus	Q9D6Y7	adduct	PHE	98.47	0.354	0
-canonical_dplus	Q9D6Y7	adduct	MET	94.82	0.233	0
-canonical_dplus	Q9D6Y7	adduct	PHE	95.19	0.139	0
-canonical_dplus	Q9D6Y7	adduct	TRP	90.78	0.288	0
-canonical_dplus	Q9D6Y7	adduct	GLU	96.18	0.357	0
-canonical_dplus	Q9D6Y7	adduct	ARG	92.09	0.113	0
-canonical_dplus	Q9D6Y7	adduct	LYS	93.06	0.340	0
-canonical_dplus	Q9D6Y7	adduct	PHE	97.75	0.149	0
-canonical_dplus	P24280	adduct	TYR	97.76	0.638	0
-canonical_dplus	P24280	adduct	GLN	93.21	1.832	0
-canonical_dplus	P24280	adduct	ASN	87.43	0.323	0
-canonical_dplus	P24280	adduct	ASP	83.23	1.032	0
-canonical_dplus	P24280	adduct	LEU	87.89	0.937	0
-canonical_dplus	Q47MA6	adduct	LYS	97.16	3.349	1
-canonical_dplus	Q47MA6	adduct	TYR	98.59	0.175	0
-canonical_dplus	Q47MA6	adduct	LEU	98.59	0.104	0
-canonical_dplus	Q47MA6	adduct	LEU	98.53	0.387	0
-canonical_dplus	Q47MA6	adduct	HIS	91.22	1.850	0
-canonical_dplus	Q47MA6	adduct	LYS	84.87	0.403	0
-canonical_dplus	Q47MA6	adduct	LEU	82.56	0.281	0
-canonical_dplus	Q47MA6	adduct	GLN	83.92	1.660	0
-canonical_dplus	Q47MA6	adduct	ASN	79.75	3.543	1
-canonical_dplus	Q47MA6	adduct	HIS	96.63	0.374	0
-canonical_dplus	P63165	adduct	LEU	98.21	0.230	0
-canonical_dplus	P63165	adduct	LYS	95.82	0.393	0
-canonical_dplus	P63165	adduct	LYS	94.72	3.203	1
-canonical_dplus	P63165	adduct	LEU	97.49	0.157	0
-canonical_dplus	P63165	adduct	LYS	96.50	0.975	0
-canonical_dplus	P63165	adduct	GLU	95.19	0.517	0
-canonical_dplus	P63165	adduct	TYR	96.50	0.388	0
-canonical_dplus	P63165	adduct	GLN	93.92	2.832	1
-canonical_dplus	P63165	adduct	ARG	91.96	1.108	0
-canonical_dplus	P63165	adduct	GLN	90.30	1.541	0
-canonical_dplus	P63165	adduct	MET	76.55	2.993	1
-canonical_dplus	P63165	adduct	ASN	80.14	0.265	0
-canonical_dplus	P63000	adduct	TRP	97.42	0.129	0
-canonical_dplus	P63000	adduct	TYR	98.49	0.547	0
-canonical_dplus	P63000	adduct	GLU	94.62	0.338	0
-canonical_dplus	P63000	adduct	ARG	95.08	0.653	0
-canonical_dplus	P63000	adduct	HIS	92.87	4.606	1
-canonical_dplus	P63000	adduct	HIS	89.09	0.280	0
-canonical_dplus	P63000	adduct	ASN	78.84	0.323	0
-canonical_dplus	P63000	adduct	ILE	97.72	0.153	0
-canonical_dplus	P63000	adduct	ILE	98.28	0.327	0
-canonical_dplus	P63000	adduct	LEU	98.95	0.090	0
-canonical_dplus	O14717	adduct	MET	98.33	0.353	0
-canonical_dplus	O14717	adduct	HIS	98.71	0.287	0
-canonical_dplus	O14717	adduct	HIS	98.55	0.122	0
-canonical_dplus	O14717	adduct	LEU	98.27	0.148	0
-canonical_dplus	O14717	adduct	ARG	96.59	2.317	1
-canonical_dplus	O14717	adduct	GLU	96.24	0.177	0
-canonical_dplus	O14717	adduct	ILE	91.57	4.386	1
-canonical_dplus	O14717	adduct	GLN	94.33	1.056	0
-canonical_dplus	O14717	adduct	LEU	93.86	0.921	0
-canonical_dplus	O14717	adduct	LEU	96.49	0.177	0
-canonical_dplus	O14717	adduct	ILE	95.94	0.332	0
-canonical_dplus	O14717	adduct	GLN	96.21	0.383	0
-canonical_dplus	O14717	adduct	ILE	96.74	0.210	0
-canonical_dplus	O14717	adduct	GLU	94.93	0.367	0
-canonical_dplus	O14717	adduct	ASN	94.58	0.170	0
-canonical_dplus	O14717	adduct	PHE	97.27	0.221	0
-canonical_dplus	O14717	adduct	GLN	95.81	0.717	0
-canonical_dplus	O14717	adduct	TYR	96.68	0.584	0
-canonical_dplus	O14717	adduct	GLN	95.69	0.253	0
-canonical_dplus	O14717	adduct	GLU	96.64	0.410	0
-canonical_dplus	O14717	adduct	PHE	95.90	0.522	0
-canonical_dplus	O14717	adduct	LEU	93.47	0.613	0
-canonical_dplus	O14717	adduct	GLN	88.60	2.782	1
-canonical_dplus	O14717	adduct	ARG	83.60	0.550	0
-canonical_dplus	O14717	adduct	ARG	85.91	1.635	0
-canonical_dplus	O14717	adduct	PHE	96.67	0.665	0
-canonical_dplus	O14717	adduct	LYS	91.75	1.306	0
-canonical_dplus	O14717	adduct	TYR	97.30	0.617	0
-canonical_dplus	O14717	adduct	TYR	89.44	0.283	0
-canonical_dplus	Q2VAZ3	oxidation	ARG	97.43	0.996	0
-canonical_dplus	Q2VAZ3	oxidation	MET	96.52	0.283	0
-canonical_dplus	Q2VAZ3	oxidation	MET	95.12	0.432	0
-canonical_dplus	Q2VAZ3	oxidation	TYR	92.39	0.687	0
-canonical_dplus	Q2VAZ3	oxidation	GLN	89.52	1.182	0
-canonical_dplus	Q2VAZ3	oxidation	PHE	95.87	1.065	0
-canonical_dplus	Q2VAZ3	oxidation	LEU	98.70	0.531	0
-canonical_dplus	Q2VAZ3	oxidation	ARG	97.63	0.567	0
-canonical_dplus	A0A1H9CZH3	oxidation	GLN	95.81	1.900	0
-canonical_dplus	A0A1H9CZH3	oxidation	ARG	98.37	2.849	1
-canonical_dplus	A0A1H9CZH3	oxidation	LEU	98.79	0.109	0
-canonical_dplus	A0A1H9CZH3	oxidation	ILE	98.97	0.219	0
-canonical_dplus	A0A1H9CZH3	oxidation	PHE	98.51	0.283	0
-canonical_dplus	A0A1H9CZH3	oxidation	LEU	96.18	0.159	0
-canonical_dplus	A0A1H9CZH3	oxidation	LEU	98.56	0.035	0
-canonical_dplus	A0A1H9CZH3	oxidation	GLU	98.19	0.389	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.56	2.034	1
-canonical_dplus	Q9RFN5	oxidation	GLU	94.06	0.241	0
-canonical_dplus	Q9RFN5	oxidation	ARG	98.16	1.605	0
-canonical_dplus	Q9RFN5	oxidation	TYR	98.50	0.138	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.09	2.738	1
-canonical_dplus	Q9RFN5	oxidation	LEU	98.85	0.320	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.76	0.342	0
-canonical_dplus	Q9RFN5	oxidation	ARG	98.02	0.324	0
-canonical_dplus	Q9RFN5	oxidation	PHE	98.68	0.347	0
-canonical_dplus	Q9RFN5	oxidation	ASP	96.69	0.184	0
-canonical_dplus	P14604	oxidation	LEU	98.26	0.063	0
-canonical_dplus	P14604	oxidation	GLU	95.92	3.093	1
-canonical_dplus	P14604	oxidation	GLU	97.98	0.413	0
-canonical_dplus	P14604	oxidation	ILE	97.67	0.374	0
-canonical_dplus	P14604	oxidation	GLN	96.79	1.792	0
-canonical_dplus	P14604	oxidation	GLU	96.87	1.451	0
-canonical_dplus	P14604	oxidation	LYS	96.98	0.519	0
-canonical_dplus	P14604	oxidation	ILE	98.12	0.295	0
-canonical_dplus	P14604	oxidation	ASN	93.39	0.377	0
-canonical_dplus	P14604	oxidation	ASN	95.86	0.200	0
-canonical_dplus	A2ZEX7	oxidation	ARG	97.35	1.092	0
-canonical_dplus	A2ZEX7	oxidation	MET	98.34	0.164	0
-canonical_dplus	A2ZEX7	oxidation	LEU	98.32	0.534	0
-canonical_dplus	A2ZEX7	oxidation	TYR	97.23	0.628	0
-canonical_dplus	A2ZEX7	oxidation	HIS	94.80	1.311	0
-canonical_dplus	A2ZEX7	oxidation	GLN	95.62	0.591	0
-canonical_dplus	A2ZEX7	oxidation	PHE	97.54	0.540	0
-canonical_dplus	A2ZEX7	oxidation	MET	98.36	2.412	1
-canonical_dplus	A2ZEX7	oxidation	LEU	98.94	0.089	0
-canonical_dplus	A2ZEX7	oxidation	ARG	98.69	0.311	0
-canonical_dplus	Q748R4	oxidation	LEU	90.50	0.460	0
-canonical_dplus	Q748R4	oxidation	GLU	87.59	0.436	0
-canonical_dplus	Q748R4	oxidation	LEU	90.41	0.316	0
-canonical_dplus	Q748R4	oxidation	ASP	91.24	0.296	0
-canonical_dplus	Q748R4	oxidation	ASN	91.50	1.223	0
-canonical_dplus	Q748R4	oxidation	GLN	83.35	2.311	1
-canonical_dplus	Q748R4	oxidation	TYR	94.28	0.294	0
-canonical_dplus	Q748R4	oxidation	TYR	95.74	0.258	0
-canonical_dplus	Q748R4	oxidation	LEU	96.12	0.180	0
-canonical_dplus	Q73QH2	oxidation	PHE	98.47	0.189	0
-canonical_dplus	Q73QH2	oxidation	LEU	98.18	0.362	0
-canonical_dplus	Q73QH2	oxidation	GLN	94.23	0.712	0
-canonical_dplus	Q73QH2	oxidation	TYR	98.35	0.681	0
-canonical_dplus	Q73QH2	oxidation	ASP	97.69	0.283	0
-canonical_dplus	Q73QH2	oxidation	LEU	97.78	0.390	0
-canonical_dplus	Q73QH2	oxidation	GLU	96.55	1.042	0
-canonical_dplus	Q73QH2	oxidation	LYS	94.88	1.804	0
-canonical_dplus	P65168	oxidation	ILE	81.35	0.159	0
-canonical_dplus	P65168	oxidation	ARG	82.08	0.925	0
-canonical_dplus	Q6GWS2	oxidation	MET	66.97	2.756	1
-canonical_dplus	Q6GWS2	oxidation	GLU	78.31	4.708	1
-canonical_dplus	Q6GWS2	oxidation	GLU	82.88	1.216	0
-canonical_dplus	Q6GWS2	oxidation	ASP	81.27	0.388	0
-canonical_dplus	Q6GWS2	oxidation	ILE	86.52	0.363	0
-canonical_dplus	Q6GWS2	oxidation	LYS	94.21	0.575	0
-canonical_dplus	Q6GWS2	oxidation	ASP	94.11	0.615	0
-canonical_dplus	Q6GWS2	oxidation	LEU	93.98	0.223	0
-canonical_dplus	Q6GWS2	oxidation	LYS	96.40	2.172	1
-canonical_dplus	Q6GWS2	oxidation	TYR	96.84	6.144	1
-canonical_dplus	Q6GWS2	oxidation	HIS	95.28	0.727	0
-canonical_dplus	Q6GWS2	oxidation	ILE	96.46	0.503	0
-canonical_dplus	Q6GWS2	oxidation	LEU	92.28	0.444	0
-canonical_dplus	Q6GWS2	oxidation	LEU	93.90	0.159	0
-canonical_dplus	Q6GWS2	oxidation	PHE	91.20	0.183	0
-canonical_dplus	Q6GWS2	oxidation	ASP	92.42	0.276	0
-canonical_dplus	Q6GWS2	oxidation	TYR	98.30	0.133	0
-canonical_dplus	Q6GWS2	oxidation	LYS	97.77	1.084	0
-canonical_dplus	Q9D6Y7	oxidation	ARG	94.95	2.931	1
-canonical_dplus	Q9D6Y7	oxidation	ASN	96.54	0.140	0
-canonical_dplus	Q9D6Y7	oxidation	TYR	94.90	0.510	0
-canonical_dplus	Q9D6Y7	oxidation	LYS	91.93	4.403	1
-canonical_dplus	Q9D6Y7	oxidation	GLU	95.52	0.296	0
-canonical_dplus	Q9D6Y7	oxidation	GLU	82.96	0.158	0
-canonical_dplus	Q9D6Y7	oxidation	LYS	89.83	2.238	1
-canonical_dplus	Q9D6Y7	oxidation	HIS	96.90	0.066	0
-canonical_dplus	Q9D6Y7	oxidation	GLU	95.27	0.308	0
-canonical_dplus	P15104	oxidation	ARG	95.94	0.732	0
-canonical_dplus	P15104	oxidation	LEU	98.53	0.132	0
-canonical_dplus	P15104	oxidation	ASP	97.07	0.178	0
-canonical_dplus	P15104	oxidation	GLU	96.92	0.212	0
-canonical_dplus	P15104	oxidation	LYS	96.50	0.171	0
-canonical_dplus	P15104	oxidation	GLU	96.74	0.162	0
-canonical_dplus	P15104	oxidation	GLU	97.41	0.208	0
-canonical_dplus	P15104	oxidation	LEU	98.72	0.258	0
-canonical_dplus	P15104	oxidation	GLU	97.68	0.401	0
-canonical_dplus	P15104	oxidation	TRP	98.12	0.296	0
-canonical_dplus	P15104	oxidation	ASN	92.22	2.209	1
-canonical_dplus	E9JVD4	oxidation	GLU	93.73	3.333	1
-canonical_dplus	E9JVD4	oxidation	GLU	95.64	4.397	1
-canonical_dplus	E9JVD4	oxidation	ASP	97.40	0.094	0
-canonical_dplus	E9JVD4	oxidation	PHE	95.52	0.265	0
-canonical_dplus	E9JVD4	oxidation	ARG	94.02	2.290	1
-canonical_dplus	E9JVD4	oxidation	LEU	95.94	0.136	0
-canonical_dplus	E9JVD4	oxidation	ILE	87.32	0.146	0
-canonical_dplus	E9JVD4	oxidation	LYS	80.01	3.740	1
-canonical_dplus	E9JVD4	oxidation	ASP	80.58	3.876	1
-canonical_dplus	E9JVD4	oxidation	GLU	75.30	5.193	1
-canonical_dplus	E9JVD4	oxidation	LYS	77.61	5.717	1
-canonical_dplus	E9JVD4	oxidation	ARG	88.65	2.396	1
-canonical_dplus	Q86U44	oxidation	ARG	64.31	2.632	1
-canonical_dplus	Q86U44	oxidation	LEU	67.19	0.614	0
-canonical_dplus	Q86U44	oxidation	PHE	79.46	3.448	1
-canonical_dplus	Q86U44	oxidation	GLN	97.66	0.294	0
-canonical_dplus	Q86U44	oxidation	TRP	98.63	0.127	0
-canonical_dplus	Q86U44	oxidation	ILE	98.40	0.222	0
-canonical_dplus	Q86U44	oxidation	ASP	94.19	0.294	0
-canonical_dplus	Q86U44	oxidation	ILE	96.77	0.230	0
-canonical_dplus	Q86U44	oxidation	ARG	95.18	0.344	0
-canonical_dplus	Q86U44	oxidation	TYR	95.44	0.351	0
-canonical_dplus	Q86U44	oxidation	LEU	98.17	0.193	0
-canonical_dplus	Q86U44	oxidation	ASP	97.89	0.176	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.49	1.475	0
-canonical_dplus	Q9RFN5	oxidation	GLU	96.01	0.494	0
-canonical_dplus	Q9RFN5	oxidation	ARG	98.10	1.627	0
-canonical_dplus	Q9RFN5	oxidation	TYR	98.43	0.287	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.19	0.301	0
-canonical_dplus	Q9RFN5	oxidation	LEU	98.80	0.220	0
-canonical_dplus	Q9RFN5	oxidation	MET	98.71	0.225	0
-canonical_dplus	Q9RFN5	oxidation	ARG	98.03	0.425	0
-canonical_dplus	Q9RFN5	oxidation	PHE	98.66	0.302	0
-canonical_dplus	Q9RFN5	oxidation	ASP	97.22	0.161	0
-canonical_dplus	Q9L877	oxidation	PHE	84.63	0.297	0
-canonical_dplus	Q9L877	oxidation	LEU	88.19	0.523	0
-canonical_dplus	Q9L877	oxidation	ASP	87.82	3.641	1
-canonical_dplus	Q9L877	oxidation	ILE	92.66	0.115	0
-canonical_dplus	Q9L877	oxidation	ASP	92.64	0.338	0
-canonical_dplus	Q9L877	oxidation	ASP	91.19	0.968	0
-canonical_dplus	Q9L877	oxidation	LEU	92.40	0.284	0
-canonical_dplus	Q9L877	oxidation	ASN	90.69	2.404	1
-canonical_dplus	Q9L877	oxidation	GLU	86.31	3.112	1
-canonical_dplus	Q9L877	oxidation	ASP	87.06	0.266	0
-canonical_dplus	Q9L877	oxidation	LEU	89.91	0.955	0
-canonical_dplus	Q9L877	oxidation	ASP	80.79	0.662	0
-canonical_dplus	Q9L877	oxidation	PHE	90.76	0.642	0
-canonical_dplus	Q9L877	oxidation	ASN	76.91	0.277	0
-canonical_dplus	Q9L877	oxidation	ASN	82.83	2.042	1
-canonical_dplus	Q9L877	oxidation	LEU	92.13	0.123	0
-canonical_dplus	Q9L877	oxidation	LEU	88.27	2.429	1
-canonical_dplus	Q9L877	oxidation	TRP	95.14	0.378	0
-canonical_dplus	Q9L877	oxidation	ASN	94.88	0.477	0
-canonical_dplus	Q9L877	oxidation	LYS	92.94	0.901	0
-canonical_dplus	Q9L877	oxidation	HIS	89.26	5.156	1
-canonical_dplus	Q9L877	oxidation	ASP	88.55	0.608	0
-canonical_dplus	P14604	oxidation	LEU	98.55	0.181	0
-canonical_dplus	P14604	oxidation	GLU	96.50	1.208	0
-canonical_dplus	P14604	oxidation	GLU	98.30	0.377	0
-canonical_dplus	P14604	oxidation	ILE	97.92	0.025	0
-canonical_dplus	P14604	oxidation	GLN	97.58	1.851	0
-canonical_dplus	P14604	oxidation	GLU	97.26	1.321	0
-canonical_dplus	P14604	oxidation	LYS	97.36	2.734	1
-canonical_dplus	P14604	oxidation	ILE	98.29	0.109	0
-canonical_dplus	P14604	oxidation	ASN	94.32	0.240	0
-canonical_dplus	P14604	oxidation	ASN	96.30	0.154	0
-canonical_dplus	P14604	oxidation	ARG	91.64	0.382	0
-canonical_dplus	P14604	oxidation	LYS	89.36	0.123	0
-canonical_dplus	P14604	oxidation	LEU	92.71	0.189	0
-canonical_dplus	P14604	oxidation	ASN	95.69	0.061	0
-canonical_dplus	P14604	oxidation	LEU	89.60	0.259	0
-canonical_dplus	P14604	oxidation	ASN	78.85	3.834	1
-canonical_dplus	P14604	oxidation	LEU	91.68	0.101	0
-canonical_dplus	P14604	oxidation	ILE	89.23	0.079	0
-canonical_dplus	P14604	oxidation	GLU	84.85	2.928	1
-canonical_dplus	P14604	oxidation	GLU	90.72	0.507	0
-canonical_dplus	P14604	oxidation	LEU	94.94	0.139	0
-canonical_dplus	P14604	oxidation	ASN	90.25	0.233	0
-canonical_dplus	P10605	oxidation	ARG	98.39	0.244	0
-canonical_dplus	P10605	oxidation	ASP	98.66	0.218	0
-canonical_dplus	P10605	oxidation	GLN	98.54	0.146	0
-canonical_dplus	P10605	oxidation	TRP	98.70	0.136	0
-canonical_dplus	P10605	oxidation	PHE	98.84	0.232	0
-canonical_dplus	P10605	oxidation	GLU	98.52	0.191	0
-canonical_dplus	B2ULS2	oxidation	ASP	97.78	0.573	0
-canonical_dplus	B2ULS2	oxidation	TYR	98.24	0.345	0
-canonical_dplus	B2ULS2	oxidation	ARG	98.22	0.227	0
-canonical_dplus	B2ULS2	oxidation	TYR	97.40	0.180	0
-canonical_dplus	B2ULS2	oxidation	LEU	98.38	0.158	0
-canonical_dplus	B2ULS2	oxidation	PHE	98.43	0.265	0
-canonical_dplus	B2UR15	oxidation	ARG	96.62	2.166	1
-canonical_dplus	B2UR15	oxidation	TYR	98.67	0.133	0
-canonical_dplus	B2UR15	oxidation	ASN	98.27	0.095	0
-canonical_dplus	B2UR15	oxidation	LEU	97.09	0.108	0
-canonical_dplus	B2UR15	oxidation	ARG	98.23	0.480	0
-canonical_dplus	B2UR15	oxidation	ILE	98.69	0.143	0
-canonical_dplus	B2UR15	oxidation	LEU	98.42	2.006	1
-canonical_dplus	O14717	oxidation	GLN	91.10	3.289	1
-canonical_dplus	O14717	oxidation	ARG	87.24	0.153	0
-canonical_dplus	O14717	oxidation	ARG	84.48	2.242	1
-canonical_dplus	O14717	oxidation	PHE	96.00	0.480	0
-canonical_dplus	O14717	oxidation	LYS	90.43	0.149	0
-canonical_dplus	O14717	oxidation	TYR	96.55	0.777	0
-canonical_dplus	O14717	oxidation	TYR	85.50	0.451	0
-canonical_dplus	O14717	oxidation	ASP	96.22	0.267	0
-canonical_dplus	O14717	oxidation	MET	97.94	0.284	0
-canonical_dplus	O14717	oxidation	ILE	98.50	0.173	0
-canonical_dplus	O14717	oxidation	LEU	98.75	0.104	0
-canonical_dplus	O14717	oxidation	MET	97.62	0.252	0
-canonical_dplus	Q93009	oxidation	GLU	95.10	0.623	0
-canonical_dplus	Q93009	oxidation	ASN	92.70	3.399	1
-canonical_dplus	Q93009	oxidation	LYS	93.37	0.391	0
-canonical_dplus	Q93009	oxidation	MET	95.77	0.662	0
-canonical_dplus	Q93009	oxidation	LYS	93.99	2.172	1
-canonical_dplus	Q93009	oxidation	GLU	96.15	0.546	0
-canonical_dplus	Q93009	oxidation	ILE	97.91	1.483	0
-canonical_dplus	Q93009	oxidation	LYS	97.57	4.315	1
-canonical_dplus	Q93009	oxidation	LEU	98.70	0.088	0
-canonical_dplus	Q93009	oxidation	LYS	97.91	1.894	0
-canonical_dplus	Q93009	oxidation	MET	95.96	2.347	1
-canonical_dplus	Q93009	oxidation	TYR	95.06	0.631	0
-canonical_dplus	Q93009	oxidation	ILE	94.35	0.541	0
-canonical_dplus	Q93009	oxidation	GLN	92.92	4.895	1
-canonical_dplus	Q93009	oxidation	LYS	90.78	1.148	0
-canonical_dplus	Q93009	oxidation	GLU	89.09	1.276	0
-canonical_dplus	Q93009	oxidation	ASP	87.44	0.104	0
-canonical_dplus	Q93009	oxidation	TYR	84.62	0.413	0
-canonical_dplus	Q93009	oxidation	ARG	88.80	2.085	1
-canonical_dplus	Q93009	oxidation	ASP	90.83	1.269	0
-canonical_dplus	Q93009	oxidation	ASN	97.97	2.218	1
-canonical_dplus	Q93009	oxidation	LYS	97.24	0.285	0
-canonical_dplus	Q93009	oxidation	ASP	97.12	0.100	0
-canonical_dplus	Q93009	oxidation	LYS	97.26	3.175	1
-canonical_dplus	Q93009	oxidation	TRP	98.69	0.326	0
-canonical_dplus	Q93009	oxidation	LYS	98.21	0.401	0
-canonical_dplus	Q93009	oxidation	PHE	98.53	0.156	0
-canonical_dplus	Q93009	oxidation	ASP	97.37	0.133	0
-canonical_dplus	Q93009	oxidation	ASP	96.15	0.217	0
-canonical_dplus	Q93009	oxidation	ASP	95.18	0.732	0
-canonical_dplus	G0YYQ5	oxidation	GLU	96.59	0.468	0
-canonical_dplus	G0YYQ5	oxidation	ASN	96.19	0.219	0
-canonical_dplus	G0YYQ5	oxidation	ARG	95.90	0.420	0
-canonical_dplus	G0YYQ5	oxidation	GLU	97.46	0.209	0
-canonical_dplus	G0YYQ5	oxidation	ARG	96.14	4.861	1
-canonical_dplus	G0YYQ5	oxidation	PHE	96.63	4.992	1
-canonical_dplus	G0YYQ5	oxidation	ARG	94.91	2.454	1
-canonical_dplus	G0YYQ5	oxidation	LYS	96.16	0.932	0
-canonical_dplus	G0YYQ5	oxidation	ARG	96.90	1.173	0
-canonical_dplus	G0YYQ5	oxidation	LEU	95.77	2.041	1
-canonical_dplus	D3TI84	oxidation	ILE	95.97	0.477	0
-canonical_dplus	D3TI84	oxidation	ASN	95.43	0.869	0
-canonical_dplus	D3TI84	oxidation	LYS	95.73	2.733	1
-canonical_dplus	D3TI84	oxidation	ASN	97.61	0.138	0
-canonical_dplus	D3TI84	oxidation	LEU	97.35	1.735	0
-canonical_dplus	D3TI84	oxidation	ILE	97.21	1.922	0
-canonical_dplus	D3TI84	oxidation	LYS	88.99	3.116	1
-canonical_dplus	Q06187	oxidation	ILE	94.19	0.120	0
-canonical_dplus	Q06187	oxidation	GLU	93.23	0.210	0
-canonical_dplus	Q06187	oxidation	TYR	97.00	0.268	0
-canonical_dplus	Q06187	oxidation	MET	97.60	0.150	0
-canonical_dplus	Q06187	oxidation	ASN	97.96	0.210	0
-canonical_dplus	Q06187	oxidation	LEU	98.83	0.175	0
-canonical_dplus	Q06187	oxidation	LEU	98.13	0.072	0
-canonical_dplus	Q06187	oxidation	ASN	96.72	0.177	0
-canonical_dplus	Q06187	oxidation	TYR	98.60	0.307	0
-canonical_dplus	Q06187	oxidation	LEU	98.75	0.194	0
-canonical_dplus	Q06187	oxidation	ARG	98.53	0.203	0
-canonical_dplus	Q06187	oxidation	GLU	97.47	0.381	0
-canonical_dplus	Q06187	oxidation	MET	92.39	0.191	0
-canonical_dplus	G5ELA4	persulfide	GLN	96.22	0.464	0
-canonical_dplus	G5ELA4	persulfide	TYR	98.84	0.279	0
-canonical_dplus	G5ELA4	persulfide	LEU	98.79	0.223	0
-canonical_dplus	G5ELA4	persulfide	GLN	88.30	1.740	0
-canonical_dplus	G5ELA4	persulfide	ARG	89.54	3.130	1
-canonical_dplus	G5ELA4	persulfide	GLU	95.91	1.161	0
-canonical_dplus	G5ELA4	persulfide	ILE	98.84	0.193	0
-canonical_dplus	G5ELA4	persulfide	ILE	98.87	0.360	0
-canonical_dplus	P9WQ69	persulfide	ARG	96.91	0.698	0
-canonical_dplus	P9WQ69	persulfide	HIS	92.67	0.508	0
-canonical_dplus	P9WQ69	persulfide	HIS	94.39	0.124	0
-canonical_dplus	P9WQ69	persulfide	LEU	95.87	1.826	0
-canonical_dplus	P9WQ69	persulfide	LEU	96.09	0.398	0
-canonical_dplus	P9WQ69	persulfide	HIS	96.24	0.208	0
-canonical_dplus	P9WQ69	persulfide	ARG	94.96	2.792	1
-canonical_dplus	P9WQ69	persulfide	ARG	94.02	0.456	0
-canonical_dplus	P9WQ69	persulfide	PHE	94.30	0.386	0
-canonical_dplus	Q72IH2	other	HIS	98.76	0.280	0
-canonical_dplus	Q72IH2	other	HIS	94.60	1.795	0
-canonical_dplus	Q72IH2	other	LEU	97.89	0.210	0
-canonical_dplus	Q72IH2	other	ARG	96.90	0.476	0
-canonical_dplus	Q72IH2	other	ARG	94.06	0.505	0
-canonical_dplus	Q94CE5	other	LYS	97.71	2.135	1
-canonical_dplus	Q94CE5	other	ASP	98.74	0.104	0
-canonical_dplus	Q94CE5	other	LEU	98.83	0.271	0
-canonical_dplus	Q94CE5	other	LEU	98.42	0.160	0
-canonical_dplus	Q94CE5	other	LEU	98.15	0.093	0
-canonical_dplus	Q94CE5	other	TYR	98.00	0.445	0
-canonical_dplus	Q94CE5	other	MET	96.86	0.506	0
-canonical_dplus	Q0ZBA0	other	ASP	98.99	0.194	0
-canonical_dplus	Q0ZBA0	other	ILE	99.00	0.126	0
-canonical_dplus	Q0ZBA0	other	ILE	98.99	0.363	0
-canonical_dplus	Q0ZBA0	other	GLN	98.62	1.334	0
-canonical_dplus	Q0ZBA0	other	TYR	98.62	0.743	0
-canonical_dplus	Q0ZBA0	other	LEU	98.81	0.271	0
-canonical_dplus	Q0ZBA0	other	ILE	98.35	0.275	0
-canonical_dplus	Q0ZBA0	other	HIS	96.47	0.594	0
-canonical_dplus	Q0ZBA0	other	ASP	97.62	0.173	0
-canonical_dplus	A0ABQ6UBW2	other	LEU	81.27	0.424	0
-canonical_dplus	A0ABQ6UBW2	other	TRP	83.04	0.569	0
-canonical_dplus	A0ABQ6UBW2	other	LEU	77.83	0.469	0
-canonical_dplus	A0ABQ6UBW2	other	TYR	89.11	0.431	0
-canonical_dplus	A0ABQ6UBW2	other	LEU	90.76	0.426	0
-canonical_dplus	A0A7V4WV16	other	ASP	98.70	0.272	0
-canonical_dplus	A0A7V4WV16	other	LEU	98.83	0.262	0
-canonical_dplus	A0A7V4WV16	other	LEU	98.92	0.194	0
-canonical_dplus	A0A7V4WV16	other	LEU	97.70	0.108	0
-canonical_dplus	A0A7V4WV16	other	HIS	96.25	0.147	0
-canonical_dplus	A0A7V4WV16	other	PHE	97.24	0.186	0
-canonical_dplus	A0A7V4WV16	other	TYR	97.53	0.725	0
-canonical_dplus	A0A7V4WV16	other	LYS	96.21	0.553	0
-canonical_dplus	A0A7V4WV16	other	ILE	98.47	1.976	0
-canonical_dplus	Q5LCB1	other	GLU	97.64	2.692	1
-canonical_dplus	Q5LCB1	other	ILE	97.84	0.072	0
-canonical_dplus	Q5LCB1	other	ILE	98.02	0.177	0
-canonical_dplus	Q5LCB1	other	LEU	97.25	0.267	0
-canonical_dplus	Q5LCB1	other	PHE	94.81	0.690	0
-canonical_dplus	Q5LCB1	other	PHE	95.23	0.452	0
-canonical_dplus	Q5LCB1	other	MET	95.57	1.610	0
-canonical_dplus	Q5LCB1	other	TRP	96.93	0.488	0
-canonical_dplus	Q5LCB1	other	ARG	96.12	0.402	0
-canonical_dplus	Q5LCB1	other	PHE	97.84	0.157	0
-canonical_dplus	A0ABZ1KN95	other	ASP	98.76	0.189	0
-canonical_dplus	A0ABZ1KN95	other	GLU	98.22	0.198	0
-canonical_dplus	A0ABZ1KN95	other	LEU	98.36	0.133	0
-canonical_dplus	A0ABZ1KN95	other	TYR	96.89	1.014	0
-canonical_dplus	A0ABZ1KN95	other	ASP	92.13	0.375	0
-canonical_dplus	P9WQ69	other	ASP	98.80	0.146	0
-canonical_dplus	P9WQ69	other	PHE	98.91	0.090	0
-canonical_dplus	P9WQ69	other	PHE	98.27	0.281	0
-canonical_dplus	P9WQ69	other	HIS	94.80	0.184	0
-canonical_dplus	P9WQ69	other	MET	90.49	0.378	0
-canonical_dplus	P9WQ69	other	LEU	97.78	0.056	0
-canonical_dplus	P9WQ69	other	ASN	93.07	0.952	0
-canonical_dplus	P9WQ69	other	ILE	97.82	1.850	0
-canonical_dplus	A0A7Y6F089	other	ASP	98.92	0.329	0
-canonical_dplus	A0A7Y6F089	other	MET	98.85	0.248	0
-canonical_dplus	A0A7Y6F089	other	ILE	98.96	0.157	0
-canonical_dplus	A0A7Y6F089	other	MET	98.65	0.506	0
-canonical_dplus	A0A7Y6F089	other	TYR	98.58	0.526	0
-canonical_dplus	Q2G0V3	other	ASP	98.78	0.122	0
-canonical_dplus	Q2G0V3	other	ILE	98.80	0.087	0
-canonical_dplus	Q2G0V3	other	LEU	95.23	0.119	0
-canonical_dplus	Q2G0V3	other	HIS	96.94	0.165	0
-canonical_dplus	Q2G0V3	other	TYR	95.08	0.088	0
-canonical_dplus	Q2G0V3	other	LEU	97.65	0.439	0
-canonical_dplus	Q2G0V3	other	HIS	94.18	0.118	0
-canonical_dplus	Q2G0V3	other	ASP	94.29	0.363	0
-canonical_dplus	O15382	other	TRP	95.89	0.704	0
-canonical_dplus	O15382	other	ASN	97.32	0.443	0
-canonical_dplus	O15382	other	TYR	98.42	0.376	0
-canonical_dplus	O15382	other	LEU	98.51	0.183	0
-canonical_dplus	O15382	other	ASN	97.98	0.089	0
-canonical_dplus	O15382	other	TYR	97.46	0.180	0
-canonical_dplus	A0AAD1KUU5	other	HIS	98.75	0.171	0
-canonical_dplus	A0AAD1KUU5	other	HIS	95.24	0.362	0
-canonical_dplus	A0AAD1KUU5	other	LEU	97.86	0.207	0
-canonical_dplus	A0AAD1KUU5	other	ARG	96.86	0.150	0
-canonical_dplus	A0AAD1KUU5	other	ARG	94.39	0.880	0
-canonical_dplus	A0A443I7W9	other	ARG	98.39	0.877	0
-canonical_dplus	A0A443I7W9	other	LEU	98.25	0.223	0
-canonical_dplus	A0A443I7W9	other	ASN	97.68	0.465	0
-canonical_dplus	A0A443I7W9	other	LEU	91.36	0.487	0
-canonical_dplus	V7BIJ9	other	TYR	96.03	0.543	0
-canonical_dplus	V7BIJ9	other	MET	97.61	2.397	1
-canonical_dplus	V7BIJ9	other	GLN	98.07	4.091	1
-canonical_dplus	V7BIJ9	other	ASP	98.26	0.504	0
-canonical_dplus	V7BIJ9	other	ARG	98.58	0.332	0
-canonical_dplus	V7BIJ9	other	ILE	96.71	0.320	0
-canonical_dplus	V7BIJ9	other	LEU	98.48	0.202	0
-canonical_dplus	V7BIJ9	other	MET	98.31	0.116	0
-canonical_dplus	V7BIJ9	other	ILE	98.72	0.192	0
-canonical_dplus	I6YG46	other	ILE	98.92	0.305	0
-canonical_dplus	I6YG46	other	ASN	98.58	0.221	0
-canonical_dplus	I6YG46	other	HIS	92.75	1.723	0
-canonical_dplus	I6YG46	other	TYR	95.96	0.468	0
-canonical_dplus	I6YG46	other	LEU	96.75	0.254	0
-canonical_dplus	I6YG46	other	TYR	95.42	0.256	0
-canonical_dplus	A0A1L3IA00	other	ARG	97.67	1.351	0
-canonical_dplus	A0A1L3IA00	other	ASP	98.87	0.085	0
-canonical_dplus	A0A1L3IA00	other	ILE	98.90	0.275	0
-canonical_dplus	A0A1L3IA00	other	MET	98.80	1.974	0
-canonical_dplus	A0A1L3IA00	other	ILE	98.82	0.182	0
-canonical_dplus	A0A1L3IA00	other	LEU	98.62	0.403	0
-canonical_dplus	A0A1L3IA00	other	TYR	98.36	0.537	0
-canonical_dplus	I6TX79	other	LYS	95.37	1.514	0
-canonical_dplus	I6TX79	other	ASP	98.68	0.249	0
-canonical_dplus	I6TX79	other	ILE	98.86	0.238	0
-canonical_dplus	I6TX79	other	ILE	97.85	0.285	0
-canonical_dplus	I6TX79	other	ILE	96.16	2.131	1
-canonical_dplus	I6TX79	other	LEU	97.92	0.143	0
-canonical_dplus	I6TX79	other	LEU	95.06	1.338	0
-canonical_dplus	I6TX79	other	ILE	96.25	0.154	0
-canonical_dplus	A0A1C3YKE0	other	ASP	98.91	0.232	0
-canonical_dplus	A0A1C3YKE0	other	PHE	98.96	0.071	0
-canonical_dplus	A0A1C3YKE0	other	TYR	98.97	0.228	0
-canonical_dplus	A0A1C3YKE0	other	PHE	98.66	0.133	0
-canonical_dplus	A0A1C3YKE0	other	TRP	98.16	0.702	0
-canonical_dplus	A0A1C3YKE0	other	TYR	91.84	0.845	0
-canonical_dplus	A0A1C3YKE0	other	TYR	98.26	0.288	0
-canonical_dplus	A0A1C3YKE0	other	HIS	95.44	1.642	0
-canonical_dplus	A0A1C3YKE0	other	ILE	97.55	0.219	0
-canonical_dplus	A0A1C3YKE0	other	LEU	98.43	0.135	0
-canonical_dplus	A0A6P5X2C9	other	MET	95.45	2.607	1
-canonical_dplus	A0A6P5X2C9	other	MET	97.08	2.170	1
-canonical_dplus	A0A6P5X2C9	other	GLU	98.07	0.218	0
-canonical_dplus	A0A6P5X2C9	other	ASP	97.76	0.390	0
-canonical_dplus	A0A6P5X2C9	other	ARG	98.31	0.229	0
-canonical_dplus	A0A6P5X2C9	other	ILE	96.88	0.045	0
-canonical_dplus	A0A6P5X2C9	other	TYR	97.26	0.577	0
-canonical_dplus	A0A6P5X2C9	other	MET	98.04	0.244	0
-canonical_dplus	A0A6P5X2C9	other	ILE	98.16	0.131	0
-canonical_dplus	P00505	other	LEU	96.23	3.398	1
-canonical_dplus	P00505	other	GLN	98.72	0.440	0
-canonical_dplus	P00505	other	TYR	98.65	0.142	0
-canonical_dplus	P00505	other	ASN	95.16	0.218	0
-canonical_dplus	P00505	other	MET	97.61	0.089	0
-canonical_dplus	P00505	other	LEU	97.94	0.132	0
-canonical_dplus	P00505	other	TYR	94.77	0.119	0
-canonical_dplus	P00505	other	GLU	98.01	0.337	0
-canonical_dplus	P00505	other	ARG	97.22	0.191	0
-canonical_dplus	Q25252	methyl	MET	95.30	2.031	1
-canonical_dplus	Q25252	methyl	TYR	98.04	0.450	0
-canonical_dplus	Q25252	methyl	ASP	98.08	0.235	0
-canonical_dplus	Q25252	methyl	TYR	98.29	0.413	0
-canonical_dplus	Q25252	methyl	PHE	98.21	0.264	0
-canonical_dplus	Q25252	methyl	ILE	95.68	4.735	1
-canonical_dplus	Q25252	methyl	ASP	94.94	0.213	0
-canonical_dplus	Q25252	methyl	LEU	98.85	0.152	0
-canonical_dplus	Q25252	methyl	ILE	98.94	0.094	0
-canonical_dplus	Q25252	methyl	ASN	98.01	1.431	0
-canonical_dplus	Q25252	methyl	ILE	98.61	0.179	0
-canonical_dplus	Q25252	methyl	TYR	98.00	0.432	0
-canonical_dplus	Q25252	methyl	ASP	98.02	0.223	0
-canonical_dplus	Q25252	methyl	TYR	98.22	0.365	0
-canonical_dplus	Q25252	methyl	PHE	98.18	0.238	0
-canonical_dplus	Q25252	methyl	ILE	95.79	4.744	1
-canonical_dplus	Q25252	methyl	ASP	95.09	0.185	0
-canonical_dplus	Q25252	methyl	LEU	98.86	0.151	0
-canonical_dplus	Q25252	methyl	ILE	98.95	0.098	0
-canonical_dplus	Q25252	methyl	ASN	98.10	1.413	0
-canonical_dplus	Q25252	methyl	ILE	98.64	0.207	0
-canonical_dplus	Q25252	methyl	GLN	97.67	0.334	0
-canonical_dplus	Q25252	methyl	ILE	94.35	0.425	0
-canonical_dplus	Q25252	methyl	LYS	91.37	1.568	0
-canonical_dplus	Q25252	methyl	LYS	87.75	0.404	0
-canonical_dplus	Q25252	methyl	ASP	88.64	0.062	0
-canonical_dplus	Q25252	methyl	GLU	82.71	2.894	1
-canonical_dplus	Q25252	methyl	TYR	91.32	0.270	0
-canonical_dplus	Q25252	methyl	LEU	98.51	0.192	0
-canonical_dplus	Q25252	methyl	ASN	98.15	0.228	0
-canonical_dplus	Q25252	methyl	ILE	98.55	1.271	0
-canonical_dplus	Q25252	methyl	ASP	96.35	0.850	0
-canonical_dplus	Q25252	methyl	GLU	95.92	1.172	0
-canonical_dplus	Q25252	methyl	LEU	97.78	0.109	0
-canonical_dplus	Q6B0K9	oxidation	GLN	86.55	2.128	1
-canonical_dplus	Q6B0K9	oxidation	LEU	88.35	0.690	0
-canonical_dplus	Q6B0K9	oxidation	LEU	91.89	0.083	0
-canonical_dplus	Q6B0K9	oxidation	HIS	84.67	1.784	0
-canonical_dplus	Q6B0K9	oxidation	GLN	91.17	2.778	1
-canonical_dplus	Q6B0K9	oxidation	ARG	83.82	4.367	1
-canonical_dplus	Q6B0K9	oxidation	LEU	90.19	0.710	0
-canonical_dplus	Q180M8	oxidation	ILE	93.28	2.201	1
-canonical_dplus	Q180M8	oxidation	LEU	97.58	0.138	0
-canonical_dplus	Q180M8	oxidation	ARG	96.34	0.642	0
-canonical_dplus	Q180M8	oxidation	GLN	97.59	0.174	0
-canonical_dplus	Q180M8	oxidation	GLN	98.65	0.152	0
-canonical_dplus	Q180M8	oxidation	TYR	98.35	0.273	0
-canonical_dplus	Q180M8	oxidation	ASP	97.49	0.565	0
-canonical_dplus	Q180M8	oxidation	GLN	95.16	2.666	1
-canonical_dplus	Q180M8	oxidation	HIS	96.77	0.490	0
-canonical_dplus	Q180M8	oxidation	LEU	90.93	3.079	1
-canonical_dplus	Q7PPB0	methyl	TYR	98.79	0.130	0
-canonical_dplus	Q7PPB0	methyl	HIS	98.90	0.264	0
-canonical_dplus	Q7PPB0	methyl	ILE	97.74	0.140	0
-canonical_dplus	Q7PPB0	methyl	ASP	93.17	0.282	0
-canonical_dplus	Q7PPB0	methyl	ASN	92.75	3.958	1
-canonical_dplus	Q7PPB0	methyl	LEU	98.55	0.245	0
-canonical_dplus	Q7PPB0	methyl	PHE	98.85	0.499	0
-canonical_dplus	Q7PPB0	methyl	GLN	98.04	0.497	0
-canonical_dplus	Q7PPB0	methyl	ARG	98.49	1.184	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.96	0.058	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.88	0.109	0
-canonical_dplus	Q7PPB0	methyl	GLU	96.92	0.224	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.36	0.108	0
-canonical_dplus	Q7PPB0	methyl	ASP	96.59	0.363	0
-canonical_dplus	Q7PPB0	methyl	HIS	97.24	1.776	0
-canonical_dplus	Q7PPB0	methyl	GLN	94.86	0.121	0
-canonical_dplus	Q7PPB0	methyl	GLU	82.77	1.458	0
-canonical_dplus	Q7PPB0	methyl	LEU	94.73	0.489	0
-canonical_dplus	Q7PPB0	methyl	PHE	85.74	0.980	0
-canonical_dplus	Q7PPB0	methyl	GLN	87.36	0.343	0
-canonical_dplus	Q7PPB0	methyl	GLU	90.40	0.681	0
-canonical_dplus	Q7PPB0	methyl	ILE	82.68	3.927	1
-canonical_dplus	Q7PPB0	methyl	GLN	82.46	2.037	1
-canonical_dplus	Q25252	methyl	ASN	95.62	0.396	0
-canonical_dplus	Q25252	methyl	ASN	96.58	0.325	0
-canonical_dplus	Q25252	methyl	LEU	94.75	0.369	0
-canonical_dplus	Q25252	methyl	ASN	94.80	0.132	0
-canonical_dplus	Q25252	methyl	GLU	95.80	3.917	1
-canonical_dplus	Q25252	methyl	ARG	98.18	0.412	0
-canonical_dplus	Q25252	methyl	LEU	98.92	0.221	0
-canonical_dplus	Q25252	methyl	TYR	98.95	0.265	0
-canonical_dplus	Q25252	methyl	ILE	98.96	0.099	0
-canonical_dplus	Q25252	methyl	HIS	98.58	0.132	0
-canonical_dplus	Q25252	methyl	MET	89.78	4.602	1
-canonical_dplus	Q25252	methyl	GLU	87.23	0.211	0
-canonical_dplus	Q25252	methyl	LEU	92.55	0.220	0
-canonical_dplus	Q25252	methyl	LYS	90.11	0.750	0
-canonical_dplus	Q25252	methyl	TRP	89.37	3.093	1
-canonical_dplus	Q25252	methyl	LYS	90.49	4.369	1
-canonical_dplus	Q25252	methyl	ILE	93.80	0.373	0
-canonical_dplus	Q25252	methyl	ILE	94.97	0.118	0
-canonical_dplus	Q25252	methyl	GLU	94.36	0.343	0
-canonical_dplus	Q25252	methyl	ASN	93.62	2.243	1
-canonical_dplus	Q25252	methyl	LYS	94.05	2.234	1
-canonical_dplus	Q25252	methyl	PHE	96.65	1.419	0
-canonical_dplus	Q25252	methyl	LEU	96.23	0.274	0
-canonical_dplus	Q25252	methyl	ASN	94.52	2.255	1
-canonical_dplus	Q25252	methyl	LEU	96.22	0.343	0
-canonical_dplus	Q25252	methyl	PHE	93.51	1.255	0
-canonical_dplus	Q25252	methyl	PHE	93.75	0.396	0
-canonical_dplus	Q25252	methyl	ILE	89.47	0.342	0
-canonical_dplus	Q25252	methyl	LEU	93.64	0.534	0
-canonical_dplus	Q25252	methyl	MET	89.73	1.750	0
-canonical_dplus	Q25252	methyl	MET	92.22	5.687	1
-canonical_dplus	Q25252	methyl	LEU	93.16	0.353	0
-canonical_dplus	Q25252	methyl	LYS	94.61	3.276	1
-canonical_dplus	Q25252	methyl	GLU	93.23	1.142	0
-canonical_dplus	Q25252	methyl	GLU	92.84	0.446	0
-canonical_dplus	Q25252	methyl	LEU	97.37	0.537	0
-canonical_dplus	Q25252	methyl	GLU	94.28	0.726	0
-canonical_dplus	Q25252	methyl	MET	95.16	0.125	0
-canonical_dplus	Q25252	methyl	ILE	95.89	0.179	0
-canonical_dplus	Q25252	methyl	LYS	91.55	2.674	1
-canonical_dplus	Q25252	methyl	HIS	94.96	0.330	0
-canonical_dplus	Q25252	methyl	LEU	97.61	0.501	0
-canonical_dplus	Q25252	methyl	GLU	94.85	0.854	0
-canonical_dplus	Q25252	methyl	MET	95.68	0.165	0
-canonical_dplus	Q25252	methyl	ILE	95.76	0.160	0
-canonical_dplus	Q25252	methyl	LYS	91.35	2.569	1
-canonical_dplus	Q25252	methyl	HIS	95.28	0.445	0
-canonical_dplus	Q25252	methyl	GLU	86.08	3.226	1
-canonical_dplus	Q25252	methyl	GLU	96.47	2.641	1
-canonical_dplus	Q25252	methyl	GLU	97.46	0.268	0
-canonical_dplus	Q25252	methyl	TYR	98.32	0.262	0
-canonical_dplus	Q25252	methyl	LYS	98.52	0.253	0
-canonical_dplus	Q25252	methyl	ARG	97.63	1.267	0
-canonical_dplus	Q25252	methyl	LEU	98.04	0.585	0
-canonical_dplus	Q25252	methyl	GLU	97.03	0.235	0
-canonical_dplus	Q25252	methyl	TYR	98.20	0.323	0
-canonical_dplus	Q25252	methyl	LYS	98.44	0.247	0
-canonical_dplus	Q25252	methyl	ARG	97.32	1.283	0
-canonical_dplus	Q25252	methyl	LEU	97.82	0.558	0
-canonical_dplus	Q25252	methyl	TYR	96.84	0.391	0
-canonical_dplus	Q25252	methyl	ASP	93.76	0.631	0
-canonical_dplus	Q25252	methyl	ASP	95.95	0.370	0
-canonical_dplus	Q25252	methyl	ILE	85.44	0.145	0
-canonical_dplus	Q25252	methyl	MET	83.72	2.526	1
-canonical_dplus	Q25252	methyl	ARG	86.37	0.636	0
-canonical_dplus	Q25252	methyl	ARG	80.38	2.546	1
-canonical_dplus	Q25252	methyl	HIS	96.90	0.273	0
-canonical_dplus	Q25252	methyl	ASP	97.08	0.161	0
-canonical_dplus	Q25252	methyl	GLU	98.36	0.401	0
-canonical_dplus	Q25252	methyl	LEU	98.26	0.064	0
-canonical_dplus	Q25252	methyl	MET	96.77	0.285	0
-canonical_dplus	Q25252	methyl	LYS	95.41	2.638	1
-canonical_dplus	Q25252	methyl	GLU	96.99	0.123	0
-canonical_dplus	Q25252	methyl	ARG	97.23	1.020	0
-canonical_dplus	Q25252	methyl	GLU	98.13	0.255	0
-canonical_dplus	Q25252	methyl	TYR	98.15	0.813	0
-canonical_dplus	Q25252	methyl	ILE	98.28	0.158	0
-canonical_dplus	Q25252	methyl	GLU	97.38	3.104	1
-canonical_dplus	Q25252	methyl	ARG	97.87	2.728	1
-canonical_dplus	Q25252	methyl	MET	98.40	0.779	0
-canonical_dplus	Q25252	methyl	ILE	98.82	0.055	0
-canonical_dplus	Q25252	methyl	MET	96.50	0.195	0
-canonical_dplus	Q25252	methyl	ILE	97.32	0.068	0
-canonical_dplus	Q25252	methyl	ASP	95.85	0.379	0
-canonical_dplus	Q25252	methyl	GLU	92.00	0.449	0
-canonical_dplus	Q25252	methyl	MET	90.32	0.617	0
-canonical_dplus	Q25252	methyl	ASP	86.34	0.317	0
-canonical_dplus	Q25252	methyl	ILE	92.37	0.121	0
-canonical_dplus	Q25252	methyl	GLN	90.79	0.645	0
-canonical_dplus	Q25252	methyl	TRP	94.51	0.318	0
-canonical_dplus	Q25252	methyl	GLU	92.94	0.148	0
-canonical_dplus	Q25252	methyl	MET	92.34	1.570	0
-canonical_dplus	Q25252	methyl	PHE	93.79	0.111	0
-canonical_dplus	Q25252	methyl	ASP	95.97	0.370	0
-canonical_dplus	Q25252	methyl	GLU	93.23	0.284	0
-canonical_dplus	Q25252	methyl	MET	90.87	0.754	0
-canonical_dplus	Q25252	methyl	ASP	87.25	0.472	0
-canonical_dplus	Q25252	methyl	ILE	92.71	0.049	0
-canonical_dplus	Q25252	methyl	GLN	91.43	2.989	1
-canonical_dplus	Q25252	methyl	TRP	95.10	0.322	0
-canonical_dplus	Q25252	methyl	GLU	93.29	0.072	0
-canonical_dplus	Q25252	methyl	MET	92.79	1.516	0
-canonical_dplus	Q25252	methyl	PHE	93.94	0.173	0
-canonical_dplus	Q25252	methyl	GLU	89.49	0.206	0
-canonical_dplus	Q25252	methyl	GLN	91.53	2.988	1
-canonical_dplus	Q25252	methyl	TRP	95.23	0.504	0
-canonical_dplus	Q25252	methyl	GLU	93.45	0.059	0
-canonical_dplus	Q25252	methyl	MET	93.08	1.727	0
-canonical_dplus	Q25252	methyl	PHE	94.27	0.166	0
-canonical_dplus	Q25252	methyl	GLU	89.81	0.193	0
-canonical_dplus	Q25252	methyl	HIS	88.14	0.111	0
-canonical_dplus	Q25252	methyl	ARG	85.14	1.019	0
-canonical_dplus	Q25252	methyl	ASP	83.67	0.261	0
-canonical_dplus	Q25252	methyl	LEU	83.81	0.162	0
-canonical_dplus	Q25252	methyl	PHE	85.48	0.682	0
-canonical_dplus	Q25252	methyl	GLU	96.07	0.926	0
-canonical_dplus	Q25252	methyl	LEU	98.13	0.108	0
-canonical_dplus	Q25252	methyl	ARG	98.57	0.266	0
-canonical_dplus	Q25252	methyl	PHE	98.62	0.102	0
-canonical_dplus	Q25252	methyl	GLN	98.16	0.563	0
-canonical_dplus	Q25252	methyl	ARG	97.30	4.856	1
-canonical_dplus	Q25252	methyl	TRP	97.73	0.335	0
-canonical_dplus	Q25252	methyl	LEU	86.62	0.942	0
-canonical_dplus	Q25252	methyl	MET	89.26	4.878	1
-canonical_dplus	Q25252	methyl	GLU	86.99	0.333	0
-canonical_dplus	Q25252	methyl	LEU	92.07	0.354	0
-canonical_dplus	Q25252	methyl	LYS	90.52	1.363	0
-canonical_dplus	Q25252	methyl	TRP	89.64	3.179	1
-canonical_dplus	Q25252	methyl	LYS	89.99	3.281	1
-canonical_dplus	Q25252	methyl	ILE	93.78	0.454	0
-canonical_dplus	Q25252	methyl	ILE	94.86	0.366	0
-canonical_dplus	Q25252	methyl	GLN	84.12	0.782	0
-canonical_dplus	Q25252	methyl	HIS	84.12	0.429	0
-canonical_dplus	Q25252	methyl	ARG	95.34	0.303	0
-canonical_dplus	Q25252	methyl	PHE	97.37	0.334	0
-canonical_dplus	Q25252	methyl	LEU	98.42	0.146	0
-canonical_dplus	Q25252	methyl	LEU	98.01	0.202	0
-canonical_dplus	Q25252	methyl	TYR	98.40	0.239	0
-canonical_dplus	Q25252	methyl	LYS	97.03	0.759	0
-canonical_dplus	Q25252	methyl	GLU	94.08	4.803	1
-canonical_dplus	Q25252	methyl	ASP	93.30	0.213	0
-canonical_dplus	Q25252	methyl	LEU	92.44	0.142	0
-canonical_dplus	Q25252	methyl	LEU	85.35	0.195	0
-canonical_dplus	Q25252	methyl	GLU	83.64	4.663	1
-canonical_dplus	Q25252	methyl	GLU	89.08	0.482	0
-canonical_dplus	Q25252	methyl	ARG	83.32	3.755	1
-canonical_dplus	Q25252	methyl	ASN	75.98	2.245	1
-canonical_dplus	Q25252	methyl	PHE	84.31	0.509	0
-canonical_dplus	Q25252	methyl	PHE	96.67	0.217	0
-canonical_dplus	Q25252	methyl	LYS	96.69	3.899	1
-canonical_dplus	Q25252	methyl	HIS	94.48	0.252	0
-canonical_dplus	Q25252	methyl	ARG	93.39	3.635	1
-canonical_dplus	Q25252	methyl	GLU	95.44	3.514	1
-canonical_dplus	Q25252	methyl	MET	97.94	0.386	0
-canonical_dplus	Q25252	methyl	TRP	97.49	0.219	0
-canonical_dplus	Q25252	methyl	ASN	96.26	0.082	0
-canonical_dplus	Q25252	methyl	ILE	98.30	0.151	0
-canonical_dplus	Q25252	methyl	TYR	98.58	0.497	0
-canonical_dplus	Q25252	methyl	PHE	98.54	0.188	0
-canonical_dplus	Q25252	methyl	PHE	98.48	0.062	0
-canonical_dplus	Q25252	methyl	TRP	97.13	0.381	0
-canonical_dplus	Q25252	methyl	ASN	94.44	0.078	0
-canonical_dplus	Q25252	methyl	GLN	90.70	1.431	0
-canonical_dplus	Q25252	methyl	LEU	88.45	0.299	0
-canonical_dplus	Q25252	methyl	ARG	94.41	2.987	1
-canonical_dplus	Q25252	methyl	MET	96.38	0.496	0
-canonical_dplus	Q25252	methyl	LYS	96.13	3.088	1
-canonical_dplus	Q25252	methyl	GLU	97.38	2.432	1
-canonical_dplus	Q25252	methyl	ARG	97.85	0.612	0
-canonical_dplus	Q25252	methyl	GLU	98.36	0.221	0
-canonical_dplus	Q25252	methyl	GLN	92.17	2.758	1
-canonical_dplus	Q25252	methyl	ASP	96.78	0.235	0
-canonical_dplus	Q25252	methyl	LEU	97.79	2.235	1
-canonical_dplus	Q25252	methyl	HIS	93.74	0.366	0
-canonical_dplus	Q25252	methyl	ARG	93.28	3.920	1
-canonical_dplus	Q25252	methyl	GLU	95.07	3.335	1
-canonical_dplus	Q25252	methyl	MET	97.51	0.363	0
-canonical_dplus	Q25252	methyl	MET	96.51	2.460	1
-canonical_dplus	Q25252	methyl	TYR	98.47	0.415	0
-canonical_dplus	Q25252	methyl	ASP	98.52	0.177	0
-canonical_dplus	Q25252	methyl	TYR	98.68	0.418	0
-canonical_dplus	Q25252	methyl	PHE	98.61	0.223	0
-canonical_dplus	Q25252	methyl	ILE	96.47	4.716	1
-canonical_dplus	Q25252	methyl	LYS	95.37	2.633	1
-canonical_dplus	Q25252	methyl	ASP	96.09	0.119	0
-canonical_dplus	Q25252	methyl	LEU	98.94	0.126	0
-canonical_dplus	Q25252	methyl	ILE	98.98	0.128	0
-canonical_dplus	Q25252	methyl	ASN	98.49	1.388	0
-canonical_dplus	Q25252	methyl	ILE	98.79	0.161	0
-canonical_dplus	Q25252	methyl	LEU	98.67	0.105	0
-canonical_dplus	Q25252	methyl	LEU	98.41	0.120	0
-canonical_dplus	Q25252	methyl	TYR	98.64	0.337	0
-canonical_dplus	Q25252	methyl	GLU	95.32	2.497	1
-canonical_dplus	Q25252	methyl	ASP	94.39	0.245	0
-canonical_dplus	Q25252	methyl	ASN	95.28	0.534	0
-canonical_dplus	Q25252	methyl	ASP	97.40	0.090	0
-canonical_dplus	Q25252	methyl	LYS	97.85	0.388	0
-canonical_dplus	Q25252	methyl	ASP	98.50	0.081	0
-canonical_dplus	Q25252	methyl	GLU	96.31	3.788	1
-canonical_dplus	Q25252	methyl	GLU	96.86	0.101	0
-canonical_dplus	Q25252	methyl	TYR	98.26	0.333	0
-canonical_dplus	Q25252	methyl	ARG	97.39	1.237	0
-canonical_dplus	Q25252	methyl	LEU	98.25	0.706	0
-canonical_dplus	Q25252	methyl	TYR	97.26	0.742	0
-canonical_dplus	Q25252	methyl	LEU	98.64	0.151	0
-canonical_dplus	Q25252	methyl	GLU	98.20	0.569	0
-canonical_dplus	Q25252	methyl	PHE	98.73	0.174	0
-canonical_dplus	Q25252	methyl	LEU	98.81	0.097	0
-canonical_dplus	Q25252	methyl	MET	98.14	0.409	0
-canonical_dplus	Q25252	methyl	LYS	97.47	0.680	0
-canonical_dplus	Q25252	methyl	GLN	95.74	3.026	1
-canonical_dplus	Q25252	methyl	ASP	96.50	0.190	0
-canonical_dplus	Q25252	methyl	LEU	98.16	0.319	0
-canonical_dplus	Q25252	methyl	ILE	95.72	0.226	0
-canonical_dplus	Q25252	methyl	LYS	94.19	1.129	0
-canonical_dplus	Q25252	methyl	LEU	96.97	0.155	0
-canonical_dplus	Q25252	methyl	GLU	91.86	3.082	1
-canonical_dplus	Q25252	methyl	GLN	98.98	0.279	0
-canonical_dplus	Q25252	methyl	MET	98.89	0.420	0
-canonical_dplus	Q25252	methyl	LEU	98.98	0.161	0
-canonical_dplus	Q25252	methyl	ARG	98.74	0.243	0
-canonical_dplus	Q25252	methyl	TRP	98.93	0.160	0
-canonical_dplus	Q25252	methyl	ILE	98.98	0.132	0
-canonical_dplus	Q25252	methyl	ASN	98.58	0.490	0
-canonical_dplus	Q25252	methyl	ASN	98.84	0.123	0
-canonical_dplus	Q25252	methyl	ASN	97.60	0.402	0
-canonical_dplus	Q25252	methyl	PHE	98.89	0.180	0
-canonical_dplus	Q25252	methyl	ILE	95.58	0.358	0
-canonical_dplus	Q25252	methyl	LYS	92.82	2.521	1
-canonical_dplus	Q25252	methyl	LYS	90.42	0.293	0
-canonical_dplus	Q25252	methyl	ASP	90.55	0.112	0
-canonical_dplus	Q25252	methyl	GLU	83.96	2.632	1
-canonical_dplus	Q25252	methyl	TYR	95.13	0.222	0
-canonical_dplus	Q25252	methyl	LEU	98.55	0.170	0
-canonical_dplus	Q25252	methyl	ASN	98.18	0.169	0
-canonical_dplus	Q25252	methyl	ILE	98.57	0.680	0
-canonical_dplus	Q25252	methyl	ASP	96.64	0.805	0
-canonical_dplus	Q25252	methyl	GLU	95.78	1.328	0
-canonical_dplus	Q25252	methyl	LEU	97.85	0.144	0
-canonical_dplus	Q55410	methyl	GLN	98.76	0.126	0
-canonical_dplus	Q55410	methyl	LEU	98.55	0.170	0
-canonical_dplus	Q55410	methyl	ARG	98.40	1.887	0
-canonical_dplus	Q55410	methyl	ASP	98.54	0.267	0
-canonical_dplus	Q55410	methyl	ILE	98.92	0.060	0
-canonical_dplus	Q55410	methyl	PHE	98.84	0.049	0
-canonical_dplus	Q55410	methyl	ILE	98.73	0.104	0
-canonical_dplus	Q55410	methyl	ASN	98.65	0.328	0
-canonical_dplus	Q55410	methyl	TRP	98.72	0.082	0
-canonical_dplus	Q55410	methyl	GLU	98.67	0.391	0
-canonical_dplus	Q55410	methyl	ARG	88.94	1.756	0
-canonical_dplus	Q55410	methyl	ARG	85.00	0.761	0
-canonical_dplus	Q55410	methyl	GLN	89.77	3.477	1
-canonical_dplus	Q55410	methyl	LEU	90.89	0.124	0
-canonical_dplus	Q55410	methyl	PHE	95.87	0.326	0
-canonical_dplus	Q55410	methyl	TYR	98.16	0.297	0
-canonical_dplus	Q55410	methyl	PHE	98.08	0.123	0
-canonical_dplus	Q55410	methyl	TYR	98.52	0.166	0
-canonical_dplus	Q55410	methyl	GLN	97.37	0.222	0
-canonical_dplus	Q55410	methyl	GLU	97.38	0.192	0
-canonical_dplus	Q55410	methyl	MET	91.50	0.140	0
-canonical_dplus	Q55410	methyl	ASN	86.33	0.060	0
-canonical_dplus	Q55410	methyl	ILE	92.62	0.175	0
-canonical_dplus	Q55410	methyl	ASN	96.76	0.304	0
-canonical_dplus	Q55410	methyl	GLU	94.41	1.295	0
-canonical_dplus	Q55410	methyl	LEU	98.09	0.190	0
-canonical_dplus	Q55410	methyl	GLN	96.74	0.718	0
-canonical_dplus	Q55410	methyl	PHE	98.34	0.189	0
-canonical_dplus	Q55410	methyl	GLN	97.89	1.768	0
-canonical_dplus	Q55410	methyl	GLN	96.62	0.186	0
-canonical_dplus	Q55410	methyl	PHE	98.04	0.132	0
-canonical_dplus	Q55410	methyl	GLN	97.87	2.399	1
-canonical_dplus	Q55410	methyl	ASP	95.32	0.594	0
-canonical_dplus	Q55410	methyl	GLN	90.23	0.487	0
-canonical_dplus	Q55410	methyl	ASP	88.17	3.079	1
-canonical_dplus	Q55410	methyl	ASN	97.29	0.474	0
-canonical_dplus	Q55410	methyl	LEU	98.15	0.124	0
-canonical_dplus	Q55410	methyl	ILE	94.70	0.136	0
-canonical_dplus	Q55410	methyl	LEU	96.09	0.245	0
-canonical_dplus	Q55410	methyl	ASN	97.47	0.483	0
-canonical_dplus	Q55410	methyl	LEU	98.32	0.060	0
-canonical_dplus	Q55410	methyl	ILE	95.02	2.220	1
-canonical_dplus	Q55410	methyl	LEU	96.43	0.281	0
-canonical_dplus	Q55410	methyl	ASP	98.39	0.187	0
-canonical_dplus	Q55410	methyl	LEU	98.64	0.288	0
-canonical_dplus	Q55410	methyl	ARG	85.62	0.340	0
-canonical_dplus	A0A913ZKG6	methyl	LYS	96.67	0.156	0
-canonical_dplus	A0A913ZKG6	methyl	LEU	95.94	1.380	0
-canonical_dplus	A0A913ZKG6	methyl	LYS	93.24	3.337	1
-canonical_dplus	A0A913ZKG6	methyl	GLU	95.59	2.150	1
-canonical_dplus	A0A913ZKG6	methyl	PHE	93.92	0.444	0
-canonical_dplus	A0A913ZKG6	methyl	LYS	92.57	0.447	0
-canonical_dplus	A0A913ZKG6	methyl	TYR	96.30	0.121	0
-canonical_dplus	A0A913ZKG6	methyl	PHE	92.91	0.450	0
-canonical_dplus	A0A913ZKG6	methyl	GLU	82.38	2.389	1
-canonical_dplus	Q55199	methyl	ILE	98.76	0.066	0
-canonical_dplus	Q55199	methyl	MET	98.37	0.383	0
-canonical_dplus	Q55199	methyl	LEU	98.05	0.104	0
-canonical_dplus	Q55199	methyl	ASN	96.90	0.194	0
-canonical_dplus	Q55199	methyl	ILE	98.40	0.063	0
-canonical_dplus	Q55199	methyl	TRP	98.63	0.399	0
-canonical_dplus	Q55199	methyl	ASN	97.62	0.255	0
-canonical_dplus	Q55199	methyl	ASP	98.31	0.417	0
-canonical_dplus	Q55199	methyl	LEU	98.51	0.104	0
-canonical_dplus	Q55199	methyl	ASN	96.87	0.133	0
-canonical_dplus	Q55199	methyl	ILE	98.41	0.090	0
-canonical_dplus	Q55199	methyl	TRP	98.62	0.318	0
-canonical_dplus	Q55199	methyl	ASN	97.64	0.290	0
-canonical_dplus	Q55199	methyl	ASP	98.29	0.444	0
-canonical_dplus	Q55199	methyl	LEU	98.47	0.116	0
-canonical_dplus	Q55199	methyl	ASP	96.89	0.132	0
-canonical_dplus	Q55199	methyl	ASN	98.66	0.280	0
-canonical_dplus	Q55199	methyl	ASP	93.64	3.358	1
-canonical_dplus	Q55199	methyl	LEU	97.71	0.324	0
-canonical_dplus	Q55199	methyl	LYS	93.39	2.004	1
-canonical_dplus	Q55199	methyl	LYS	96.33	1.521	0
-canonical_dplus	Q55199	methyl	PHE	97.78	0.380	0
-canonical_dplus	Q55199	methyl	ILE	96.06	0.105	0
-canonical_dplus	Q55199	methyl	ASN	90.58	0.515	0
-canonical_dplus	Q55199	methyl	GLU	91.12	0.459	0
-canonical_dplus	Q55199	methyl	GLU	94.60	1.123	0
-canonical_dplus	Q55199	methyl	GLN	97.56	0.389	0
-canonical_dplus	Q55199	methyl	PHE	97.14	0.389	0
-canonical_dplus	Q55199	methyl	MET	94.49	1.910	0
-canonical_dplus	Q55199	methyl	ASP	98.73	0.177	0
-canonical_dplus	Q55199	methyl	PHE	98.80	0.277	0
-canonical_dplus	Q55199	methyl	ASP	87.32	0.621	0
-canonical_dplus	Q55199	methyl	LYS	91.32	2.183	1
-canonical_dplus	Q55199	methyl	GLU	95.45	0.966	0
-canonical_dplus	Q55199	methyl	TRP	96.43	0.289	0
-canonical_dplus	Q55199	methyl	PHE	96.98	0.388	0
-canonical_dplus	Q55199	methyl	ILE	95.56	0.264	0
-canonical_dplus	Q55199	methyl	LYS	94.97	1.648	0
-canonical_dplus	Q55199	methyl	GLU	95.32	3.546	1
-canonical_dplus	Q55199	methyl	TRP	95.78	0.370	0
-canonical_dplus	Q55199	methyl	PHE	96.13	0.377	0
-canonical_dplus	Q55199	methyl	ILE	94.41	2.624	1
-canonical_dplus	Q55199	methyl	LYS	94.09	1.154	0
-canonical_dplus	Q55199	methyl	ASN	91.02	0.454	0
-canonical_dplus	Q55199	methyl	GLU	91.22	0.555	0
-canonical_dplus	Q55199	methyl	MET	91.46	0.345	0
-canonical_dplus	Q55199	methyl	ASP	86.47	0.174	0
-canonical_dplus	Q55199	methyl	ASP	89.79	0.079	0
-canonical_dplus	Q55199	methyl	GLU	91.72	0.423	0
-canonical_dplus	Q55199	methyl	GLU	91.27	0.362	0
-canonical_dplus	Q55199	methyl	ILE	93.09	0.142	0
-canonical_dplus	Q55199	methyl	ASN	90.44	3.070	1
-canonical_dplus	Q55199	methyl	GLU	91.54	0.652	0
-canonical_dplus	Q55199	methyl	MET	91.95	1.652	0
-canonical_dplus	Q55199	methyl	LEU	97.37	0.186	0
-canonical_dplus	Q55200	methyl	LYS	95.84	2.532	1
-canonical_dplus	Q55200	methyl	LEU	98.74	0.034	0
-canonical_dplus	Q55200	methyl	GLU	97.72	3.061	1
-canonical_dplus	Q55200	methyl	GLU	98.76	4.115	1
-canonical_dplus	Q55200	methyl	LEU	98.61	0.350	0
-canonical_dplus	Q55200	methyl	ARG	97.71	3.696	1
-canonical_dplus	Q55200	methyl	ILE	98.81	0.186	0
-canonical_dplus	Q55200	methyl	TRP	98.56	0.189	0
-canonical_dplus	Q55200	methyl	GLU	97.67	0.385	0
-canonical_dplus	Q55200	methyl	GLU	97.01	0.540	0
-canonical_dplus	Q55200	methyl	ARG	97.72	0.313	0
-canonical_dplus	Q55200	methyl	LEU	93.14	0.261	0
-canonical_dplus	Q55200	methyl	ASP	94.64	0.158	0
-canonical_dplus	Q55200	methyl	LEU	96.75	0.100	0
-canonical_dplus	Q55200	methyl	GLU	92.76	2.465	1
-canonical_dplus	Q55200	methyl	ASP	96.16	0.206	0
-canonical_dplus	Q55200	methyl	ASP	95.29	0.725	0
-canonical_dplus	Q55200	methyl	GLU	95.95	0.917	0
-canonical_dplus	Q55200	methyl	ILE	97.55	2.123	1
-canonical_dplus	Q55200	methyl	LEU	98.05	0.048	0
-canonical_dplus	Q55200	methyl	TYR	97.68	0.183	0
-canonical_dplus	Q55200	methyl	GLU	94.16	2.397	1
-canonical_dplus	Q55200	methyl	ARG	92.80	0.311	0
-canonical_dplus	Q55200	methyl	ILE	89.79	0.294	0
-canonical_dplus	Q55200	methyl	ASP	94.41	0.304	0
-canonical_dplus	Q55200	methyl	LEU	97.27	0.175	0
-canonical_dplus	Q55200	methyl	ILE	98.00	0.274	0
-canonical_dplus	Q55200	methyl	ASP	98.47	0.186	0
-canonical_dplus	Q55200	methyl	ASN	94.17	0.143	0
-canonical_dplus	Q55200	methyl	ARG	88.43	1.656	0
-canonical_dplus	Q55200	methyl	LEU	98.23	0.125	0
-canonical_dplus	Q55200	methyl	PHE	97.82	0.262	0
-canonical_dplus	Q55200	methyl	ILE	98.83	0.052	0
-canonical_dplus	Q55200	methyl	TYR	98.65	0.109	0
-canonical_dplus	Q55200	methyl	ASN	97.47	0.260	0
-canonical_dplus	Q55200	methyl	GLN	89.97	3.538	1
-canonical_dplus	Q55200	methyl	ASP	86.76	0.259	0
-canonical_dplus	Q55200	methyl	ASN	89.11	0.352	0
-canonical_dplus	Q55200	methyl	LEU	95.47	0.095	0
-canonical_dplus	Q55200	methyl	ARG	94.12	1.265	0
-canonical_dplus	Q55200	methyl	LEU	88.88	0.197	0
-canonical_dplus	Q55200	methyl	ILE	90.81	0.112	0
-canonical_dplus	Q55200	methyl	GLU	91.36	0.252	0
-canonical_dplus	Q55200	methyl	LEU	92.86	0.157	0
-canonical_dplus	Q55200	methyl	LEU	89.80	0.316	0
-canonical_dplus	Q55200	methyl	LYS	89.59	3.075	1
-canonical_dplus	Q55200	methyl	GLN	87.34	0.696	0
-canonical_dplus	Q55200	methyl	ASP	98.52	0.082	0
-canonical_dplus	Q55200	methyl	ARG	94.95	0.351	0
-canonical_dplus	Q55200	methyl	ILE	97.35	0.091	0
-canonical_dplus	Q55200	methyl	ASN	93.28	0.119	0
-canonical_dplus	Q55200	methyl	GLN	94.30	4.962	1
-canonical_dplus	Q55200	methyl	GLU	97.39	0.857	0
-canonical_dplus	Q55200	methyl	MET	96.76	0.327	0
-canonical_dplus	Q55200	methyl	LYS	97.49	0.835	0
-canonical_dplus	Q55200	methyl	LEU	98.36	0.741	0
-canonical_dplus	Q55200	methyl	ASN	96.90	2.904	1
-canonical_dplus	Q55200	methyl	ASP	98.17	0.172	0
-canonical_dplus	Q55200	methyl	ILE	98.09	0.100	0
-canonical_dplus	Q55200	methyl	ASN	97.45	0.318	0
-canonical_dplus	Q55200	methyl	ASN	88.31	2.993	1
-canonical_dplus	Q55200	methyl	ASP	92.66	0.478	0
-canonical_dplus	Q55200	methyl	TRP	97.16	3.623	1
-canonical_dplus	Q55200	methyl	LEU	97.20	0.581	0
-canonical_dplus	Q55200	methyl	LYS	96.25	2.454	1
-canonical_dplus	Q55200	methyl	LEU	98.77	0.026	0
-canonical_dplus	Q55200	methyl	ASN	97.01	2.689	1
-canonical_dplus	Q55200	methyl	TYR	97.45	0.435	0
-canonical_dplus	Q55200	methyl	ILE	97.42	0.043	0
-canonical_dplus	Q55200	methyl	LEU	96.60	0.384	0
-canonical_dplus	Q55200	methyl	GLU	93.53	3.190	1
-canonical_dplus	Q55200	methyl	GLU	92.99	3.697	1
-canonical_dplus	Q55200	methyl	GLU	92.50	3.098	1
-canonical_dplus	Q55200	methyl	TYR	96.14	0.141	0
-canonical_dplus	Q55200	methyl	ASN	92.72	0.144	0
-canonical_dplus	Q55200	methyl	LEU	90.95	0.134	0
-canonical_dplus	Q55200	methyl	ILE	91.76	0.030	0
-canonical_dplus	Q55200	methyl	PHE	94.71	0.502	0
-canonical_dplus	Q55200	methyl	ASN	90.93	2.236	1
-canonical_dplus	Q55200	methyl	LYS	89.64	1.664	0
-canonical_dplus	Q55200	methyl	GLU	87.28	0.261	0
-canonical_dplus	Q7PPB0	methyl	GLU	96.78	0.357	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.38	0.272	0
-canonical_dplus	Q7PPB0	methyl	ASP	96.27	0.170	0
-canonical_dplus	Q7PPB0	methyl	HIS	96.78	0.090	0
-canonical_dplus	Q7PPB0	methyl	GLN	94.24	0.388	0
-canonical_dplus	Q7PPB0	methyl	GLU	82.45	3.416	1
-canonical_dplus	Q7PPB0	methyl	LEU	93.63	0.334	0
-canonical_dplus	Q7PPB0	methyl	PHE	83.52	1.229	0
-canonical_dplus	Q7PPB0	methyl	GLN	86.92	1.356	0
-canonical_dplus	Q7PPB0	methyl	GLU	89.29	0.768	0
-canonical_dplus	Q7PPB0	methyl	ILE	82.80	0.360	0
-canonical_dplus	Q7PPB0	methyl	GLN	82.59	1.296	0
-canonical_dplus	Q7PPB0	methyl	PHE	98.30	0.746	0
-canonical_dplus	Q7PPB0	methyl	HIS	97.64	0.130	0
-canonical_dplus	Q7PPB0	methyl	PHE	95.83	0.350	0
-canonical_dplus	Q7PPB0	methyl	ASP	94.26	0.158	0
-canonical_dplus	Q7PPB0	methyl	ARG	86.23	7.510	1
-canonical_dplus	Q7PPB0	methyl	ARG	85.66	3.130	1
-canonical_dplus	Q7PPB0	methyl	ASN	91.38	0.175	0
-canonical_dplus	Q7PPB0	methyl	ILE	97.43	0.081	0
-canonical_dplus	Q7PPB0	methyl	GLU	96.52	0.429	0
-canonical_dplus	Q7PPB0	methyl	ASP	97.11	0.626	0
-canonical_dplus	Q7PPB0	methyl	LEU	98.86	0.348	0
-canonical_dplus	Q7PPB0	methyl	TYR	98.84	0.254	0
-canonical_dplus	Q7PPB0	methyl	HIS	98.92	0.435	0
-canonical_dplus	Q7PPB0	methyl	ILE	97.85	0.054	0
-canonical_dplus	Q7PPB0	methyl	ASP	94.69	0.651	0
-canonical_dplus	Q7PPB0	methyl	ASN	94.44	0.274	0
-canonical_dplus	Q7PPB0	methyl	LEU	98.59	0.233	0
-canonical_dplus	Q7PPB0	methyl	PHE	98.87	0.393	0
-canonical_dplus	Q7PPB0	methyl	GLN	98.13	0.403	0
-canonical_dplus	Q7PPB0	methyl	ARG	98.58	1.755	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.97	0.342	0
-canonical_dplus	Q7PPB0	methyl	ILE	98.90	0.129	0
-canonical_dplus	Q7PPB0	methyl	GLU	94.86	5.085	1
-canonical_dplus	Q7PPB0	methyl	LEU	97.38	0.201	0
-canonical_dplus	Q7PPB0	methyl	ARG	98.33	0.355	0
-canonical_dplus	Q7PPB0	methyl	PHE	98.36	0.157	0
-canonical_dplus	Q7PPB0	methyl	ASP	96.76	0.255	0
-canonical_dplus	Q7PPB0	methyl	GLU	96.25	0.363	0
-canonical_dplus	Q7PPB0	methyl	ASN	98.15	0.860	0
-canonical_dplus	Q7PPB0	methyl	TRP	98.22	0.281	0
-canonical_dplus	Q7PPB0	methyl	LEU	93.97	0.767	0
-canonical_dplus	Q7PPB0	methyl	TRP	95.39	0.780	0
-canonical_dplus	Q7PPB0	methyl	TYR	93.40	0.099	0
-canonical_dplus	Q7PPB0	methyl	ASN	93.68	0.797	0
-canonical_dplus	Q7PPB0	methyl	LEU	98.29	1.012	0
-canonical_dplus	Q25252	methyl	LEU	86.50	0.399	0
-canonical_dplus	Q25252	methyl	MET	87.83	3.346	1
-canonical_dplus	Q25252	methyl	GLU	84.58	0.402	0
-canonical_dplus	Q25252	methyl	LEU	91.24	0.205	0
-canonical_dplus	Q25252	methyl	LYS	88.52	0.753	0
-canonical_dplus	Q25252	methyl	TRP	87.79	3.084	1
-canonical_dplus	Q25252	methyl	LYS	89.31	3.911	1
-canonical_dplus	Q25252	methyl	ILE	93.07	0.343	0
-canonical_dplus	Q25252	methyl	ILE	94.35	0.148	0
-canonical_dplus	Q25252	methyl	GLN	98.97	0.236	0
-canonical_dplus	Q25252	methyl	MET	98.88	0.208	0
-canonical_dplus	Q25252	methyl	LEU	98.97	0.156	0
-canonical_dplus	Q25252	methyl	ARG	98.69	0.269	0
-canonical_dplus	Q25252	methyl	TRP	98.89	0.188	0
-canonical_dplus	Q25252	methyl	ILE	98.96	0.195	0
-canonical_dplus	Q25252	methyl	ASN	98.51	0.197	0
-canonical_dplus	Q25252	methyl	ASN	98.75	0.088	0
-canonical_dplus	Q25252	methyl	ASN	97.17	0.403	0
-canonical_dplus	Q25252	methyl	PHE	98.86	0.078	0
-canonical_dplus	Q25252	methyl	LEU	94.77	0.136	0
-canonical_dplus	Q25252	methyl	LEU	89.73	2.118	1
-canonical_dplus	Q25252	methyl	GLU	86.68	3.019	1
-canonical_dplus	Q25252	methyl	GLU	91.64	0.507	0
-canonical_dplus	Q25252	methyl	ARG	87.83	1.410	0
-canonical_dplus	Q25252	methyl	ASN	81.09	0.034	0
-canonical_dplus	Q25252	methyl	MET	89.10	2.413	1
-canonical_dplus	Q25252	methyl	PHE	90.29	4.422	1
-canonical_dplus	Q25252	methyl	PHE	97.37	0.236	0
-canonical_dplus	Q25252	methyl	LYS	96.05	3.896	1
-canonical_dplus	Q25252	methyl	HIS	94.22	0.323	0
-canonical_dplus	Q25252	methyl	ARG	92.95	0.810	0
-canonical_dplus	Q25252	methyl	GLU	95.01	0.804	0
-canonical_dplus	Q25252	methyl	MET	97.55	0.330	0
-canonical_dplus	Q25252	methyl	TRP	96.65	0.315	0
-canonical_dplus	Q25252	methyl	ASN	94.24	0.467	0
-canonical_dplus	Q25252	methyl	ILE	97.52	0.129	0
-canonical_dplus	Q25252	methyl	ARG	98.20	1.037	0
-canonical_dplus	Q25252	methyl	ASP	98.34	0.228	0
-canonical_dplus	Q25252	methyl	ASN	95.88	0.368	0
-canonical_dplus	Q25252	methyl	HIS	94.87	0.778	0
-canonical_dplus	Q25252	methyl	ASP	94.53	0.766	0
-canonical_dplus	Q25252	methyl	LYS	96.97	0.556	0
-canonical_dplus	Q25252	methyl	GLN	97.11	0.140	0
-canonical_dplus	Q25252	methyl	ASP	88.74	0.437	0
-canonical_dplus	Q25252	methyl	PHE	81.39	0.653	0
-canonical_dplus	Q25252	methyl	LEU	98.55	0.173	0
-canonical_dplus	Q25252	methyl	GLU	97.98	0.479	0
-canonical_dplus	Q25252	methyl	PHE	98.66	0.332	0
-canonical_dplus	Q25252	methyl	LEU	98.74	0.040	0
-canonical_dplus	Q25252	methyl	MET	97.96	0.388	0
-canonical_dplus	Q25252	methyl	LYS	97.07	0.571	0
-canonical_dplus	Q25252	methyl	GLN	95.50	3.115	1
-canonical_dplus	Q25252	methyl	ASP	96.46	0.187	0
-canonical_dplus	Q25252	methyl	LEU	97.99	0.290	0
-canonical_dplus	Q25252	methyl	ILE	95.16	0.228	0
-canonical_dplus	Q25252	methyl	LYS	93.54	0.976	0
-canonical_dplus	Q25252	methyl	LEU	96.77	0.143	0
-canonical_dplus	Q25252	methyl	GLU	90.77	2.603	1
-canonical_dplus	Q25252	methyl	LEU	96.08	0.421	0
-canonical_dplus	Q25252	methyl	PHE	92.74	1.411	0
-canonical_dplus	Q25252	methyl	PHE	92.24	0.158	0
-canonical_dplus	Q25252	methyl	ILE	87.69	0.101	0
-canonical_dplus	Q25252	methyl	LEU	92.28	1.258	0
-canonical_dplus	Q25252	methyl	MET	87.91	1.794	0
-canonical_dplus	Q25252	methyl	MET	90.90	5.413	1
-canonical_dplus	Q25252	methyl	LEU	91.67	0.524	0
-canonical_dplus	Q25252	methyl	LYS	94.00	0.595	0
-canonical_dplus	Q25252	methyl	GLU	92.53	2.207	1
-canonical_dplus	Q25252	methyl	TRP	89.20	0.292	0
-canonical_dplus	Q25252	methyl	LYS	90.61	4.017	1
-canonical_dplus	Q25252	methyl	ILE	94.15	0.013	0
-canonical_dplus	Q25252	methyl	ILE	95.20	1.841	0
-canonical_dplus	Q25252	methyl	GLU	94.44	0.272	0
-canonical_dplus	Q25252	methyl	ASN	94.29	0.328	0
-canonical_dplus	Q25252	methyl	PHE	96.13	1.340	0
-canonical_dplus	Q25252	methyl	LEU	95.98	0.346	0
-canonical_dplus	Q25252	methyl	ASN	94.30	0.284	0
-canonical_dplus	Q25252	methyl	TYR	95.78	5.757	1
-canonical_dplus	Q25252	methyl	ARG	96.30	4.366	1
-canonical_dplus	Q25252	methyl	LEU	97.11	0.046	0
-canonical_dplus	Q25252	methyl	GLU	95.67	2.649	1
-canonical_dplus	Q25252	methyl	GLU	97.19	0.325	0
-canonical_dplus	Q25252	methyl	TYR	98.04	0.291	0
-canonical_dplus	Q25252	methyl	ARG	97.11	1.363	0
-canonical_dplus	Q25252	methyl	LEU	97.84	0.690	0
-canonical_dplus	Q25252	methyl	TYR	96.64	0.468	0
-canonical_dplus	Q25252	methyl	MET	95.57	0.413	0
-canonical_dplus	Q25252	methyl	LYS	95.07	2.496	1
-canonical_dplus	Q25252	methyl	GLU	96.47	0.159	0
-canonical_dplus	Q25252	methyl	ARG	97.44	0.629	0
-canonical_dplus	Q25252	methyl	GLU	98.15	0.188	0
-canonical_dplus	Q25252	methyl	TYR	97.93	0.830	0
-canonical_dplus	Q25252	methyl	ILE	98.14	0.098	0
-canonical_dplus	Q25252	methyl	GLU	97.14	3.379	1
-canonical_dplus	Q25252	methyl	ARG	96.00	4.194	1
-canonical_dplus	Q25252	methyl	MET	98.16	1.214	0
-canonical_dplus	Q25252	methyl	ILE	98.75	0.102	0
-canonical_dplus	Q25252	methyl	ASN	85.52	2.246	1
-canonical_dplus	Q25252	methyl	TRP	96.06	0.279	0
-canonical_dplus	Q25252	methyl	ASP	92.88	0.119	0
-canonical_dplus	Q25252	methyl	ILE	93.19	0.343	0
-canonical_dplus	Q25252	methyl	LYS	89.73	1.449	0
-canonical_dplus	Q25252	methyl	ASP	86.27	0.251	0
-canonical_dplus	Q25252	methyl	GLU	81.86	0.725	0
-canonical_dplus	Q25252	methyl	TYR	93.26	0.268	0
-canonical_dplus	Q25252	methyl	LEU	98.44	0.194	0
-canonical_dplus	Q25252	methyl	ASP	95.98	0.218	0
-canonical_dplus	Q25252	methyl	GLU	94.90	0.222	0
-canonical_dplus	Q25252	methyl	MET	92.26	0.600	0
-canonical_dplus	Q25252	methyl	ASP	87.74	0.601	0
-canonical_dplus	Q25252	methyl	ILE	93.42	0.191	0
-canonical_dplus	Q25252	methyl	GLN	90.92	2.847	1
-canonical_dplus	Q25252	methyl	TRP	94.77	0.513	0
-canonical_dplus	Q25252	methyl	GLU	93.32	0.145	0
-canonical_dplus	Q25252	methyl	MET	92.67	0.416	0
-canonical_dplus	Q25252	methyl	PHE	94.11	0.184	0
-canonical_dplus	Q25252	methyl	GLU	89.21	0.203	0
-canonical_dplus	Q25252	methyl	LEU	97.90	1.163	0
-canonical_dplus	Q25252	methyl	GLU	95.97	1.185	0
-canonical_dplus	Q25252	methyl	MET	96.67	1.677	0
-canonical_dplus	Q25252	methyl	LYS	94.23	1.381	0
-canonical_dplus	Q25252	methyl	ILE	96.48	0.033	0
-canonical_dplus	Q25252	methyl	LYS	95.68	0.484	0
-canonical_dplus	Q25252	methyl	HIS	96.33	0.475	0
-canonical_dplus	Q25252	methyl	GLU	96.97	1.471	0
-canonical_dplus	Q25252	methyl	GLU	97.84	0.342	0
-canonical_dplus	Q25252	methyl	TYR	98.59	0.393	0
-canonical_dplus	Q25252	methyl	LYS	98.72	1.238	0
-canonical_dplus	Q25252	methyl	LYS	98.61	1.089	0
-canonical_dplus	Q25252	methyl	ARG	98.27	1.445	0
-canonical_dplus	Q25252	methyl	LEU	98.57	0.127	0
-canonical_dplus	Q25252	methyl	GLU	94.56	0.332	0
-canonical_dplus	Q25252	methyl	LEU	98.23	0.274	0
-canonical_dplus	Q25252	methyl	ARG	98.69	0.416	0
-canonical_dplus	Q25252	methyl	PHE	98.77	0.089	0
-canonical_dplus	Q25252	methyl	GLN	98.28	3.682	1
-canonical_dplus	Q25252	methyl	ARG	97.35	4.207	1
-canonical_dplus	Q25252	methyl	TRP	98.10	0.241	0
-canonical_dplus	Q25252	methyl	ILE	94.43	4.389	1
-canonical_dplus	Q25252	methyl	LYS	92.84	1.192	0
-canonical_dplus	Q25252	methyl	LYS	90.85	1.498	0
-canonical_dplus	Q25252	methyl	ASP	91.26	0.044	0
-canonical_dplus	Q25252	methyl	GLU	85.16	0.770	0
-canonical_dplus	Q25252	methyl	TYR	94.76	0.341	0
-canonical_dplus	Q25252	methyl	LEU	98.64	0.219	0
-canonical_dplus	Q25252	methyl	ASN	98.36	0.212	0
-canonical_dplus	Q25252	methyl	ILE	98.69	1.202	0
-canonical_dplus	Q25252	methyl	ASP	96.40	1.091	0
-canonical_dplus	Q25252	methyl	GLU	96.16	1.026	0
-canonical_dplus	Q25252	methyl	LEU	97.98	0.088	0
-canonical_dplus	D3KU00	other	GLN	97.51	0.360	0
-canonical_dplus	D3KU00	other	GLU	96.46	2.330	1
-canonical_dplus	D3KU00	other	TYR	96.89	0.200	0
-canonical_dplus	D3KU00	other	LEU	96.23	0.347	0
-canonical_dplus	D3KU00	other	ASN	94.13	0.154	0
-canonical_dplus	D3KU00	other	ASN	91.62	0.146	0
-canonical_dplus	D3KU00	other	ASN	95.38	0.445	0
-canonical_dplus	D3KU00	other	GLN	91.78	0.398	0
-canonical_dplus	G7K7K0	other	GLN	91.61	0.632	0
-canonical_dplus	G7K7K0	other	GLU	89.82	0.250	0
-canonical_dplus	G7K7K0	other	TYR	90.70	0.268	0
-canonical_dplus	G7K7K0	other	ASN	86.34	0.221	0
-canonical_dplus	G7K7K0	other	ASN	86.36	0.678	0
-canonical_dplus	G7K7K0	other	LYS	88.88	2.105	1
-canonical_dplus	G7K7K0	other	GLN	87.56	0.924	0
-canonical_dplus	A0A086T4F9	other	GLU	59.73	0.588	0
-canonical_dplus	A0A086T4F9	other	LEU	94.50	0.110	0
-canonical_dplus	A0A086T4F9	other	ASN	93.08	1.186	0
-canonical_dplus	A0A086T4F9	other	LEU	97.20	0.103	0
-canonical_dplus	A0A086T4F9	other	GLU	95.29	0.381	0
-canonical_dplus	A0ABC9N7E0	phospho	ASP	80.39	0.534	0
-canonical_dplus	A0ABC9N7E0	phospho	ARG	93.75	0.317	0
-canonical_dplus	A0ABC9N7E0	phospho	PHE	98.93	0.151	0
-canonical_dplus	A0ABC9N7E0	phospho	MET	98.46	1.499	0
-canonical_dplus	A0ABC9N7E0	phospho	ASN	96.28	0.175	0
-canonical_dplus	A0ABC9N7E0	phospho	ILE	97.21	2.274	1
-canonical_dplus	A0ABC9N7E0	phospho	GLU	97.33	0.420	0
-canonical_dplus	A0ABC9N7E0	phospho	TRP	98.54	0.541	0
-canonical_dplus	A0ABC9N7E0	phospho	ASN	96.96	2.237	1
-canonical_dplus	Q9NUL5	phospho	ASN	97.79	0.407	0
-canonical_dplus	Q9NUL5	phospho	HIS	96.05	0.253	0
-canonical_dplus	Q9NUL5	phospho	ILE	91.72	0.044	0
-canonical_dplus	Q9NUL5	phospho	LEU	94.57	0.646	0
-canonical_dplus	Q9NUL5	phospho	GLN	92.05	0.422	0
-canonical_dplus	Q9NUL5	phospho	LEU	95.34	0.568	0
-canonical_dplus	Q9NUL5	phospho	GLN	92.66	0.363	0
-canonical_dplus	Q9NUL5	phospho	LEU	89.37	1.158	0
-canonical_dplus	Q9NUL5	phospho	LEU	83.04	0.474	0
-canonical_dplus	Q9NUL5	phospho	GLU	83.97	0.526	0
-canonical_dplus	Q9NUL5	phospho	ASP	86.17	3.419	1
-canonical_dplus	Q9NUL5	phospho	LEU	92.99	0.217	0
-canonical_dplus	P15713	phospho	TYR	98.86	0.373	0
-canonical_dplus	P15713	phospho	HIS	98.72	1.840	0
-canonical_dplus	P15713	phospho	PHE	97.69	0.201	0
-canonical_dplus	P15713	phospho	GLN	95.37	0.207	0
-canonical_dplus	P15713	phospho	ASN	95.27	0.629	0
-canonical_dplus	P15713	phospho	ASN	98.14	0.151	0
-canonical_dplus	P15713	phospho	ARG	97.39	0.384	0
-canonical_dplus	P15713	phospho	LEU	98.05	0.060	0
-canonical_dplus	P15713	phospho	PHE	98.70	0.171	0
-canonical_dplus	P15713	phospho	LEU	98.74	0.273	0
-canonical_dplus	P15713	phospho	TRP	98.14	3.110	1
-canonical_dplus	Q9NUL5	phospho	ASN	97.80	0.326	0
-canonical_dplus	Q9NUL5	phospho	HIS	96.09	0.201	0
-canonical_dplus	Q9NUL5	phospho	ILE	92.72	2.313	1
-canonical_dplus	Q9NUL5	phospho	LEU	95.30	0.568	0
-canonical_dplus	Q9NUL5	phospho	GLN	92.26	0.369	0
-canonical_dplus	Q9NUL5	phospho	ILE	92.01	0.079	0
-canonical_dplus	Q9NUL5	phospho	LEU	95.13	0.642	0
-canonical_dplus	Q9NUL5	phospho	GLN	92.30	0.334	0
-canonical_dplus	Q9NUL5	phospho	LEU	89.24	1.139	0
-canonical_dplus	Q9NUL5	phospho	LEU	81.11	0.368	0
-canonical_dplus	Q13177	phospho	GLU	88.78	1.805	0
-canonical_dplus	Q13177	phospho	GLN	86.49	0.360	0
-canonical_dplus	Q13177	phospho	LYS	93.33	2.431	1
-canonical_dplus	Q13177	phospho	ARG	94.20	0.605	0
-canonical_dplus	Q13177	phospho	MET	91.82	1.642	0
-canonical_dplus	Q13177	phospho	TYR	95.90	0.446	0
-canonical_dplus	Q13177	phospho	TRP	97.42	0.225	0
-canonical_dplus	Q13177	phospho	MET	96.42	0.457	0
-canonical_dplus	P05164	adduct	PHE	98.54	0.174	0
-canonical_dplus	P05164	adduct	PHE	96.95	0.288	0
-canonical_dplus	P05164	adduct	ARG	95.56	0.468	0
-canonical_dplus	P05164	adduct	ILE	83.94	0.085	0
-canonical_dplus	P05164	adduct	ARG	87.30	0.758	0
-canonical_dplus	Q04UP1	adduct	LYS	94.33	2.131	1
-canonical_dplus	Q04UP1	adduct	ILE	98.47	0.281	0
-canonical_dplus	Q04UP1	adduct	TRP	96.53	0.496	0
-canonical_dplus	Q04UP1	adduct	ARG	94.83	0.506	0
-canonical_dplus	Q04UP1	adduct	ASN	95.51	0.142	0
-canonical_dplus	Q04UP1	adduct	GLU	94.59	4.757	1
-canonical_dplus	Q04UP1	adduct	TYR	98.11	0.346	0
-canonical_dplus	Q04UP1	adduct	ASN	97.86	0.230	0
-canonical_dplus	Q04UP1	adduct	LEU	98.78	0.133	0
+kind	uniprot	chem	resname	plddt	rmsd	catastrophic	site	code
+ptm	P0C6L3	acetyl	-	84.40	-	1	ALY_23ag_B_6	ALY
+ptm	P09769	adduct	-	87.80	-	0	CME_10ga_A_49	CME
+ptm	C3W5S0	adduct	-	97.70	-	0	CME_29sj_B_15	CME
+ptm	Q9D6Y7	adduct	-	86.40	-	1	CME_44nr_A_72	CME
+ptm	P24280	adduct	-	93.40	-	0	CME_9efp_A_17	CME
+ptm	Q47MA6	adduct	-	93.40	-	1	CME_9iok_A_133	CME
+ptm	P63165	adduct	-	94.10	-	0	CME_9qtg_B_33	CME
+ptm	P63000	adduct	-	81.00	-	1	CME_9rff_A_108	CME
+ptm	O14717	adduct	-	89.80	-	1	CME_9syl_A_26	CME
+ptm	O14717	adduct	-	96.00	-	0	CME_9sym_A_142	CME
+ptm	O14717	adduct	-	91.60	-	1	CME_9sym_A_249	CME
+ptm	Q2VAZ3	oxidation	-	87.10	-	0	CSD_9kah_A_186	CSD
+ptm	A0A1H9CZH3	oxidation	-	96.50	-	0	CSD_9n2w_A_119	CSD
+ptm	Q9RFN5	oxidation	-	98.60	-	0	CSD_9qcy_A_255	CSD
+ptm	P14604	oxidation	-	98.00	-	1	CSD_9rgu_D_225	CSD
+ptm	A2ZEX7	oxidation	-	94.00	-	0	CSD_9uu9_A_174	CSD
+ptm	Q748R4	oxidation	-	79.00	-	1	CSD_9wt9_A_239	CSD
+ptm	Q73QH2	oxidation	-	93.20	-	0	CSO_10qh_A_504	CSO
+ptm	P65168	oxidation	-	81.50	-	1	CSO_12lg_A_231	CSO
+ptm	Q6GWS2	oxidation	-	90.10	-	1	CSO_28ub_A_7	CSO
+ptm	Q6GWS2	oxidation	-	88.00	-	1	CSO_28ub_A_84	CSO
+ptm	Q9D6Y7	oxidation	-	90.30	-	1	CSO_44nr_A_107	CSO
+ptm	P15104	oxidation	-	94.60	-	0	CSO_9nm5_A_53	CSO
+ptm	E9JVD4	oxidation	-	93.30	-	0	CSO_9ou1_A_285	CSO
+ptm	Q86U44	oxidation	-	96.90	-	1	CSO_9q8g_A_11	CSO
+ptm	Q9RFN5	oxidation	-	98.60	-	0	CSO_9qcz_A_255	CSO
+ptm	Q9L877	oxidation	-	94.00	-	0	CSO_9qxq_A_844	CSO
+ptm	Q9L877	oxidation	-	90.10	-	0	CSO_9qxq_A_997	CSO
+ptm	P14604	oxidation	-	98.30	-	0	CSO_9rgs_A_225	CSO
+ptm	P14604	oxidation	-	86.00	-	0	CSO_9rgs_A_62	CSO
+ptm	P10605	oxidation	-	97.90	-	0	CSO_9s60_A_29	CSO
+ptm	B2ULS2	oxidation	-	94.40	-	1	CSO_9s7x_A_54	CSO
+ptm	B2UR15	oxidation	-	97.00	-	0	CSO_9s8y_A_52	CSO
+ptm	O14717	oxidation	-	92.10	-	0	CSO_9syl_A_249	CSO
+ptm	O14717	oxidation	-	82.70	-	1	CSO_9syl_A_81	CSO
+ptm	Q93009	oxidation	-	93.20	-	1	CSO_9szn_A_108	CSO
+ptm	Q93009	oxidation	-	92.60	-	0	CSO_9szn_A_127	CSO
+ptm	Q93009	oxidation	-	97.70	-	1	CSO_9szn_A_271	CSO
+ptm	G0YYQ5	oxidation	-	89.40	-	1	CSO_9tel_A_273	CSO
+ptm	D3TI84	oxidation	-	94.70	-	0	CSO_9tkv_A_25	CSO
+ptm	Q06187	oxidation	-	96.90	-	0	CSO_9zqv_A_93	CSO
+ptm	G5ELA4	persulfide	-	92.30	-	0	CSS_28mt_A_21	CSS
+ptm	P9WQ69	persulfide	-	83.00	-	0	CSS_9ddd_A_373	CSS
+ptm	Q72IH2	other	-	80.40	-	1	LLP_10yn_A_224	LLP
+ptm	Q94CE5	other	-	62.50	-	1	LLP_21ft_A_292	LLP
+ptm	Q0ZBA0	other	-	78.80	-	1	LLP_21kb_A_210	LLP
+ptm	A0ABQ6UBW2	other	-	77.20	-	1	LLP_26tb_A_149	LLP
+ptm	A0A7V4WV16	other	-	84.50	-	1	LLP_31ss_A_210	LLP
+ptm	Q5LCB1	other	-	68.60	-	1	LLP_36gy_A_42	LLP
+ptm	A0ABZ1KN95	other	-	69.80	-	1	LLP_9aub_A_337	LLP
+ptm	P9WQ69	other	-	61.00	-	1	LLP_9ddd_A_233	LLP
+ptm	A0A7Y6F089	other	-	64.70	-	1	LLP_9gh9_A_289	LLP
+ptm	Q2G0V3	other	-	61.10	-	1	LLP_9j7q_A_196	LLP
+ptm	O15382	other	-	85.40	-	1	LLP_9lep_A_202	LLP
+ptm	A0AAD1KUU5	other	-	84.40	-	1	LLP_9o50_A_224	LLP
+ptm	A0A443I7W9	other	-	49.40	-	1	LLP_9pep_A_295	LLP
+ptm	V7BIJ9	other	-	74.70	-	1	LLP_9rj1_A_48	LLP
+ptm	I6YG46	other	-	70.80	-	1	LLP_9t6a_A_277	LLP
+ptm	A0A1L3IA00	other	-	67.20	-	1	LLP_9uvs_A_291	LLP
+ptm	I6TX79	other	-	58.00	-	1	LLP_9wro_A_293	LLP
+ptm	A0A1C3YKE0	other	-	70.90	-	1	LLP_9x4u_A_222	LLP
+ptm	A0A6P5X2C9	other	-	84.00	-	1	LLP_9x7y_A_50	LLP
+ptm	P00505	other	-	77.10	-	1	LLP_9yb6_A_279	LLP
+ptm	Q25252	methyl	-	85.10	-	1	M3L_9d1l_A_155	M3L
+ptm	Q25252	methyl	-	84.00	-	1	M3L_9d1l_A_156	M3L
+ptm	Q25252	methyl	-	93.00	-	0	M3L_9d1l_A_537	M3L
+ptm	Q6B0K9	oxidation	-	83.10	-	0	MHO_9iux_A_62	MHO
+ptm	Q180M8	oxidation	-	95.80	-	1	MHO_9ubf_A_67	MHO
+ptm	Q7PPB0	methyl	-	97.20	-	0	MLY_9d1k_A_207	MLY
+ptm	Q7PPB0	methyl	-	89.90	-	0	MLY_9d1k_C_269	MLY
+ptm	Q25252	methyl	-	91.80	-	1	MLY_9d1l_A_126	MLY
+ptm	Q25252	methyl	-	92.60	-	0	MLY_9d1l_A_16	MLY
+ptm	Q25252	methyl	-	90.60	-	0	MLY_9d1l_A_360	MLY
+ptm	Q25252	methyl	-	91.50	-	0	MLY_9d1l_A_396	MLY
+ptm	Q25252	methyl	-	94.40	-	0	MLY_9d1l_A_398	MLY
+ptm	Q25252	methyl	-	92.30	-	0	MLY_9d1l_A_41	MLY
+ptm	Q25252	methyl	-	97.30	-	0	MLY_9d1l_A_46	MLY
+ptm	Q25252	methyl	-	90.50	-	1	MLY_9d1l_A_467	MLY
+ptm	Q25252	methyl	-	97.30	-	0	MLY_9d1l_A_495	MLY
+ptm	Q25252	methyl	-	86.80	-	0	MLY_9d1l_A_555	MLY
+ptm	Q25252	methyl	-	91.60	-	1	MLY_9d1l_A_557	MLY
+ptm	Q25252	methyl	-	88.00	-	0	MLY_9d1l_A_565	MLY
+ptm	Q25252	methyl	-	94.90	-	1	MLY_9d1l_A_74	MLY
+ptm	Q25252	methyl	-	88.90	-	0	MLY_9d1m_A_10	MLY
+ptm	Q25252	methyl	-	97.80	-	0	MLY_9d1m_A_265	MLY
+ptm	Q25252	methyl	-	73.00	-	1	MLY_9d1m_A_306	MLY
+ptm	Q25252	methyl	-	94.50	-	0	MLY_9d1m_A_334	MLY
+ptm	Q25252	methyl	-	89.70	-	1	MLY_9d1m_A_485	MLY
+ptm	Q25252	methyl	-	87.20	-	1	MLY_9d1n_A_327	MLY
+ptm	Q25252	methyl	-	89.70	-	1	MLY_9d1o_A_155	MLY
+ptm	Q25252	methyl	-	97.20	-	1	MLY_9d1o_A_270	MLY
+ptm	Q25252	methyl	-	96.60	-	0	MLY_9d1q_A_43	MLY
+ptm	Q25252	methyl	-	97.20	-	0	MLY_9d1r_A_286	MLY
+ptm	Q25252	methyl	-	98.10	-	0	MLY_9d1s_A_199	MLY
+ptm	Q25252	methyl	-	95.90	-	1	MLY_9d1s_A_537	MLY
+ptm	Q55410	methyl	-	97.60	-	1	MLY_9l8j_A_109	MLY
+ptm	Q55410	methyl	-	97.40	-	1	MLY_9l8j_A_214	MLY
+ptm	Q55410	methyl	-	97.00	-	0	MLY_9l8j_A_24	MLY
+ptm	Q55410	methyl	-	90.20	-	1	MLY_9l8j_A_45	MLY
+ptm	Q55410	methyl	-	97.80	-	1	MLY_9l8j_A_54	MLY
+ptm	A0A913ZKG6	methyl	-	95.50	-	0	MLY_9myp_A_162	MLY
+ptm	Q55199	methyl	-	86.60	-	1	MLY_9wp4_A_119	MLY
+ptm	Q55199	methyl	-	91.90	-	1	MLY_9wp4_A_124	MLY
+ptm	Q55199	methyl	-	88.30	-	0	MLY_9wp4_A_188	MLY
+ptm	Q55199	methyl	-	85.60	-	1	MLY_9wp4_A_57	MLY
+ptm	Q55199	methyl	-	80.10	-	1	MLY_9wp4_B_181	MLY
+ptm	Q55199	methyl	-	80.00	-	0	MLY_9wp4_B_183	MLY
+ptm	Q55199	methyl	-	92.00	-	0	MLY_9wp4_B_75	MLY
+ptm	Q55200	methyl	-	98.20	-	1	MLY_9wp7_A_111	MLY
+ptm	Q55200	methyl	-	97.20	-	1	MLY_9wp7_A_169	MLY
+ptm	Q55200	methyl	-	96.90	-	1	MLY_9wp7_A_203	MLY
+ptm	Q55200	methyl	-	82.80	-	1	MLY_9wp7_A_241	MLY
+ptm	Q55200	methyl	-	87.30	-	0	MLY_9wp7_A_308	MLY
+ptm	Q55200	methyl	-	93.00	-	0	MLY_9wp7_A_68	MLY
+ptm	Q55200	methyl	-	94.60	-	1	MLY_9wp7_A_98	MLY
+ptm	Q55200	methyl	-	89.00	-	1	MLY_9wp7_B_265	MLY
+ptm	Q55200	methyl	-	92.50	-	0	MLY_9wp7_B_280	MLY
+ptm	Q7PPB0	methyl	-	87.00	-	0	MLZ_9d1k_B_269	MLZ
+ptm	Q7PPB0	methyl	-	91.40	-	0	MLZ_9d1k_B_77	MLZ
+ptm	Q7PPB0	methyl	-	96.50	-	1	MLZ_9d1k_C_207	MLZ
+ptm	Q7PPB0	methyl	-	89.80	-	0	MLZ_9d1k_D_47	MLZ
+ptm	Q7PPB0	methyl	-	76.50	-	1	MLZ_9d1k_D_501	MLZ
+ptm	Q25252	methyl	-	87.30	-	1	MLZ_9d1l_A_10	MLZ
+ptm	Q25252	methyl	-	97.60	-	1	MLZ_9d1l_A_199	MLZ
+ptm	Q25252	methyl	-	80.20	-	1	MLZ_9d1l_A_306	MLZ
+ptm	Q25252	methyl	-	93.00	-	0	MLZ_9d1l_A_334	MLZ
+ptm	Q25252	methyl	-	93.10	-	1	MLZ_9d1l_A_92	MLZ
+ptm	Q25252	methyl	-	97.00	-	1	MLZ_9d1m_A_286	MLZ
+ptm	Q25252	methyl	-	90.10	-	1	MLZ_9d1m_A_360	MLZ
+ptm	Q25252	methyl	-	94.80	-	0	MLZ_9d1n_A_21	MLZ
+ptm	Q25252	methyl	-	95.90	-	1	MLZ_9d1n_A_43	MLZ
+ptm	Q25252	methyl	-	96.30	-	1	MLZ_9d1n_A_495	MLZ
+ptm	Q25252	methyl	-	83.50	-	1	MLZ_9d1n_A_531	MLZ
+ptm	Q25252	methyl	-	91.60	-	1	MLZ_9d1n_A_557	MLZ
+ptm	Q25252	methyl	-	94.00	-	1	MLZ_9d1o_A_399	MLZ
+ptm	Q25252	methyl	-	92.40	-	1	MLZ_9d1o_A_41	MLZ
+ptm	Q25252	methyl	-	95.90	-	1	MLZ_9d1o_A_74	MLZ
+ptm	Q25252	methyl	-	94.10	-	1	MLZ_9d1r_A_537	MLZ
+ptm	D3KU00	other	-	80.50	-	0	PCA_28tf_A_1	PCA
+ptm	G7K7K0	other	-	67.70	-	0	PCA_9gxz_A_21	PCA
+ptm	A0A086T4F9	other	-	50.50	-	0	PCA_9xm1_A_1	PCA
+ptm	A0ABC9N7E0	phospho	-	89.80	-	0	SEP_9hi4_C_37	SEP
+ptm	Q9NUL5	phospho	-	77.30	-	1	SEP_9kbo_A_249	SEP
+ptm	Q9NUL5	phospho	-	90.90	-	0	SEP_9kbo_A_256	SEP
+ptm	P15713	phospho	-	86.90	-	0	TPO_9gy2_A_190	TPO
+ptm	Q9NUL5	phospho	-	81.30	-	0	TPO_9kbo_A_250	TPO
+ptm	Q9NUL5	phospho	-	89.80	-	0	TPO_9kbo_A_253	TPO
+ptm	Q13177	phospho	-	89.00	-	0	TPO_9ws3_A_179	TPO
+ptm	P05164	adduct	-	76.80	-	1	YCM_29to_B_41	YCM
+ptm	Q04UP1	adduct	-	93.30	-	1	YCM_9cyn_A_140	YCM
+canonical_dplus	P0C6L3	acetyl	ARG	85.52	1.729	0	ALY_23ag_B_6	ALY
+canonical_dplus	P09769	adduct	LEU	95.61	1.303	0	CME_10ga_A_49	CME
+canonical_dplus	P09769	adduct	LYS	94.32	2.953	1	CME_10ga_A_49	CME
+canonical_dplus	P09769	adduct	ILE	95.60	0.390	0	CME_10ga_A_49	CME
+canonical_dplus	P09769	adduct	ASN	89.74	0.428	0	CME_10ga_A_49	CME
+canonical_dplus	P09769	adduct	TYR	95.46	0.351	0	CME_10ga_A_49	CME
+canonical_dplus	C3W5S0	adduct	MET	97.54	0.119	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	GLU	97.79	0.214	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	ASP	97.50	0.644	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	PHE	98.12	0.470	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	ARG	98.49	0.980	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	GLN	97.38	3.856	1	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	PHE	98.25	0.253	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	ASN	94.47	0.190	0	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	MET	94.01	4.680	1	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	ILE	96.38	2.140	1	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	GLU	97.42	3.738	1	CME_29sj_B_15	CME
+canonical_dplus	C3W5S0	adduct	LEU	96.11	0.418	0	CME_29sj_B_15	CME
+canonical_dplus	Q9D6Y7	adduct	GLN	96.90	2.224	1	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	MET	96.00	2.255	1	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	PHE	98.47	0.354	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	MET	94.82	0.233	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	PHE	95.19	0.139	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	TRP	90.78	0.288	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	GLU	96.18	0.357	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	ARG	92.09	0.113	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	LYS	93.06	0.340	0	CME_44nr_A_72	CME
+canonical_dplus	Q9D6Y7	adduct	PHE	97.75	0.149	0	CME_44nr_A_72	CME
+canonical_dplus	P24280	adduct	TYR	97.76	0.638	0	CME_9efp_A_17	CME
+canonical_dplus	P24280	adduct	GLN	93.21	1.832	0	CME_9efp_A_17	CME
+canonical_dplus	P24280	adduct	ASN	87.43	0.323	0	CME_9efp_A_17	CME
+canonical_dplus	P24280	adduct	ASP	83.23	1.032	0	CME_9efp_A_17	CME
+canonical_dplus	P24280	adduct	LEU	87.89	0.937	0	CME_9efp_A_17	CME
+canonical_dplus	Q47MA6	adduct	LYS	97.16	3.349	1	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	TYR	98.59	0.175	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	LEU	98.59	0.104	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	LEU	98.53	0.387	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	HIS	91.22	1.850	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	LYS	84.87	0.403	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	LEU	82.56	0.281	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	GLN	83.92	1.660	0	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	ASN	79.75	3.543	1	CME_9iok_A_133	CME
+canonical_dplus	Q47MA6	adduct	HIS	96.63	0.374	0	CME_9iok_A_133	CME
+canonical_dplus	P63165	adduct	LEU	98.21	0.230	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	LYS	95.82	0.393	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	LYS	94.72	3.203	1	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	LEU	97.49	0.157	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	LYS	96.50	0.975	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	GLU	95.19	0.517	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	TYR	96.50	0.388	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	GLN	93.92	2.832	1	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	ARG	91.96	1.108	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	GLN	90.30	1.541	0	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	MET	76.55	2.993	1	CME_9qtg_B_33	CME
+canonical_dplus	P63165	adduct	ASN	80.14	0.265	0	CME_9qtg_B_33	CME
+canonical_dplus	P63000	adduct	TRP	97.42	0.129	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	TYR	98.49	0.547	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	GLU	94.62	0.338	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	ARG	95.08	0.653	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	HIS	92.87	4.606	1	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	HIS	89.09	0.280	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	ASN	78.84	0.323	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	ILE	97.72	0.153	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	ILE	98.28	0.327	0	CME_9rff_A_108	CME
+canonical_dplus	P63000	adduct	LEU	98.95	0.090	0	CME_9rff_A_108	CME
+canonical_dplus	O14717	adduct	MET	98.33	0.353	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	HIS	98.71	0.287	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	HIS	98.55	0.122	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	LEU	98.27	0.148	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	ARG	96.59	2.317	1	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	GLU	96.24	0.177	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	ILE	91.57	4.386	1	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	GLN	94.33	1.056	0	CME_9syl_A_26	CME
+canonical_dplus	O14717	adduct	LEU	93.86	0.921	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	LEU	96.49	0.177	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	ILE	95.94	0.332	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLN	96.21	0.383	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	ILE	96.74	0.210	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLU	94.93	0.367	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	ASN	94.58	0.170	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	PHE	97.27	0.221	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLN	95.81	0.717	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	TYR	96.68	0.584	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLN	95.69	0.253	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLU	96.64	0.410	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	PHE	95.90	0.522	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	LEU	93.47	0.613	0	CME_9sym_A_142	CME
+canonical_dplus	O14717	adduct	GLN	88.60	2.782	1	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	ARG	83.60	0.550	0	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	ARG	85.91	1.635	0	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	PHE	96.67	0.665	0	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	LYS	91.75	1.306	0	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	TYR	97.30	0.617	0	CME_9sym_A_249	CME
+canonical_dplus	O14717	adduct	TYR	89.44	0.283	0	CME_9sym_A_249	CME
+canonical_dplus	Q2VAZ3	oxidation	ARG	97.43	0.996	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	MET	96.52	0.283	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	MET	95.12	0.432	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	TYR	92.39	0.687	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	GLN	89.52	1.182	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	PHE	95.87	1.065	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	LEU	98.70	0.531	0	CSD_9kah_A_186	CSD
+canonical_dplus	Q2VAZ3	oxidation	ARG	97.63	0.567	0	CSD_9kah_A_186	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	GLN	95.81	1.900	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	ARG	98.37	2.849	1	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	LEU	98.79	0.109	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	ILE	98.97	0.219	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	PHE	98.51	0.283	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	LEU	96.18	0.159	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	LEU	98.56	0.035	0	CSD_9n2w_A_119	CSD
+canonical_dplus	A0A1H9CZH3	oxidation	GLU	98.19	0.389	0	CSD_9n2w_A_119	CSD
+canonical_dplus	Q9RFN5	oxidation	MET	98.56	2.034	1	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	GLU	94.06	0.241	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	ARG	98.16	1.605	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	TYR	98.50	0.138	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	MET	98.09	2.738	1	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	LEU	98.85	0.320	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	MET	98.76	0.342	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	ARG	98.02	0.324	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	PHE	98.68	0.347	0	CSD_9qcy_A_255	CSD
+canonical_dplus	Q9RFN5	oxidation	ASP	96.69	0.184	0	CSD_9qcy_A_255	CSD
+canonical_dplus	P14604	oxidation	LEU	98.26	0.063	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	GLU	95.92	3.093	1	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	GLU	97.98	0.413	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	ILE	97.67	0.374	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	GLN	96.79	1.792	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	GLU	96.87	1.451	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	LYS	96.98	0.519	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	ILE	98.12	0.295	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	ASN	93.39	0.377	0	CSD_9rgu_D_225	CSD
+canonical_dplus	P14604	oxidation	ASN	95.86	0.200	0	CSD_9rgu_D_225	CSD
+canonical_dplus	A2ZEX7	oxidation	ARG	97.35	1.092	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	MET	98.34	0.164	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	LEU	98.32	0.534	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	TYR	97.23	0.628	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	HIS	94.80	1.311	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	GLN	95.62	0.591	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	PHE	97.54	0.540	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	MET	98.36	2.412	1	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	LEU	98.94	0.089	0	CSD_9uu9_A_174	CSD
+canonical_dplus	A2ZEX7	oxidation	ARG	98.69	0.311	0	CSD_9uu9_A_174	CSD
+canonical_dplus	Q748R4	oxidation	LEU	90.50	0.460	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	GLU	87.59	0.436	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	LEU	90.41	0.316	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	ASP	91.24	0.296	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	ASN	91.50	1.223	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	GLN	83.35	2.311	1	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	TYR	94.28	0.294	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	TYR	95.74	0.258	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q748R4	oxidation	LEU	96.12	0.180	0	CSD_9wt9_A_239	CSD
+canonical_dplus	Q73QH2	oxidation	PHE	98.47	0.189	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	LEU	98.18	0.362	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	GLN	94.23	0.712	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	TYR	98.35	0.681	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	ASP	97.69	0.283	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	LEU	97.78	0.390	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	GLU	96.55	1.042	0	CSO_10qh_A_504	CSO
+canonical_dplus	Q73QH2	oxidation	LYS	94.88	1.804	0	CSO_10qh_A_504	CSO
+canonical_dplus	P65168	oxidation	ILE	81.35	0.159	0	CSO_12lg_A_231	CSO
+canonical_dplus	P65168	oxidation	ARG	82.08	0.925	0	CSO_12lg_A_231	CSO
+canonical_dplus	Q6GWS2	oxidation	MET	66.97	2.756	1	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	GLU	78.31	4.708	1	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	GLU	82.88	1.216	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	ASP	81.27	0.388	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	ILE	86.52	0.363	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	LYS	94.21	0.575	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	ASP	94.11	0.615	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	LEU	93.98	0.223	0	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	LYS	96.40	2.172	1	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	TYR	96.84	6.144	1	CSO_28ub_A_7	CSO
+canonical_dplus	Q6GWS2	oxidation	HIS	95.28	0.727	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	ILE	96.46	0.503	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	LEU	92.28	0.444	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	LEU	93.90	0.159	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	PHE	91.20	0.183	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	ASP	92.42	0.276	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	TYR	98.30	0.133	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q6GWS2	oxidation	LYS	97.77	1.084	0	CSO_28ub_A_84	CSO
+canonical_dplus	Q9D6Y7	oxidation	ARG	94.95	2.931	1	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	ASN	96.54	0.140	0	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	TYR	94.90	0.510	0	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	LYS	91.93	4.403	1	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	GLU	95.52	0.296	0	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	GLU	82.96	0.158	0	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	LYS	89.83	2.238	1	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	HIS	96.90	0.066	0	CSO_44nr_A_107	CSO
+canonical_dplus	Q9D6Y7	oxidation	GLU	95.27	0.308	0	CSO_44nr_A_107	CSO
+canonical_dplus	P15104	oxidation	ARG	95.94	0.732	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	LEU	98.53	0.132	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	ASP	97.07	0.178	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	GLU	96.92	0.212	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	LYS	96.50	0.171	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	GLU	96.74	0.162	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	GLU	97.41	0.208	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	LEU	98.72	0.258	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	GLU	97.68	0.401	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	TRP	98.12	0.296	0	CSO_9nm5_A_53	CSO
+canonical_dplus	P15104	oxidation	ASN	92.22	2.209	1	CSO_9nm5_A_53	CSO
+canonical_dplus	E9JVD4	oxidation	GLU	93.73	3.333	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	GLU	95.64	4.397	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	ASP	97.40	0.094	0	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	PHE	95.52	0.265	0	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	ARG	94.02	2.290	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	LEU	95.94	0.136	0	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	ILE	87.32	0.146	0	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	LYS	80.01	3.740	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	ASP	80.58	3.876	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	GLU	75.30	5.193	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	LYS	77.61	5.717	1	CSO_9ou1_A_285	CSO
+canonical_dplus	E9JVD4	oxidation	ARG	88.65	2.396	1	CSO_9ou1_A_285	CSO
+canonical_dplus	Q86U44	oxidation	ARG	64.31	2.632	1	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	LEU	67.19	0.614	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	PHE	79.46	3.448	1	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	GLN	97.66	0.294	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	TRP	98.63	0.127	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	ILE	98.40	0.222	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	ASP	94.19	0.294	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	ILE	96.77	0.230	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	ARG	95.18	0.344	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	TYR	95.44	0.351	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	LEU	98.17	0.193	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q86U44	oxidation	ASP	97.89	0.176	0	CSO_9q8g_A_11	CSO
+canonical_dplus	Q9RFN5	oxidation	MET	98.49	1.475	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	GLU	96.01	0.494	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	ARG	98.10	1.627	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	TYR	98.43	0.287	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	MET	98.19	0.301	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	LEU	98.80	0.220	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	MET	98.71	0.225	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	ARG	98.03	0.425	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	PHE	98.66	0.302	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9RFN5	oxidation	ASP	97.22	0.161	0	CSO_9qcz_A_255	CSO
+canonical_dplus	Q9L877	oxidation	PHE	84.63	0.297	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	LEU	88.19	0.523	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASP	87.82	3.641	1	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ILE	92.66	0.115	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASP	92.64	0.338	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASP	91.19	0.968	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	LEU	92.40	0.284	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASN	90.69	2.404	1	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	GLU	86.31	3.112	1	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASP	87.06	0.266	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	LEU	89.91	0.955	0	CSO_9qxq_A_844	CSO
+canonical_dplus	Q9L877	oxidation	ASP	80.79	0.662	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	PHE	90.76	0.642	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	ASN	76.91	0.277	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	ASN	82.83	2.042	1	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	LEU	92.13	0.123	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	LEU	88.27	2.429	1	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	TRP	95.14	0.378	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	ASN	94.88	0.477	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	LYS	92.94	0.901	0	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	HIS	89.26	5.156	1	CSO_9qxq_A_997	CSO
+canonical_dplus	Q9L877	oxidation	ASP	88.55	0.608	0	CSO_9qxq_A_997	CSO
+canonical_dplus	P14604	oxidation	LEU	98.55	0.181	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	GLU	96.50	1.208	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	GLU	98.30	0.377	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	ILE	97.92	0.025	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	GLN	97.58	1.851	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	GLU	97.26	1.321	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	LYS	97.36	2.734	1	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	ILE	98.29	0.109	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	ASN	94.32	0.240	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	ASN	96.30	0.154	0	CSO_9rgs_A_225	CSO
+canonical_dplus	P14604	oxidation	ARG	91.64	0.382	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	LYS	89.36	0.123	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	LEU	92.71	0.189	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	ASN	95.69	0.061	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	LEU	89.60	0.259	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	ASN	78.85	3.834	1	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	LEU	91.68	0.101	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	ILE	89.23	0.079	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	GLU	84.85	2.928	1	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	GLU	90.72	0.507	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	LEU	94.94	0.139	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P14604	oxidation	ASN	90.25	0.233	0	CSO_9rgs_A_62	CSO
+canonical_dplus	P10605	oxidation	ARG	98.39	0.244	0	CSO_9s60_A_29	CSO
+canonical_dplus	P10605	oxidation	ASP	98.66	0.218	0	CSO_9s60_A_29	CSO
+canonical_dplus	P10605	oxidation	GLN	98.54	0.146	0	CSO_9s60_A_29	CSO
+canonical_dplus	P10605	oxidation	TRP	98.70	0.136	0	CSO_9s60_A_29	CSO
+canonical_dplus	P10605	oxidation	PHE	98.84	0.232	0	CSO_9s60_A_29	CSO
+canonical_dplus	P10605	oxidation	GLU	98.52	0.191	0	CSO_9s60_A_29	CSO
+canonical_dplus	B2ULS2	oxidation	ASP	97.78	0.573	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2ULS2	oxidation	TYR	98.24	0.345	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2ULS2	oxidation	ARG	98.22	0.227	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2ULS2	oxidation	TYR	97.40	0.180	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2ULS2	oxidation	LEU	98.38	0.158	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2ULS2	oxidation	PHE	98.43	0.265	0	CSO_9s7x_A_54	CSO
+canonical_dplus	B2UR15	oxidation	ARG	96.62	2.166	1	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	TYR	98.67	0.133	0	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	ASN	98.27	0.095	0	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	LEU	97.09	0.108	0	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	ARG	98.23	0.480	0	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	ILE	98.69	0.143	0	CSO_9s8y_A_52	CSO
+canonical_dplus	B2UR15	oxidation	LEU	98.42	2.006	1	CSO_9s8y_A_52	CSO
+canonical_dplus	O14717	oxidation	GLN	91.10	3.289	1	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	ARG	87.24	0.153	0	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	ARG	84.48	2.242	1	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	PHE	96.00	0.480	0	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	LYS	90.43	0.149	0	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	TYR	96.55	0.777	0	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	TYR	85.50	0.451	0	CSO_9syl_A_249	CSO
+canonical_dplus	O14717	oxidation	ASP	96.22	0.267	0	CSO_9syl_A_81	CSO
+canonical_dplus	O14717	oxidation	MET	97.94	0.284	0	CSO_9syl_A_81	CSO
+canonical_dplus	O14717	oxidation	ILE	98.50	0.173	0	CSO_9syl_A_81	CSO
+canonical_dplus	O14717	oxidation	LEU	98.75	0.104	0	CSO_9syl_A_81	CSO
+canonical_dplus	O14717	oxidation	MET	97.62	0.252	0	CSO_9syl_A_81	CSO
+canonical_dplus	Q93009	oxidation	GLU	95.10	0.623	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	ASN	92.70	3.399	1	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	LYS	93.37	0.391	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	MET	95.77	0.662	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	LYS	93.99	2.172	1	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	GLU	96.15	0.546	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	ILE	97.91	1.483	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	LYS	97.57	4.315	1	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	LEU	98.70	0.088	0	CSO_9szn_A_108	CSO
+canonical_dplus	Q93009	oxidation	LYS	97.91	1.894	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	MET	95.96	2.347	1	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	TYR	95.06	0.631	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	ILE	94.35	0.541	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	GLN	92.92	4.895	1	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	LYS	90.78	1.148	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	GLU	89.09	1.276	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	ASP	87.44	0.104	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	TYR	84.62	0.413	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	ARG	88.80	2.085	1	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	ASP	90.83	1.269	0	CSO_9szn_A_127	CSO
+canonical_dplus	Q93009	oxidation	ASN	97.97	2.218	1	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	LYS	97.24	0.285	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	ASP	97.12	0.100	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	LYS	97.26	3.175	1	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	TRP	98.69	0.326	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	LYS	98.21	0.401	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	PHE	98.53	0.156	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	ASP	97.37	0.133	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	ASP	96.15	0.217	0	CSO_9szn_A_271	CSO
+canonical_dplus	Q93009	oxidation	ASP	95.18	0.732	0	CSO_9szn_A_271	CSO
+canonical_dplus	G0YYQ5	oxidation	GLU	96.59	0.468	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	ASN	96.19	0.219	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	ARG	95.90	0.420	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	GLU	97.46	0.209	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	ARG	96.14	4.861	1	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	PHE	96.63	4.992	1	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	ARG	94.91	2.454	1	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	LYS	96.16	0.932	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	ARG	96.90	1.173	0	CSO_9tel_A_273	CSO
+canonical_dplus	G0YYQ5	oxidation	LEU	95.77	2.041	1	CSO_9tel_A_273	CSO
+canonical_dplus	D3TI84	oxidation	ILE	95.97	0.477	0	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	ASN	95.43	0.869	0	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	LYS	95.73	2.733	1	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	ASN	97.61	0.138	0	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	LEU	97.35	1.735	0	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	ILE	97.21	1.922	0	CSO_9tkv_A_25	CSO
+canonical_dplus	D3TI84	oxidation	LYS	88.99	3.116	1	CSO_9tkv_A_25	CSO
+canonical_dplus	Q06187	oxidation	ILE	94.19	0.120	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	GLU	93.23	0.210	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	TYR	97.00	0.268	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	MET	97.60	0.150	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	ASN	97.96	0.210	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	LEU	98.83	0.175	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	LEU	98.13	0.072	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	ASN	96.72	0.177	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	TYR	98.60	0.307	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	LEU	98.75	0.194	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	ARG	98.53	0.203	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	GLU	97.47	0.381	0	CSO_9zqv_A_93	CSO
+canonical_dplus	Q06187	oxidation	MET	92.39	0.191	0	CSO_9zqv_A_93	CSO
+canonical_dplus	G5ELA4	persulfide	GLN	96.22	0.464	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	TYR	98.84	0.279	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	LEU	98.79	0.223	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	GLN	88.30	1.740	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	ARG	89.54	3.130	1	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	GLU	95.91	1.161	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	ILE	98.84	0.193	0	CSS_28mt_A_21	CSS
+canonical_dplus	G5ELA4	persulfide	ILE	98.87	0.360	0	CSS_28mt_A_21	CSS
+canonical_dplus	P9WQ69	persulfide	ARG	96.91	0.698	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	HIS	92.67	0.508	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	HIS	94.39	0.124	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	LEU	95.87	1.826	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	LEU	96.09	0.398	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	HIS	96.24	0.208	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	ARG	94.96	2.792	1	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	ARG	94.02	0.456	0	CSS_9ddd_A_373	CSS
+canonical_dplus	P9WQ69	persulfide	PHE	94.30	0.386	0	CSS_9ddd_A_373	CSS
+canonical_dplus	Q72IH2	other	HIS	98.76	0.280	0	LLP_10yn_A_224	LLP
+canonical_dplus	Q72IH2	other	HIS	94.60	1.795	0	LLP_10yn_A_224	LLP
+canonical_dplus	Q72IH2	other	LEU	97.89	0.210	0	LLP_10yn_A_224	LLP
+canonical_dplus	Q72IH2	other	ARG	96.90	0.476	0	LLP_10yn_A_224	LLP
+canonical_dplus	Q72IH2	other	ARG	94.06	0.505	0	LLP_10yn_A_224	LLP
+canonical_dplus	Q94CE5	other	LYS	97.71	2.135	1	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	ASP	98.74	0.104	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	LEU	98.83	0.271	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	LEU	98.42	0.160	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	LEU	98.15	0.093	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	TYR	98.00	0.445	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q94CE5	other	MET	96.86	0.506	0	LLP_21ft_A_292	LLP
+canonical_dplus	Q0ZBA0	other	ASP	98.99	0.194	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	ILE	99.00	0.126	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	ILE	98.99	0.363	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	GLN	98.62	1.334	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	TYR	98.62	0.743	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	LEU	98.81	0.271	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	ILE	98.35	0.275	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	HIS	96.47	0.594	0	LLP_21kb_A_210	LLP
+canonical_dplus	Q0ZBA0	other	ASP	97.62	0.173	0	LLP_21kb_A_210	LLP
+canonical_dplus	A0ABQ6UBW2	other	LEU	81.27	0.424	0	LLP_26tb_A_149	LLP
+canonical_dplus	A0ABQ6UBW2	other	TRP	83.04	0.569	0	LLP_26tb_A_149	LLP
+canonical_dplus	A0ABQ6UBW2	other	LEU	77.83	0.469	0	LLP_26tb_A_149	LLP
+canonical_dplus	A0ABQ6UBW2	other	TYR	89.11	0.431	0	LLP_26tb_A_149	LLP
+canonical_dplus	A0ABQ6UBW2	other	LEU	90.76	0.426	0	LLP_26tb_A_149	LLP
+canonical_dplus	A0A7V4WV16	other	ASP	98.70	0.272	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	LEU	98.83	0.262	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	LEU	98.92	0.194	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	LEU	97.70	0.108	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	HIS	96.25	0.147	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	PHE	97.24	0.186	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	TYR	97.53	0.725	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	LYS	96.21	0.553	0	LLP_31ss_A_210	LLP
+canonical_dplus	A0A7V4WV16	other	ILE	98.47	1.976	0	LLP_31ss_A_210	LLP
+canonical_dplus	Q5LCB1	other	GLU	97.64	2.692	1	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	ILE	97.84	0.072	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	ILE	98.02	0.177	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	LEU	97.25	0.267	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	PHE	94.81	0.690	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	PHE	95.23	0.452	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	MET	95.57	1.610	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	TRP	96.93	0.488	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	ARG	96.12	0.402	0	LLP_36gy_A_42	LLP
+canonical_dplus	Q5LCB1	other	PHE	97.84	0.157	0	LLP_36gy_A_42	LLP
+canonical_dplus	A0ABZ1KN95	other	ASP	98.76	0.189	0	LLP_9aub_A_337	LLP
+canonical_dplus	A0ABZ1KN95	other	GLU	98.22	0.198	0	LLP_9aub_A_337	LLP
+canonical_dplus	A0ABZ1KN95	other	LEU	98.36	0.133	0	LLP_9aub_A_337	LLP
+canonical_dplus	A0ABZ1KN95	other	TYR	96.89	1.014	0	LLP_9aub_A_337	LLP
+canonical_dplus	A0ABZ1KN95	other	ASP	92.13	0.375	0	LLP_9aub_A_337	LLP
+canonical_dplus	P9WQ69	other	ASP	98.80	0.146	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	PHE	98.91	0.090	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	PHE	98.27	0.281	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	HIS	94.80	0.184	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	MET	90.49	0.378	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	LEU	97.78	0.056	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	ASN	93.07	0.952	0	LLP_9ddd_A_233	LLP
+canonical_dplus	P9WQ69	other	ILE	97.82	1.850	0	LLP_9ddd_A_233	LLP
+canonical_dplus	A0A7Y6F089	other	ASP	98.92	0.329	0	LLP_9gh9_A_289	LLP
+canonical_dplus	A0A7Y6F089	other	MET	98.85	0.248	0	LLP_9gh9_A_289	LLP
+canonical_dplus	A0A7Y6F089	other	ILE	98.96	0.157	0	LLP_9gh9_A_289	LLP
+canonical_dplus	A0A7Y6F089	other	MET	98.65	0.506	0	LLP_9gh9_A_289	LLP
+canonical_dplus	A0A7Y6F089	other	TYR	98.58	0.526	0	LLP_9gh9_A_289	LLP
+canonical_dplus	Q2G0V3	other	ASP	98.78	0.122	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	ILE	98.80	0.087	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	LEU	95.23	0.119	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	HIS	96.94	0.165	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	TYR	95.08	0.088	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	LEU	97.65	0.439	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	HIS	94.18	0.118	0	LLP_9j7q_A_196	LLP
+canonical_dplus	Q2G0V3	other	ASP	94.29	0.363	0	LLP_9j7q_A_196	LLP
+canonical_dplus	O15382	other	TRP	95.89	0.704	0	LLP_9lep_A_202	LLP
+canonical_dplus	O15382	other	ASN	97.32	0.443	0	LLP_9lep_A_202	LLP
+canonical_dplus	O15382	other	TYR	98.42	0.376	0	LLP_9lep_A_202	LLP
+canonical_dplus	O15382	other	LEU	98.51	0.183	0	LLP_9lep_A_202	LLP
+canonical_dplus	O15382	other	ASN	97.98	0.089	0	LLP_9lep_A_202	LLP
+canonical_dplus	O15382	other	TYR	97.46	0.180	0	LLP_9lep_A_202	LLP
+canonical_dplus	A0AAD1KUU5	other	HIS	98.75	0.171	0	LLP_9o50_A_224	LLP
+canonical_dplus	A0AAD1KUU5	other	HIS	95.24	0.362	0	LLP_9o50_A_224	LLP
+canonical_dplus	A0AAD1KUU5	other	LEU	97.86	0.207	0	LLP_9o50_A_224	LLP
+canonical_dplus	A0AAD1KUU5	other	ARG	96.86	0.150	0	LLP_9o50_A_224	LLP
+canonical_dplus	A0AAD1KUU5	other	ARG	94.39	0.880	0	LLP_9o50_A_224	LLP
+canonical_dplus	A0A443I7W9	other	ARG	98.39	0.877	0	LLP_9pep_A_295	LLP
+canonical_dplus	A0A443I7W9	other	LEU	98.25	0.223	0	LLP_9pep_A_295	LLP
+canonical_dplus	A0A443I7W9	other	ASN	97.68	0.465	0	LLP_9pep_A_295	LLP
+canonical_dplus	A0A443I7W9	other	LEU	91.36	0.487	0	LLP_9pep_A_295	LLP
+canonical_dplus	V7BIJ9	other	TYR	96.03	0.543	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	MET	97.61	2.397	1	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	GLN	98.07	4.091	1	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	ASP	98.26	0.504	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	ARG	98.58	0.332	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	ILE	96.71	0.320	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	LEU	98.48	0.202	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	MET	98.31	0.116	0	LLP_9rj1_A_48	LLP
+canonical_dplus	V7BIJ9	other	ILE	98.72	0.192	0	LLP_9rj1_A_48	LLP
+canonical_dplus	I6YG46	other	ILE	98.92	0.305	0	LLP_9t6a_A_277	LLP
+canonical_dplus	I6YG46	other	ASN	98.58	0.221	0	LLP_9t6a_A_277	LLP
+canonical_dplus	I6YG46	other	HIS	92.75	1.723	0	LLP_9t6a_A_277	LLP
+canonical_dplus	I6YG46	other	TYR	95.96	0.468	0	LLP_9t6a_A_277	LLP
+canonical_dplus	I6YG46	other	LEU	96.75	0.254	0	LLP_9t6a_A_277	LLP
+canonical_dplus	I6YG46	other	TYR	95.42	0.256	0	LLP_9t6a_A_277	LLP
+canonical_dplus	A0A1L3IA00	other	ARG	97.67	1.351	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	ASP	98.87	0.085	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	ILE	98.90	0.275	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	MET	98.80	1.974	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	ILE	98.82	0.182	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	LEU	98.62	0.403	0	LLP_9uvs_A_291	LLP
+canonical_dplus	A0A1L3IA00	other	TYR	98.36	0.537	0	LLP_9uvs_A_291	LLP
+canonical_dplus	I6TX79	other	LYS	95.37	1.514	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	ASP	98.68	0.249	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	ILE	98.86	0.238	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	ILE	97.85	0.285	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	ILE	96.16	2.131	1	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	LEU	97.92	0.143	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	LEU	95.06	1.338	0	LLP_9wro_A_293	LLP
+canonical_dplus	I6TX79	other	ILE	96.25	0.154	0	LLP_9wro_A_293	LLP
+canonical_dplus	A0A1C3YKE0	other	ASP	98.91	0.232	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	PHE	98.96	0.071	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	TYR	98.97	0.228	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	PHE	98.66	0.133	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	TRP	98.16	0.702	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	TYR	91.84	0.845	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	TYR	98.26	0.288	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	HIS	95.44	1.642	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	ILE	97.55	0.219	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A1C3YKE0	other	LEU	98.43	0.135	0	LLP_9x4u_A_222	LLP
+canonical_dplus	A0A6P5X2C9	other	MET	95.45	2.607	1	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	MET	97.08	2.170	1	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	GLU	98.07	0.218	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	ASP	97.76	0.390	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	ARG	98.31	0.229	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	ILE	96.88	0.045	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	TYR	97.26	0.577	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	MET	98.04	0.244	0	LLP_9x7y_A_50	LLP
+canonical_dplus	A0A6P5X2C9	other	ILE	98.16	0.131	0	LLP_9x7y_A_50	LLP
+canonical_dplus	P00505	other	LEU	96.23	3.398	1	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	GLN	98.72	0.440	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	TYR	98.65	0.142	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	ASN	95.16	0.218	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	MET	97.61	0.089	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	LEU	97.94	0.132	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	TYR	94.77	0.119	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	GLU	98.01	0.337	0	LLP_9yb6_A_279	LLP
+canonical_dplus	P00505	other	ARG	97.22	0.191	0	LLP_9yb6_A_279	LLP
+canonical_dplus	Q25252	methyl	MET	95.30	2.031	1	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	TYR	98.04	0.450	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ASP	98.08	0.235	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	TYR	98.29	0.413	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	PHE	98.21	0.264	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ILE	95.68	4.735	1	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ASP	94.94	0.213	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	LEU	98.85	0.152	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ILE	98.94	0.094	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ASN	98.01	1.431	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	ILE	98.61	0.179	0	M3L_9d1l_A_155	M3L
+canonical_dplus	Q25252	methyl	TYR	98.00	0.432	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ASP	98.02	0.223	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	TYR	98.22	0.365	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	PHE	98.18	0.238	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ILE	95.79	4.744	1	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ASP	95.09	0.185	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	LEU	98.86	0.151	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ILE	98.95	0.098	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ASN	98.10	1.413	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ILE	98.64	0.207	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	GLN	97.67	0.334	0	M3L_9d1l_A_156	M3L
+canonical_dplus	Q25252	methyl	ILE	94.35	0.425	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	LYS	91.37	1.568	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	LYS	87.75	0.404	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	ASP	88.64	0.062	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	GLU	82.71	2.894	1	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	TYR	91.32	0.270	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	LEU	98.51	0.192	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	ASN	98.15	0.228	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	ILE	98.55	1.271	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	ASP	96.35	0.850	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	GLU	95.92	1.172	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q25252	methyl	LEU	97.78	0.109	0	M3L_9d1l_A_537	M3L
+canonical_dplus	Q6B0K9	oxidation	GLN	86.55	2.128	1	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	LEU	88.35	0.690	0	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	LEU	91.89	0.083	0	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	HIS	84.67	1.784	0	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	GLN	91.17	2.778	1	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	ARG	83.82	4.367	1	MHO_9iux_A_62	MHO
+canonical_dplus	Q6B0K9	oxidation	LEU	90.19	0.710	0	MHO_9iux_A_62	MHO
+canonical_dplus	Q180M8	oxidation	ILE	93.28	2.201	1	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	LEU	97.58	0.138	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	ARG	96.34	0.642	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	GLN	97.59	0.174	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	GLN	98.65	0.152	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	TYR	98.35	0.273	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	ASP	97.49	0.565	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	GLN	95.16	2.666	1	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	HIS	96.77	0.490	0	MHO_9ubf_A_67	MHO
+canonical_dplus	Q180M8	oxidation	LEU	90.93	3.079	1	MHO_9ubf_A_67	MHO
+canonical_dplus	Q7PPB0	methyl	TYR	98.79	0.130	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	HIS	98.90	0.264	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ILE	97.74	0.140	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ASP	93.17	0.282	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ASN	92.75	3.958	1	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	LEU	98.55	0.245	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	PHE	98.85	0.499	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	GLN	98.04	0.497	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ARG	98.49	1.184	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ILE	98.96	0.058	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	ILE	98.88	0.109	0	MLY_9d1k_A_207	MLY
+canonical_dplus	Q7PPB0	methyl	GLU	96.92	0.224	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	ILE	98.36	0.108	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	ASP	96.59	0.363	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	HIS	97.24	1.776	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	GLN	94.86	0.121	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	GLU	82.77	1.458	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	LEU	94.73	0.489	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	PHE	85.74	0.980	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	GLN	87.36	0.343	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	GLU	90.40	0.681	0	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	ILE	82.68	3.927	1	MLY_9d1k_C_269	MLY
+canonical_dplus	Q7PPB0	methyl	GLN	82.46	2.037	1	MLY_9d1k_C_269	MLY
+canonical_dplus	Q25252	methyl	ASN	95.62	0.396	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	ASN	96.58	0.325	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	LEU	94.75	0.369	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	ASN	94.80	0.132	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	GLU	95.80	3.917	1	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	ARG	98.18	0.412	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	LEU	98.92	0.221	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	TYR	98.95	0.265	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	ILE	98.96	0.099	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	HIS	98.58	0.132	0	MLY_9d1l_A_126	MLY
+canonical_dplus	Q25252	methyl	MET	89.78	4.602	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	GLU	87.23	0.211	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LEU	92.55	0.220	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LYS	90.11	0.750	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	TRP	89.37	3.093	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LYS	90.49	4.369	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	ILE	93.80	0.373	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	ILE	94.97	0.118	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	GLU	94.36	0.343	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	ASN	93.62	2.243	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LYS	94.05	2.234	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	PHE	96.65	1.419	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LEU	96.23	0.274	0	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	ASN	94.52	2.255	1	MLY_9d1l_A_16	MLY
+canonical_dplus	Q25252	methyl	LEU	96.22	0.343	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	PHE	93.51	1.255	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	PHE	93.75	0.396	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	ILE	89.47	0.342	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	LEU	93.64	0.534	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	MET	89.73	1.750	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	MET	92.22	5.687	1	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	LEU	93.16	0.353	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	LYS	94.61	3.276	1	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	GLU	93.23	1.142	0	MLY_9d1l_A_360	MLY
+canonical_dplus	Q25252	methyl	GLU	92.84	0.446	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	LEU	97.37	0.537	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	GLU	94.28	0.726	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	MET	95.16	0.125	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	ILE	95.89	0.179	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	LYS	91.55	2.674	1	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	HIS	94.96	0.330	0	MLY_9d1l_A_396	MLY
+canonical_dplus	Q25252	methyl	LEU	97.61	0.501	0	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	GLU	94.85	0.854	0	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	MET	95.68	0.165	0	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	ILE	95.76	0.160	0	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	LYS	91.35	2.569	1	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	HIS	95.28	0.445	0	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	GLU	86.08	3.226	1	MLY_9d1l_A_398	MLY
+canonical_dplus	Q25252	methyl	GLU	96.47	2.641	1	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	GLU	97.46	0.268	0	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	TYR	98.32	0.262	0	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	LYS	98.52	0.253	0	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	ARG	97.63	1.267	0	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	LEU	98.04	0.585	0	MLY_9d1l_A_41	MLY
+canonical_dplus	Q25252	methyl	GLU	97.03	0.235	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	TYR	98.20	0.323	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	LYS	98.44	0.247	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	ARG	97.32	1.283	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	LEU	97.82	0.558	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	TYR	96.84	0.391	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	ASP	93.76	0.631	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	ASP	95.95	0.370	0	MLY_9d1l_A_46	MLY
+canonical_dplus	Q25252	methyl	ILE	85.44	0.145	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	MET	83.72	2.526	1	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	ARG	86.37	0.636	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	ARG	80.38	2.546	1	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	HIS	96.90	0.273	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	ASP	97.08	0.161	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	GLU	98.36	0.401	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	LEU	98.26	0.064	0	MLY_9d1l_A_467	MLY
+canonical_dplus	Q25252	methyl	MET	96.77	0.285	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	LYS	95.41	2.638	1	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	GLU	96.99	0.123	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	ARG	97.23	1.020	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	GLU	98.13	0.255	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	TYR	98.15	0.813	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	ILE	98.28	0.158	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	GLU	97.38	3.104	1	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	ARG	97.87	2.728	1	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	MET	98.40	0.779	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	ILE	98.82	0.055	0	MLY_9d1l_A_495	MLY
+canonical_dplus	Q25252	methyl	MET	96.50	0.195	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	ILE	97.32	0.068	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	ASP	95.85	0.379	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	GLU	92.00	0.449	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	MET	90.32	0.617	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	ASP	86.34	0.317	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	ILE	92.37	0.121	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	GLN	90.79	0.645	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	TRP	94.51	0.318	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	GLU	92.94	0.148	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	MET	92.34	1.570	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	PHE	93.79	0.111	0	MLY_9d1l_A_555	MLY
+canonical_dplus	Q25252	methyl	ASP	95.97	0.370	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	GLU	93.23	0.284	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	MET	90.87	0.754	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	ASP	87.25	0.472	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	ILE	92.71	0.049	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	GLN	91.43	2.989	1	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	TRP	95.10	0.322	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	GLU	93.29	0.072	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	MET	92.79	1.516	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	PHE	93.94	0.173	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	GLU	89.49	0.206	0	MLY_9d1l_A_557	MLY
+canonical_dplus	Q25252	methyl	GLN	91.53	2.988	1	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	TRP	95.23	0.504	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	GLU	93.45	0.059	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	MET	93.08	1.727	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	PHE	94.27	0.166	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	GLU	89.81	0.193	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	HIS	88.14	0.111	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	ARG	85.14	1.019	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	ASP	83.67	0.261	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	LEU	83.81	0.162	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	PHE	85.48	0.682	0	MLY_9d1l_A_565	MLY
+canonical_dplus	Q25252	methyl	GLU	96.07	0.926	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	LEU	98.13	0.108	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	ARG	98.57	0.266	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	PHE	98.62	0.102	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	GLN	98.16	0.563	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	ARG	97.30	4.856	1	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	TRP	97.73	0.335	0	MLY_9d1l_A_74	MLY
+canonical_dplus	Q25252	methyl	LEU	86.62	0.942	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	MET	89.26	4.878	1	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	GLU	86.99	0.333	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	LEU	92.07	0.354	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	LYS	90.52	1.363	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	TRP	89.64	3.179	1	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	LYS	89.99	3.281	1	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	ILE	93.78	0.454	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	ILE	94.86	0.366	0	MLY_9d1m_A_10	MLY
+canonical_dplus	Q25252	methyl	GLN	84.12	0.782	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	HIS	84.12	0.429	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	ARG	95.34	0.303	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	PHE	97.37	0.334	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	LEU	98.42	0.146	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	LEU	98.01	0.202	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	TYR	98.40	0.239	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	LYS	97.03	0.759	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	GLU	94.08	4.803	1	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	ASP	93.30	0.213	0	MLY_9d1m_A_265	MLY
+canonical_dplus	Q25252	methyl	LEU	92.44	0.142	0	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	LEU	85.35	0.195	0	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	GLU	83.64	4.663	1	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	GLU	89.08	0.482	0	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	ARG	83.32	3.755	1	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	ASN	75.98	2.245	1	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	PHE	84.31	0.509	0	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	PHE	96.67	0.217	0	MLY_9d1m_A_306	MLY
+canonical_dplus	Q25252	methyl	LYS	96.69	3.899	1	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	HIS	94.48	0.252	0	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	ARG	93.39	3.635	1	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	GLU	95.44	3.514	1	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	MET	97.94	0.386	0	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	TRP	97.49	0.219	0	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	ASN	96.26	0.082	0	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	ILE	98.30	0.151	0	MLY_9d1m_A_334	MLY
+canonical_dplus	Q25252	methyl	TYR	98.58	0.497	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	PHE	98.54	0.188	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	PHE	98.48	0.062	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	TRP	97.13	0.381	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	ASN	94.44	0.078	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	GLN	90.70	1.431	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	LEU	88.45	0.299	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	ARG	94.41	2.987	1	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	MET	96.38	0.496	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	LYS	96.13	3.088	1	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	GLU	97.38	2.432	1	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	ARG	97.85	0.612	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	GLU	98.36	0.221	0	MLY_9d1m_A_485	MLY
+canonical_dplus	Q25252	methyl	GLN	92.17	2.758	1	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	ASP	96.78	0.235	0	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	LEU	97.79	2.235	1	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	HIS	93.74	0.366	0	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	ARG	93.28	3.920	1	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	GLU	95.07	3.335	1	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	MET	97.51	0.363	0	MLY_9d1n_A_327	MLY
+canonical_dplus	Q25252	methyl	MET	96.51	2.460	1	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	TYR	98.47	0.415	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ASP	98.52	0.177	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	TYR	98.68	0.418	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	PHE	98.61	0.223	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ILE	96.47	4.716	1	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	LYS	95.37	2.633	1	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ASP	96.09	0.119	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	LEU	98.94	0.126	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ILE	98.98	0.128	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ASN	98.49	1.388	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	ILE	98.79	0.161	0	MLY_9d1o_A_155	MLY
+canonical_dplus	Q25252	methyl	LEU	98.67	0.105	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	LEU	98.41	0.120	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	TYR	98.64	0.337	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	GLU	95.32	2.497	1	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	ASP	94.39	0.245	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	ASN	95.28	0.534	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	ASP	97.40	0.090	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	LYS	97.85	0.388	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	ASP	98.50	0.081	0	MLY_9d1o_A_270	MLY
+canonical_dplus	Q25252	methyl	GLU	96.31	3.788	1	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	GLU	96.86	0.101	0	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	TYR	98.26	0.333	0	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	ARG	97.39	1.237	0	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	LEU	98.25	0.706	0	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	TYR	97.26	0.742	0	MLY_9d1q_A_43	MLY
+canonical_dplus	Q25252	methyl	LEU	98.64	0.151	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	GLU	98.20	0.569	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	PHE	98.73	0.174	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	LEU	98.81	0.097	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	MET	98.14	0.409	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	LYS	97.47	0.680	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	GLN	95.74	3.026	1	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	ASP	96.50	0.190	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	LEU	98.16	0.319	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	ILE	95.72	0.226	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	LYS	94.19	1.129	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	LEU	96.97	0.155	0	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	GLU	91.86	3.082	1	MLY_9d1r_A_286	MLY
+canonical_dplus	Q25252	methyl	GLN	98.98	0.279	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	MET	98.89	0.420	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	LEU	98.98	0.161	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ARG	98.74	0.243	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	TRP	98.93	0.160	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ILE	98.98	0.132	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ASN	98.58	0.490	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ASN	98.84	0.123	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ASN	97.60	0.402	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	PHE	98.89	0.180	0	MLY_9d1s_A_199	MLY
+canonical_dplus	Q25252	methyl	ILE	95.58	0.358	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	LYS	92.82	2.521	1	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	LYS	90.42	0.293	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	ASP	90.55	0.112	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	GLU	83.96	2.632	1	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	TYR	95.13	0.222	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	LEU	98.55	0.170	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	ASN	98.18	0.169	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	ILE	98.57	0.680	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	ASP	96.64	0.805	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	GLU	95.78	1.328	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q25252	methyl	LEU	97.85	0.144	0	MLY_9d1s_A_537	MLY
+canonical_dplus	Q55410	methyl	GLN	98.76	0.126	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	LEU	98.55	0.170	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ARG	98.40	1.887	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ASP	98.54	0.267	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ILE	98.92	0.060	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	PHE	98.84	0.049	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ILE	98.73	0.104	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ASN	98.65	0.328	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	TRP	98.72	0.082	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	GLU	98.67	0.391	0	MLY_9l8j_A_109	MLY
+canonical_dplus	Q55410	methyl	ARG	88.94	1.756	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	ARG	85.00	0.761	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	GLN	89.77	3.477	1	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	LEU	90.89	0.124	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	PHE	95.87	0.326	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	TYR	98.16	0.297	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	PHE	98.08	0.123	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	TYR	98.52	0.166	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	GLN	97.37	0.222	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	GLU	97.38	0.192	0	MLY_9l8j_A_214	MLY
+canonical_dplus	Q55410	methyl	MET	91.50	0.140	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	ASN	86.33	0.060	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	ILE	92.62	0.175	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	ASN	96.76	0.304	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	GLU	94.41	1.295	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	LEU	98.09	0.190	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	GLN	96.74	0.718	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	PHE	98.34	0.189	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	GLN	97.89	1.768	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	GLN	96.62	0.186	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	PHE	98.04	0.132	0	MLY_9l8j_A_24	MLY
+canonical_dplus	Q55410	methyl	GLN	97.87	2.399	1	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	ASP	95.32	0.594	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	GLN	90.23	0.487	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	ASP	88.17	3.079	1	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	ASN	97.29	0.474	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	LEU	98.15	0.124	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	ILE	94.70	0.136	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	LEU	96.09	0.245	0	MLY_9l8j_A_45	MLY
+canonical_dplus	Q55410	methyl	ASN	97.47	0.483	0	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	LEU	98.32	0.060	0	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	ILE	95.02	2.220	1	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	LEU	96.43	0.281	0	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	ASP	98.39	0.187	0	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	LEU	98.64	0.288	0	MLY_9l8j_A_54	MLY
+canonical_dplus	Q55410	methyl	ARG	85.62	0.340	0	MLY_9l8j_A_54	MLY
+canonical_dplus	A0A913ZKG6	methyl	LYS	96.67	0.156	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	LEU	95.94	1.380	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	LYS	93.24	3.337	1	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	GLU	95.59	2.150	1	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	PHE	93.92	0.444	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	LYS	92.57	0.447	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	TYR	96.30	0.121	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	PHE	92.91	0.450	0	MLY_9myp_A_162	MLY
+canonical_dplus	A0A913ZKG6	methyl	GLU	82.38	2.389	1	MLY_9myp_A_162	MLY
+canonical_dplus	Q55199	methyl	ILE	98.76	0.066	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	MET	98.37	0.383	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	LEU	98.05	0.104	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	ASN	96.90	0.194	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	ILE	98.40	0.063	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	TRP	98.63	0.399	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	ASN	97.62	0.255	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	ASP	98.31	0.417	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	LEU	98.51	0.104	0	MLY_9wp4_A_119	MLY
+canonical_dplus	Q55199	methyl	ASN	96.87	0.133	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ILE	98.41	0.090	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	TRP	98.62	0.318	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ASN	97.64	0.290	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ASP	98.29	0.444	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	LEU	98.47	0.116	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ASP	96.89	0.132	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ASN	98.66	0.280	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	ASP	93.64	3.358	1	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	LEU	97.71	0.324	0	MLY_9wp4_A_124	MLY
+canonical_dplus	Q55199	methyl	LYS	93.39	2.004	1	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	LYS	96.33	1.521	0	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	PHE	97.78	0.380	0	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	ILE	96.06	0.105	0	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	ASN	90.58	0.515	0	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	GLU	91.12	0.459	0	MLY_9wp4_A_188	MLY
+canonical_dplus	Q55199	methyl	GLU	94.60	1.123	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	GLN	97.56	0.389	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	PHE	97.14	0.389	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	MET	94.49	1.910	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	ASP	98.73	0.177	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	PHE	98.80	0.277	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	ASP	87.32	0.621	0	MLY_9wp4_A_57	MLY
+canonical_dplus	Q55199	methyl	LYS	91.32	2.183	1	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	GLU	95.45	0.966	0	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	TRP	96.43	0.289	0	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	PHE	96.98	0.388	0	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	ILE	95.56	0.264	0	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	LYS	94.97	1.648	0	MLY_9wp4_B_181	MLY
+canonical_dplus	Q55199	methyl	GLU	95.32	3.546	1	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	TRP	95.78	0.370	0	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	PHE	96.13	0.377	0	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	ILE	94.41	2.624	1	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	LYS	94.09	1.154	0	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	ASN	91.02	0.454	0	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	GLU	91.22	0.555	0	MLY_9wp4_B_183	MLY
+canonical_dplus	Q55199	methyl	MET	91.46	0.345	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	ASP	86.47	0.174	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	ASP	89.79	0.079	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	GLU	91.72	0.423	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	GLU	91.27	0.362	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	ILE	93.09	0.142	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	ASN	90.44	3.070	1	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	GLU	91.54	0.652	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	MET	91.95	1.652	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55199	methyl	LEU	97.37	0.186	0	MLY_9wp4_B_75	MLY
+canonical_dplus	Q55200	methyl	LYS	95.84	2.532	1	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	LEU	98.74	0.034	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	GLU	97.72	3.061	1	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	GLU	98.76	4.115	1	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	LEU	98.61	0.350	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	ARG	97.71	3.696	1	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	ILE	98.81	0.186	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	TRP	98.56	0.189	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	GLU	97.67	0.385	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	GLU	97.01	0.540	0	MLY_9wp7_A_111	MLY
+canonical_dplus	Q55200	methyl	ARG	97.72	0.313	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	LEU	93.14	0.261	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	ASP	94.64	0.158	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	LEU	96.75	0.100	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	GLU	92.76	2.465	1	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	ASP	96.16	0.206	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	ASP	95.29	0.725	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	GLU	95.95	0.917	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	ILE	97.55	2.123	1	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	LEU	98.05	0.048	0	MLY_9wp7_A_169	MLY
+canonical_dplus	Q55200	methyl	TYR	97.68	0.183	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	GLU	94.16	2.397	1	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ARG	92.80	0.311	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ILE	89.79	0.294	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ASP	94.41	0.304	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	LEU	97.27	0.175	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ILE	98.00	0.274	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ASP	98.47	0.186	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ASN	94.17	0.143	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	ARG	88.43	1.656	0	MLY_9wp7_A_203	MLY
+canonical_dplus	Q55200	methyl	LEU	98.23	0.125	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	PHE	97.82	0.262	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	ILE	98.83	0.052	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	TYR	98.65	0.109	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	ASN	97.47	0.260	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	GLN	89.97	3.538	1	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	ASP	86.76	0.259	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	ASN	89.11	0.352	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	LEU	95.47	0.095	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	ARG	94.12	1.265	0	MLY_9wp7_A_241	MLY
+canonical_dplus	Q55200	methyl	LEU	88.88	0.197	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	ILE	90.81	0.112	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	GLU	91.36	0.252	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	LEU	92.86	0.157	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	LEU	89.80	0.316	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	LYS	89.59	3.075	1	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	GLN	87.34	0.696	0	MLY_9wp7_A_308	MLY
+canonical_dplus	Q55200	methyl	ASP	98.52	0.082	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ARG	94.95	0.351	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ILE	97.35	0.091	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ASN	93.28	0.119	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	GLN	94.30	4.962	1	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	GLU	97.39	0.857	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	MET	96.76	0.327	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	LYS	97.49	0.835	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	LEU	98.36	0.741	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ASN	96.90	2.904	1	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ASP	98.17	0.172	0	MLY_9wp7_A_68	MLY
+canonical_dplus	Q55200	methyl	ILE	98.09	0.100	0	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	ASN	97.45	0.318	0	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	ASN	88.31	2.993	1	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	ASP	92.66	0.478	0	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	TRP	97.16	3.623	1	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	LEU	97.20	0.581	0	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	LYS	96.25	2.454	1	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	LEU	98.77	0.026	0	MLY_9wp7_A_98	MLY
+canonical_dplus	Q55200	methyl	ASN	97.01	2.689	1	MLY_9wp7_B_265	MLY
+canonical_dplus	Q55200	methyl	TYR	97.45	0.435	0	MLY_9wp7_B_265	MLY
+canonical_dplus	Q55200	methyl	ILE	97.42	0.043	0	MLY_9wp7_B_265	MLY
+canonical_dplus	Q55200	methyl	LEU	96.60	0.384	0	MLY_9wp7_B_265	MLY
+canonical_dplus	Q55200	methyl	GLU	93.53	3.190	1	MLY_9wp7_B_265	MLY
+canonical_dplus	Q55200	methyl	GLU	92.99	3.697	1	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	GLU	92.50	3.098	1	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	TYR	96.14	0.141	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	ASN	92.72	0.144	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	LEU	90.95	0.134	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	ILE	91.76	0.030	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	PHE	94.71	0.502	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	ASN	90.93	2.236	1	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	LYS	89.64	1.664	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q55200	methyl	GLU	87.28	0.261	0	MLY_9wp7_B_280	MLY
+canonical_dplus	Q7PPB0	methyl	GLU	96.78	0.357	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	98.38	0.272	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	ASP	96.27	0.170	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	HIS	96.78	0.090	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	GLN	94.24	0.388	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	GLU	82.45	3.416	1	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	93.63	0.334	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	PHE	83.52	1.229	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	GLN	86.92	1.356	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	GLU	89.29	0.768	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	82.80	0.360	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	GLN	82.59	1.296	0	MLZ_9d1k_B_269	MLZ
+canonical_dplus	Q7PPB0	methyl	PHE	98.30	0.746	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	HIS	97.64	0.130	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	PHE	95.83	0.350	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ASP	94.26	0.158	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ARG	86.23	7.510	1	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ARG	85.66	3.130	1	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ASN	91.38	0.175	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	97.43	0.081	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	GLU	96.52	0.429	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	ASP	97.11	0.626	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	98.86	0.348	0	MLZ_9d1k_B_77	MLZ
+canonical_dplus	Q7PPB0	methyl	TYR	98.84	0.254	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	HIS	98.92	0.435	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	97.85	0.054	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ASP	94.69	0.651	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ASN	94.44	0.274	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	98.59	0.233	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	PHE	98.87	0.393	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	GLN	98.13	0.403	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ARG	98.58	1.755	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	98.97	0.342	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	ILE	98.90	0.129	0	MLZ_9d1k_C_207	MLZ
+canonical_dplus	Q7PPB0	methyl	GLU	94.86	5.085	1	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	97.38	0.201	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	ARG	98.33	0.355	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	PHE	98.36	0.157	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	ASP	96.76	0.255	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	GLU	96.25	0.363	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	ASN	98.15	0.860	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	TRP	98.22	0.281	0	MLZ_9d1k_D_47	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	93.97	0.767	0	MLZ_9d1k_D_501	MLZ
+canonical_dplus	Q7PPB0	methyl	TRP	95.39	0.780	0	MLZ_9d1k_D_501	MLZ
+canonical_dplus	Q7PPB0	methyl	TYR	93.40	0.099	0	MLZ_9d1k_D_501	MLZ
+canonical_dplus	Q7PPB0	methyl	ASN	93.68	0.797	0	MLZ_9d1k_D_501	MLZ
+canonical_dplus	Q7PPB0	methyl	LEU	98.29	1.012	0	MLZ_9d1k_D_501	MLZ
+canonical_dplus	Q25252	methyl	LEU	86.50	0.399	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	MET	87.83	3.346	1	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	GLU	84.58	0.402	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	LEU	91.24	0.205	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	LYS	88.52	0.753	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	TRP	87.79	3.084	1	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	LYS	89.31	3.911	1	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	ILE	93.07	0.343	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	ILE	94.35	0.148	0	MLZ_9d1l_A_10	MLZ
+canonical_dplus	Q25252	methyl	GLN	98.97	0.236	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	MET	98.88	0.208	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.97	0.156	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	ARG	98.69	0.269	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	TRP	98.89	0.188	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	ILE	98.96	0.195	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	ASN	98.51	0.197	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	ASN	98.75	0.088	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	ASN	97.17	0.403	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	PHE	98.86	0.078	0	MLZ_9d1l_A_199	MLZ
+canonical_dplus	Q25252	methyl	LEU	94.77	0.136	0	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	LEU	89.73	2.118	1	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	GLU	86.68	3.019	1	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	GLU	91.64	0.507	0	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	ARG	87.83	1.410	0	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	ASN	81.09	0.034	0	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	MET	89.10	2.413	1	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	PHE	90.29	4.422	1	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	PHE	97.37	0.236	0	MLZ_9d1l_A_306	MLZ
+canonical_dplus	Q25252	methyl	LYS	96.05	3.896	1	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	HIS	94.22	0.323	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	ARG	92.95	0.810	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	GLU	95.01	0.804	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	MET	97.55	0.330	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	TRP	96.65	0.315	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	ASN	94.24	0.467	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	ILE	97.52	0.129	0	MLZ_9d1l_A_334	MLZ
+canonical_dplus	Q25252	methyl	ARG	98.20	1.037	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	ASP	98.34	0.228	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	ASN	95.88	0.368	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	HIS	94.87	0.778	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	ASP	94.53	0.766	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	LYS	96.97	0.556	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	GLN	97.11	0.140	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	ASP	88.74	0.437	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	PHE	81.39	0.653	0	MLZ_9d1l_A_92	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.55	0.173	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	GLU	97.98	0.479	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	PHE	98.66	0.332	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.74	0.040	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	MET	97.96	0.388	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LYS	97.07	0.571	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	GLN	95.50	3.115	1	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	ASP	96.46	0.187	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LEU	97.99	0.290	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	ILE	95.16	0.228	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LYS	93.54	0.976	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LEU	96.77	0.143	0	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	GLU	90.77	2.603	1	MLZ_9d1m_A_286	MLZ
+canonical_dplus	Q25252	methyl	LEU	96.08	0.421	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	PHE	92.74	1.411	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	PHE	92.24	0.158	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	ILE	87.69	0.101	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	LEU	92.28	1.258	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	MET	87.91	1.794	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	MET	90.90	5.413	1	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	LEU	91.67	0.524	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	LYS	94.00	0.595	0	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	GLU	92.53	2.207	1	MLZ_9d1m_A_360	MLZ
+canonical_dplus	Q25252	methyl	TRP	89.20	0.292	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	LYS	90.61	4.017	1	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	ILE	94.15	0.013	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	ILE	95.20	1.841	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	GLU	94.44	0.272	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	ASN	94.29	0.328	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	PHE	96.13	1.340	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	LEU	95.98	0.346	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	ASN	94.30	0.284	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	TYR	95.78	5.757	1	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	ARG	96.30	4.366	1	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	LEU	97.11	0.046	0	MLZ_9d1n_A_21	MLZ
+canonical_dplus	Q25252	methyl	GLU	95.67	2.649	1	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	GLU	97.19	0.325	0	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	TYR	98.04	0.291	0	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	ARG	97.11	1.363	0	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	LEU	97.84	0.690	0	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	TYR	96.64	0.468	0	MLZ_9d1n_A_43	MLZ
+canonical_dplus	Q25252	methyl	MET	95.57	0.413	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	LYS	95.07	2.496	1	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	GLU	96.47	0.159	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	ARG	97.44	0.629	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	GLU	98.15	0.188	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	TYR	97.93	0.830	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	ILE	98.14	0.098	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	GLU	97.14	3.379	1	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	ARG	96.00	4.194	1	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	MET	98.16	1.214	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	ILE	98.75	0.102	0	MLZ_9d1n_A_495	MLZ
+canonical_dplus	Q25252	methyl	ASN	85.52	2.246	1	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	TRP	96.06	0.279	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	ASP	92.88	0.119	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	ILE	93.19	0.343	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	LYS	89.73	1.449	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	ASP	86.27	0.251	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	GLU	81.86	0.725	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	TYR	93.26	0.268	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.44	0.194	0	MLZ_9d1n_A_531	MLZ
+canonical_dplus	Q25252	methyl	ASP	95.98	0.218	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	GLU	94.90	0.222	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	MET	92.26	0.600	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	ASP	87.74	0.601	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	ILE	93.42	0.191	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	GLN	90.92	2.847	1	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	TRP	94.77	0.513	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	GLU	93.32	0.145	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	MET	92.67	0.416	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	PHE	94.11	0.184	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	GLU	89.21	0.203	0	MLZ_9d1n_A_557	MLZ
+canonical_dplus	Q25252	methyl	LEU	97.90	1.163	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	GLU	95.97	1.185	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	MET	96.67	1.677	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	LYS	94.23	1.381	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	ILE	96.48	0.033	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	LYS	95.68	0.484	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	HIS	96.33	0.475	0	MLZ_9d1o_A_399	MLZ
+canonical_dplus	Q25252	methyl	GLU	96.97	1.471	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	GLU	97.84	0.342	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	TYR	98.59	0.393	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	LYS	98.72	1.238	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	LYS	98.61	1.089	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	ARG	98.27	1.445	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.57	0.127	0	MLZ_9d1o_A_41	MLZ
+canonical_dplus	Q25252	methyl	GLU	94.56	0.332	0	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.23	0.274	0	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	ARG	98.69	0.416	0	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	PHE	98.77	0.089	0	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	GLN	98.28	3.682	1	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	ARG	97.35	4.207	1	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	TRP	98.10	0.241	0	MLZ_9d1o_A_74	MLZ
+canonical_dplus	Q25252	methyl	ILE	94.43	4.389	1	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	LYS	92.84	1.192	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	LYS	90.85	1.498	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	ASP	91.26	0.044	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	GLU	85.16	0.770	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	TYR	94.76	0.341	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	LEU	98.64	0.219	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	ASN	98.36	0.212	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	ILE	98.69	1.202	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	ASP	96.40	1.091	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	GLU	96.16	1.026	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	Q25252	methyl	LEU	97.98	0.088	0	MLZ_9d1r_A_537	MLZ
+canonical_dplus	D3KU00	other	GLN	97.51	0.360	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	GLU	96.46	2.330	1	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	TYR	96.89	0.200	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	LEU	96.23	0.347	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	ASN	94.13	0.154	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	ASN	91.62	0.146	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	ASN	95.38	0.445	0	PCA_28tf_A_1	PCA
+canonical_dplus	D3KU00	other	GLN	91.78	0.398	0	PCA_28tf_A_1	PCA
+canonical_dplus	G7K7K0	other	GLN	91.61	0.632	0	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	GLU	89.82	0.250	0	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	TYR	90.70	0.268	0	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	ASN	86.34	0.221	0	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	ASN	86.36	0.678	0	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	LYS	88.88	2.105	1	PCA_9gxz_A_21	PCA
+canonical_dplus	G7K7K0	other	GLN	87.56	0.924	0	PCA_9gxz_A_21	PCA
+canonical_dplus	A0A086T4F9	other	GLU	59.73	0.588	0	PCA_9xm1_A_1	PCA
+canonical_dplus	A0A086T4F9	other	LEU	94.50	0.110	0	PCA_9xm1_A_1	PCA
+canonical_dplus	A0A086T4F9	other	ASN	93.08	1.186	0	PCA_9xm1_A_1	PCA
+canonical_dplus	A0A086T4F9	other	LEU	97.20	0.103	0	PCA_9xm1_A_1	PCA
+canonical_dplus	A0A086T4F9	other	GLU	95.29	0.381	0	PCA_9xm1_A_1	PCA
+canonical_dplus	A0ABC9N7E0	phospho	ASP	80.39	0.534	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	ARG	93.75	0.317	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	PHE	98.93	0.151	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	MET	98.46	1.499	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	ASN	96.28	0.175	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	ILE	97.21	2.274	1	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	GLU	97.33	0.420	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	TRP	98.54	0.541	0	SEP_9hi4_C_37	SEP
+canonical_dplus	A0ABC9N7E0	phospho	ASN	96.96	2.237	1	SEP_9hi4_C_37	SEP
+canonical_dplus	Q9NUL5	phospho	ASN	97.79	0.407	0	SEP_9kbo_A_249	SEP
+canonical_dplus	Q9NUL5	phospho	HIS	96.05	0.253	0	SEP_9kbo_A_249	SEP
+canonical_dplus	Q9NUL5	phospho	ILE	91.72	0.044	0	SEP_9kbo_A_249	SEP
+canonical_dplus	Q9NUL5	phospho	LEU	94.57	0.646	0	SEP_9kbo_A_249	SEP
+canonical_dplus	Q9NUL5	phospho	GLN	92.05	0.422	0	SEP_9kbo_A_249	SEP
+canonical_dplus	Q9NUL5	phospho	LEU	95.34	0.568	0	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	GLN	92.66	0.363	0	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	LEU	89.37	1.158	0	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	LEU	83.04	0.474	0	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	GLU	83.97	0.526	0	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	ASP	86.17	3.419	1	SEP_9kbo_A_256	SEP
+canonical_dplus	Q9NUL5	phospho	LEU	92.99	0.217	0	SEP_9kbo_A_256	SEP
+canonical_dplus	P15713	phospho	TYR	98.86	0.373	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	HIS	98.72	1.840	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	PHE	97.69	0.201	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	GLN	95.37	0.207	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	ASN	95.27	0.629	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	ASN	98.14	0.151	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	ARG	97.39	0.384	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	LEU	98.05	0.060	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	PHE	98.70	0.171	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	LEU	98.74	0.273	0	TPO_9gy2_A_190	TPO
+canonical_dplus	P15713	phospho	TRP	98.14	3.110	1	TPO_9gy2_A_190	TPO
+canonical_dplus	Q9NUL5	phospho	ASN	97.80	0.326	0	TPO_9kbo_A_250	TPO
+canonical_dplus	Q9NUL5	phospho	HIS	96.09	0.201	0	TPO_9kbo_A_250	TPO
+canonical_dplus	Q9NUL5	phospho	ILE	92.72	2.313	1	TPO_9kbo_A_250	TPO
+canonical_dplus	Q9NUL5	phospho	LEU	95.30	0.568	0	TPO_9kbo_A_250	TPO
+canonical_dplus	Q9NUL5	phospho	GLN	92.26	0.369	0	TPO_9kbo_A_250	TPO
+canonical_dplus	Q9NUL5	phospho	ILE	92.01	0.079	0	TPO_9kbo_A_253	TPO
+canonical_dplus	Q9NUL5	phospho	LEU	95.13	0.642	0	TPO_9kbo_A_253	TPO
+canonical_dplus	Q9NUL5	phospho	GLN	92.30	0.334	0	TPO_9kbo_A_253	TPO
+canonical_dplus	Q9NUL5	phospho	LEU	89.24	1.139	0	TPO_9kbo_A_253	TPO
+canonical_dplus	Q9NUL5	phospho	LEU	81.11	0.368	0	TPO_9kbo_A_253	TPO
+canonical_dplus	Q13177	phospho	GLU	88.78	1.805	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	GLN	86.49	0.360	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	LYS	93.33	2.431	1	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	ARG	94.20	0.605	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	MET	91.82	1.642	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	TYR	95.90	0.446	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	TRP	97.42	0.225	0	TPO_9ws3_A_179	TPO
+canonical_dplus	Q13177	phospho	MET	96.42	0.457	0	TPO_9ws3_A_179	TPO
+canonical_dplus	P05164	adduct	PHE	98.54	0.174	0	YCM_29to_B_41	YCM
+canonical_dplus	P05164	adduct	PHE	96.95	0.288	0	YCM_29to_B_41	YCM
+canonical_dplus	P05164	adduct	ARG	95.56	0.468	0	YCM_29to_B_41	YCM
+canonical_dplus	P05164	adduct	ILE	83.94	0.085	0	YCM_29to_B_41	YCM
+canonical_dplus	P05164	adduct	ARG	87.30	0.758	0	YCM_29to_B_41	YCM
+canonical_dplus	Q04UP1	adduct	LYS	94.33	2.131	1	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	ILE	98.47	0.281	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	TRP	96.53	0.496	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	ARG	94.83	0.506	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	ASN	95.51	0.142	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	GLU	94.59	4.757	1	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	TYR	98.11	0.346	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	ASN	97.86	0.230	0	YCM_9cyn_A_140	YCM
+canonical_dplus	Q04UP1	adduct	LEU	98.78	0.133	0	YCM_9cyn_A_140	YCM

@@ -113,6 +113,16 @@ if SENS:
         nr = {s for s, v in maxid.items() if v < 0.40}
         L.append(f"\nasosiy oksidlanish oqsillariga maksimal identlik ≥ 40 %: {sorted((s, round(v, 3)) for s, v in maxid.items() if v >= 0.40)}")
         block(f"sezgirlik: asosiyga < 40 % identlik ({len(nr)} sayt)", {m: [x for x in SITES[m] if x["site"] in nr] for m in MODELS})
+        # POST HOC (v7, tashqi taqriz): oldindan yozilgan o'lchov (identik / qisqa zanjir) global tekislashda qisqa peptid (38 aa) va juda uzun zanjirlar bilan
+        # o'xshashlikni sun'iy oshiradi; standart o'lchov — identik pozitsiyalar / tekislash ustunlari. Hukmni almashtirmaydi.
+        def ident_cols(a, b):
+            aln = al.align(a, b)[0]; c = aln.counts(); return c.identities / aln.length
+        maxid2 = {}
+        for s in {x["site"] for m in MODELS for x in SITES[m]}:
+            q = rd(f"{BM}/sites2/{s}/{s}_canonX.fasta"); maxid2[s] = max(ident_cols(q, p) for p in pseq.values())
+        nr2 = {s for s, v in maxid2.items() if v < 0.40}
+        L.append(f"\npost hoc: identik / tekislash ustunlari bo'yicha ≥ 40 %: {sorted((s, round(v, 3)) for s, v in maxid2.items() if v >= 0.40)}")
+        block(f"post hoc: asosiyga < 40 % identlik, identik / tekislash ustunlari ({len(nr2)} sayt)", {m: [x for x in SITES[m] if x["site"] in nr2] for m in MODELS})
 with open(f"{BM}/r44_{TAG}_sites.tsv", "w") as o:
     K = ["site", "code", "acc", "added", "nbw", "dplus", "d", "plddt", "rsa"]
     o.write("model\t" + "\t".join(K) + "\n")

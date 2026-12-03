@@ -1,12 +1,12 @@
 control	Boltz-2	Chai-1	AlphaFold 3	note
-novelty vs training cut-off: seen_exact	11	10	10	CSO+CSD verified sites (p40, same rule as Table S22)
-novelty vs training cut-off: homolog	19	19	19	CSO+CSD verified sites (p40, same rule as Table S22)
-novelty vs training cut-off: novel	0	1	1	CSO+CSD verified sites (p40, same rule as Table S22)
-contacts within 5 Å: none — catastrophic / sites	6/16	4/16	2/16	gate-passing CSO+CSD sites (p12 rule)
-contacts within 5 Å: lattice — catastrophic / sites	0/3	0/3	1/3	gate-passing CSO+CSD sites (p12 rule)
-contacts within 5 Å: ligand — catastrophic / sites	0/4	1/4	1/4	gate-passing CSO+CSD sites (p12 rule)
-density: catastrophic placements	6	5	4	PDBe 2mFo−DFc / mFo−DFc maps (p28, R35 rule)
-  deposited atoms supported, predicted not	4	3	4	
-  prediction supported (mFo−DFc ≥ +3σ)	0	0	0	
-altloc: sites with alternate conformers / catastrophic rescued by closest conformer	5 / 1	5 / 1	5 / 1	p41 (R41 rule)
-LLP covalent geometry: residues with a bond > 0.3 Å off / C2 methyl detached	21/22 / 3	0/22 / 0	0/22 / 0	p45 (R43 rule), reference: crystal median bond lengths
+novelty vs the model's training cut-off: same protein or ≥ 90 % identical before cut-off	20	19	19	verified CSO+CSD sites; rule of Table S22
+novelty vs the model's training cut-off: homologue 30–90 % only	10	10	10	verified CSO+CSD sites; rule of Table S22
+novelty vs the model's training cut-off: no homologue ≥ 30 %	0	1	1	verified CSO+CSD sites; rule of Table S22
+contacts within 5 Å: none — catastrophic / sites	6/16	4/16	2/16	sites passing the backbone gate; rule of Table S5
+contacts within 5 Å: crystal lattice only — catastrophic / sites	0/3	0/3	1/3	sites passing the backbone gate; rule of Table S5
+contacts within 5 Å: ligand — catastrophic / sites	0/4	1/4	1/4	sites passing the backbone gate; rule of Table S5
+electron density: catastrophic placements	6	5	4	PDBe 2mFo−DFc and mFo−DFc maps; rule of Table S15
+   deposited atoms supported, predicted atoms not	4	3	4	
+   predicted atoms supported (mFo−DFc ≥ +3σ)	0	0	0	
+alternate conformers: sites / catastrophic placements rescued by the closest conformer	5 / 1	5 / 1	5 / 1	rule of Table S20
+pyridoxal-lysine (all 22 verified LLP sites): bond > 0.3 Å off / C2 methyl detached	21 of 22 / 3	0 of 22 / 0	0 of 22 / 0	crystal median bond lengths as reference
