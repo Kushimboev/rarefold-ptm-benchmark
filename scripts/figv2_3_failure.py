@@ -67,7 +67,7 @@ def crop(img, pad=25, square=False):
     if square:
         cy, cx, h = (y0 + y1) // 2, (x0 + x1) // 2, max(y1 - y0, x1 - x0) // 2; y0, y1, x0, x1 = cy - h, cy + h, cx - h, cx + h
     return img[max(y0 - pad, 0):y1 + pad, max(x0 - pad, 0):x1 + pad], (max(y0 - pad, 0), max(x0 - pad, 0))
-ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); zm = mpimg.imread(f"{RD}/mho67_zoom.png"); ZW = zm.shape[0] - 1
+ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); from zoom_crop import zoom_crop; zm, zmk = zoom_crop(RD); ZW = zm.shape[1] - 1; ZH = zm.shape[0] - 1
 mk = mpimg.imread(f"{RD}/mho67_overview_mask.png"); sel = (mk[..., 0] > 0.8) & (mk[..., 1] < 0.3) & (mk[..., 2] > 0.8); sy, sx = np.where(sel); cy, cx = sy.mean() - oy, sx.mean() - ox
 HB = _json.load(open(f"{RD}/mho67_zoom_hbonds.json"))
 fig.text(0.02, 0.638, "C  Confidently wrong: no prediction puts the oxygen in the density", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
@@ -79,27 +79,31 @@ r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * 
 pl67 = float([r for r in MS.results_rows("af3") if r["site"] == "MHO_9ubf_A_67"][0]["plddt_mod"])
 a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy), xytext=(0.02, 0.08), textcoords="axes fraction", fontsize=7.3, color=INK, ha="left", va="bottom",
             arrowprops=dict(arrowstyle="-", color=INK, lw=0.7))
-for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZW))):
+for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZH))):
     fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.7, ls=(0, (3, 2))))
-a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=0.9))
+a2.add_patch(Rectangle((0, 0), ZW, ZH, fill=False, ec=INK, lw=0.9))
 # direct labels on the four oxygens (positions from a flat-colour mask of the same view)
-zmk = mpimg.imread(f"{RD}/mho67_zoom_mask.png")[..., :3]
 pos_ = {}
-for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1))):
-    mm_ = np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2); yy, xx = np.where(mm_)
+for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1)), ("t64", (0, 1, 1))):
+    yy, xx = np.where(np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2))
     if len(yy): pos_[k] = (xx.mean(), yy.mean())
-ctr_ = np.mean(list(pos_.values()), axis=0)
-for k, lab in (("exp", "crystal O"), ("boltz", "Boltz-2"), ("chai", "Chai-1"), ("af3", "AlphaFold 3")):
-    if k not in pos_: continue
-    x_, y_ = pos_[k]; dv = np.array([x_, y_]) - ctr_; dv = dv / (np.linalg.norm(dv) + 1e-9)
-    if k != "exp": dv = np.array([-1.0, dv[1] * 1.6]); dv /= np.linalg.norm(dv)   # model oxygens are labelled to the left, spread vertically
-    tx, ty = np.array([x_, y_]) + dv * 330; ha_ = "center" if k == "exp" else "right"   # model labels end left of their atom, clear of the Thr 64 label
-    if k != "exp": tx += 0.45 * 330
-    a2.annotate(lab, xy=(x_, y_), xytext=(tx, ty), fontsize=7.3, color=INK, ha=ha_, va="center", fontweight="bold" if k == "exp" else "normal",
-                bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85), arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=0, shrinkB=4))
+DEN = {r["model"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/r35_density.tsv"), delimiter="\t") if r["site"] == "MHO_9ubf_A_67"}
+from decimal import Decimal as _D, ROUND_HALF_UP as _HU
+sg = lambda v: f"{_D(str(v)).quantize(_D('0.1'), rounding=_HU)}σ".replace("-", "−")   # half-up, as in Figure S1
+LAB = {"exp": f"crystal O  {sg(DEN['af3']['dep_2fofc_mean_sigma'])}"}
+LAB.update({m: f"{NAME[m]}\n{sg(DEN[m]['pred_2fofc_mean_sigma'])}" for m in ("boltz", "chai", "af3")})
+ys_ = sorted(("boltz", "chai", "af3"), key=lambda m: pos_[m][1]); xl_ = min(pos_[m][0] for m in ys_) - 0.08 * ZW
+for n_, m in enumerate(ys_):          # model labels stacked on the left, in the vertical order of their oxygens
+    x_, y_ = pos_[m]; ty = pos_[ys_[1]][1] + (n_ - 1) * 0.17 * ZW
+    a2.annotate(LAB[m], xy=(x_, y_), xytext=(xl_, ty), fontsize=7.3, color=INK, ha="right", va="center",
+                bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85), arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=1, shrinkB=4))
+x_, y_ = pos_["exp"]
+a2.annotate(LAB["exp"], xy=(x_, y_), xytext=(x_, y_ + 0.22 * ZW), fontsize=7.3, color=INK, ha="center", va="center", fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85), arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=1, shrinkB=4))
+if "t64" in pos_: a2.text(pos_["t64"][0], pos_["t64"][1] - 0.07 * ZW, "Thr 64", fontsize=7.3, color=MUTED, ha="center", va="bottom")
 a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=5.5, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
           loc="upper left", bbox_to_anchor=(0.0, 0.03), ncol=2, frameon=False, fontsize=7.2, handletextpad=0.1, columnspacing=0.6, title="AlphaFold 3 pLDDT", title_fontsize=7.2, alignment="left")
-a2.legend(handles=[Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density, 1σ"),
+a2.legend(handles=[Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density, mesh at 1σ;\nvalue at each oxygen in the labels"),
                    Line2D([], [], ls=(0, (2, 1.5)), color="#333333", lw=1.2, label=f"H-bond to Thr 64 ({HB['hbond_N']:.1f}, {HB['hbond_OG1']:.1f} Å)")],
           loc="upper left", bbox_to_anchor=(-0.02, 0.0), ncol=1, frameon=False, fontsize=7.2, handletextpad=0.4)
 PR = list(csv.DictReader(open(f"{BASE}/benchmark/site_profile_MHO_9ubf_A_67.tsv"), delimiter="\t"))

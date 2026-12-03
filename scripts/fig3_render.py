@@ -46,7 +46,7 @@ cmd.png(f"{OUT}/mho67_overview.png", width=1500, height=1500, dpi=300, ray=1)
 v = cmd.get_view()
 base(0); cmd.set("antialias", 0); cmd.load(AF3, "m"); cmd.hide("everything"); cmd.show("spheres", "m and resi 67 and not name N+C+O"); cmd.color("0xFF00FF", "m"); cmd.set_view(v)
 cmd.png(f"{OUT}/mho67_overview_mask.png", width=1500, height=1500, dpi=300, ray=1)
-# ---------------- C, zoom ----------------
+# ---------------- C, zoom (redrawn 2026-12-03 for legibility: no surface, one neighbour, model S–O only, labels drawn in matplotlib) ----------------
 base()
 cmd.load(f"{CIF}/9ubf.cif.gz", "xtal"); cmd.remove("xtal and (hydro or solvent or not polymer)"); cmd.remove("xtal and not alt ''+A"); cmd.alter("xtal", "alt=''")
 SITE = "byres (xtal within 0.4 of (exp and name CA))"
@@ -55,42 +55,36 @@ for m in COL: cmd.load(f"{AN}/MHO_9ubf_A_67/{m}.pdb", m)
 cmd.load(f"{MAPS}/9ubf.ccp4", "map2")
 for _ in range(MESH_DOUBLE): cmd.map_double("map2")
 cmd.set("mesh_skip", MESH_SKIP); cmd.hide("everything")
-cmd.create("env", f"xtal and not ({SITE}) and byres (xtal within 11 of exp)"); cmd.hide("everything", "env")
-cmd.show("surface", "env"); cmd.set("surface_color", "grey90", "env"); cmd.set("transparency", 0.78, "env")
-nb = f"(xtal and not ({SITE}) and byres (xtal within 4.6 of (exp and not name N+C+O+CA)))"
-cmd.show("sticks", f"({nb}) and not name N+C+O"); cmd.show("sticks", f"(xtal and resi 64 and name N+CA) and (bychain ({SITE}))"); cmd.set("stick_radius", 0.11, "xtal"); cmd.color("grey70", "xtal"); cmd.set("stick_transparency", 0.15, "xtal")
-# density carved the same way around the crystal side chain and every predicted oxygen
-cmd.create("carvezone", "(exp and not name N+C+O+CA) or ((" + " or ".join(COL) + ") and name OD1)"); cmd.hide("everything", "carvezone")   # one object: PyMOL does not carve across objects
-cmd.isomesh("dens", "map2", 1.0, "carvezone", carve=1.7); cmd.color("0x555555", "dens"); cmd.set("mesh_width", 0.7)
-cmd.show("sticks", "exp and not name N+C+O"); cmd.set("stick_radius", 0.24, "exp"); cmd.color("grey30", "exp and elem C"); cmd.color("yellow", "exp and elem S"); cmd.color("0xd62728", "exp and elem O")
-cmd.show("spheres", "exp and name OD1"); cmd.set("sphere_scale", 0.34, "exp")
-for m, c in COL.items():
-    cmd.show("sticks", f"{m} and name CG+SD+CE+OD1"); cmd.set("stick_radius", 0.12, m); cmd.color("grey60", m); cmd.color("yellow", f"{m} and elem S"); cmd.color(c, f"{m} and name OD1")
-    cmd.show("spheres", f"{m} and name OD1"); cmd.set("sphere_scale", 0.29, m)
+T64 = f"(xtal and resi 64) and (bychain ({SITE}))"                       # the hydrogen-bond partner of the crystal oxygen, the only neighbour drawn
+cmd.show("sticks", f"{T64} and name N+CA+CB+OG1"); cmd.set("stick_radius", 0.10, "xtal"); cmd.color("grey70", "xtal")
+# density carved the same way around the crystal side chain and every predicted oxygen (one helper object: PyMOL does not carve across objects)
+cmd.create("carvezone", "(exp and not name N+C+O+CA) or ((" + " or ".join(COL) + ") and name OD1)"); cmd.hide("everything", "carvezone")
+cmd.isomesh("dens", "map2", 1.0, "carvezone", carve=1.6); cmd.color("0x8c8c8c", "dens"); cmd.set("mesh_width", 0.6)
+cmd.show("sticks", "exp and not name N+C+O"); cmd.set("stick_radius", 0.20, "exp"); cmd.color("grey35", "exp and elem C"); cmd.color("yellow", "exp and elem S"); cmd.color("0xd62728", "exp and elem O")
+cmd.show("spheres", "exp and name OD1"); cmd.set("sphere_scale", 0.32, "exp")
+for m, c in COL.items():          # each model: only its S–O bond and oxygen; its carbons lie on the crystal ones and only add clutter
+    cmd.show("sticks", f"{m} and name SD+OD1"); cmd.set("stick_radius", 0.09, m); cmd.color(c, m)
+    cmd.show("spheres", f"{m} and name OD1"); cmd.set("sphere_scale", 0.30, m)
 X = {k: np.array(cmd.get_coords(s))[0] for k, s in (("Oe", "exp and name OD1"), ("S", "exp and name SD"), ("CB", "exp and name CB"), ("CE", "exp and name CE"))}
 Om = [np.array(cmd.get_coords(f"{m} and name OD1"))[0] for m in COL]
 others = [np.array(p) for p in cmd.get_coords(f"(exp or {' or '.join(COL)}) and not name N+C+O")]
 sc_exp = [np.array(p_) for p_ in cmd.get_coords("exp and name CB+CG+SD+CE+OD1")]
 d = best_view([X["Oe"]] + Om + [X["S"], X["CE"]], [X["Oe"]] + Om, others, apart=(Om, sc_exp))
 cmd.orient("exp or " + " or ".join(COL)); view_down(d, X["CB"] - X["S"])
-ctr = np.array(cmd.get_coords("exp and not name N+C+O+CA")).mean(0)
-for r in cmd.get_model(nb + " and name CA").atom:     # label each neighbour at its atom nearest the site, so labels stay in frame
-    at = min(cmd.get_model(f"xtal and resi {r.resi} and not name N+C+O").atom, key=lambda q: np.linalg.norm(np.array(q.coord) - ctr))
-    if np.linalg.norm(np.array(at.coord) - ctr) > 5.0: continue      # far labels would fall off the frame
-    cmd.label(f"xtal and resi {r.resi} and name {at.name}", f'"{r.resn.capitalize()} {r.resi}"')
-cmd.set("label_size", 26)
-cmd.zoom("(exp and not name N+C+O) or " + " or ".join(COL), 2.3)
+cmd.zoom(f"(exp and not name N+C+O) or ((" + " or ".join(COL) + f") and name OD1) or ({T64} and name N+CA+CB+OG1)", 4.0)
+# a wide frame at high resolution; the figure scripts crop it from the pixels (scripts/zoom_crop.py), so the framing is exact
 for k, an in (("hbN", "N"), ("hbOG", "OG1")):
-    cmd.distance(k, "exp and name OD1", f"(xtal and resi 64 and name {an}) and (bychain ({SITE}))"); cmd.hide("labels", k); cmd.color("0x333333", k)
-cmd.set("dash_gap", 0.25); cmd.set("dash_length", 0.18); cmd.set("dash_radius", 0.05)
-dd = {an: cmd.get_distance("exp and name OD1", f"(xtal and resi 64 and name {an}) and (bychain ({SITE}))") for an in ("N", "OG1")}
-cmd.png(f"{OUT}/mho67_zoom.png", width=1500, height=1500, dpi=300, ray=1)
+    cmd.distance(k, "exp and name OD1", f"{T64} and name {an}"); cmd.hide("labels", k); cmd.color("0x333333", k)
+cmd.set("dash_gap", 0.22); cmd.set("dash_length", 0.16); cmd.set("dash_radius", 0.045)
+dd = {an: cmd.get_distance("exp and name OD1", f"{T64} and name {an}") for an in ("N", "OG1")}
+cmd.png(f"{OUT}/mho67_zoom.png", width=2600, height=2600, dpi=300, ray=1)
 json.dump({"hbond_N": round(dd["N"], 2), "hbond_OG1": round(dd["OG1"], 2)}, open(f"{OUT}/mho67_zoom_hbonds.json", "w"))
 v = cmd.get_view(); cmd.hide("everything"); cmd.set("ray_trace_mode", 0); cmd.set("antialias", 0)
 for s_, col in (("exp", "0xFF0000"), ("boltz", "0x00FF00"), ("chai", "0x0000FF"), ("af3", "0xFF00FF")):
     cmd.show("spheres", f"{s_} and name OD1"); cmd.color(col, f"{s_} and name OD1")
+cmd.show("spheres", f"{T64} and name CB"); cmd.color("0x00FFFF", f"{T64} and name CB")     # anchor for the Thr 64 label
 cmd.set("ambient", 1.0); cmd.set("direct", 0.0); cmd.set("reflect", 0.0); cmd.set("specular", 0.0); cmd.set("light_count", 1); cmd.set_view(v)
-cmd.png(f"{OUT}/mho67_zoom_mask.png", width=1500, height=1500, dpi=300, ray=1)
+cmd.png(f"{OUT}/mho67_zoom_mask.png", width=2600, height=2600, dpi=300, ray=1)
 # ---------------- D, OCS 46: crystal, Boltz-2 and AlphaFold 3 separately, same orientation ----------------
 for m in ("exp", "boltz", "af3"):
     base()
