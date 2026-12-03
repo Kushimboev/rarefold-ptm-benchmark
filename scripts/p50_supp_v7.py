@@ -49,7 +49,12 @@ for r in rows:
         r[3] = f"Buried oxidation sites: RareFold {_bu['RareFold']:.2f}, Boltz-2 {_bu['Boltz-2']:.2f}, Chai-1 {_bu['Chai-1']:.2f}, AlphaFold 3 {_bu['AlphaFold 3']:.2f} Å — all-atom models R6b-weak, RareFold R6c; exposed sites reported separately (Table S9)"
     if r and r[0] == "R30":
         r[3] = r[3].replace("13.1 %, 5.3 %, 6.0 %", f"{_c90['boltz']:.1f} %, {_c90['chai']:.1f} %, {_c90['af3']:.1f} %")
+_nc = [r for r in csv.DictReader(open(f"{B}/benchmark/noise_floor_cell.tsv"), delimiter="\t") if r["loc_added"] not in ("", "None", "nan", "NA")]
+_R25 = _st.median(float(r["loc_added"]) for r in _nc if r["same_cell"] in ("0", "False")) / _st.median(float(r["loc_added"]) for r in _nc if r["same_cell"] in ("1", "True"))
+for r in rows:
+    if r and r[0] == "R25": r[3] = r[3].replace("all 1.76", f"all {_R25:.2f}")   # external visual review: ratio from the deposited table
 for _t in cap["tables"]:
+    if _t["title"].startswith("Table S2."): _t["caption"] = _t["caption"].replace("Codes with ≥ 5 pairs in each group.", "Pairs whose ±5-residue backbones agree within 0.5 Å; codes with ≥ 5 pairs in each group.")
     if _t["title"].startswith("Table S13"): _t["caption"] = _t["caption"].replace("2 × oracle, 0.81 Å", f"2 × oracle, {2*_O:.2f} Å")
 with open(f"{S}/S10_decision_rules.tsv", "w") as o:
     for r in rows: o.write("\t".join(r) + "\n")
