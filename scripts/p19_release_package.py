@@ -88,7 +88,7 @@ for sd in sorted(glob.glob(f"{BM}/run_af3_s5_seeds/_out/*_mod/")):
 # 5. natijalar, supplement, kod, versiyalar, qoidalar
 for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/r33_*.tsv") + glob.glob(f"{BM}/r41_*.tsv") + glob.glob(f"{BM}/r43_*.tsv") + glob.glob(f"{BM}/r43_*.json") + glob.glob(f"{BM}/r42_*.json") + glob.glob(f"{BM}/neighbors_*.tsv") + glob.glob(f"{BM}/r26_*.tsv") + glob.glob(f"{BM}/r28_clash*.tsv") + glob.glob(f"{BM}/final_table_oxidation*.tsv") + glob.glob(f"{BM}/table1_ci*.tsv") + [f"{BM}/{x}" for x in ("calib_global_local.tsv", "lattice_contacts.tsv", "r30_allclass.tsv", "r31_samples.tsv", "r32_methyl_origin.tsv")] + glob.glob(f"{BM}/r3[4-9]_*.tsv") + glob.glob(f"{BM}/r3[4-9]_summary.txt"):
     if os.path.exists(f): cp(f, f"{OUT}/results/{os.path.basename(f)}")
-for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and os.path.basename(x) != "captions.json"] + [f"{B}/paper/RareFold_PTM_supplement_v6.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and not os.path.basename(x).startswith("captions")] + [f"{B}/paper/supplement/captions_v7.json", f"{B}/paper/RareFold_PTM_supplement_v7.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy|data)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
@@ -107,13 +107,50 @@ for f in glob.glob(f"{B}/patches/*"):
     if os.path.isfile(f): cp(f, f"{OUT}/code/patches/{os.path.basename(f)}")
 os.makedirs(f"{OUT}/decision_rules", exist_ok=True)
 cp(f"{B}/paper/decision_rules.md", f"{OUT}/decision_rules/decision_rules.md")
+# 6. R44 mustaqil takrorlash to'plami (2026-12-03): replication_r44/ — o'sha skriptlar RFPTM_BASE=<replication_r44 papkasi> bilan
+RB = f"{B}/r44"; RO = f"{OUT}/replication_r44"
+RS = {d for d in os.listdir(f"{RB}/benchmark/sites2") if not d.startswith("_")}   # 61 tasdiqlangan sayt; chiqarilganlar (sites2_dropped) paketga kirmaydi
+for f in glob.glob(f"{RB}/dataset/*"):
+    if os.path.isfile(f) and not os.path.islink(f) and not f.endswith("pilot_sites.json"): cp(f, f"{RO}/dataset/{os.path.basename(f)}")
+for f in ("target_verify.tsv", "target_verify_full.tsv", "noise_floor.tsv", "noise_floor_cell.tsv", "baseline_trivial.tsv", "baseline_summary.txt", "lattice_contacts.tsv"):
+    if os.path.exists(f"{RB}/benchmark/{f}"): cp(f"{RB}/benchmark/{f}", f"{RO}/dataset/{f}")
+for f in sorted(glob.glob(f"{RB}/benchmark/*.tsv") + glob.glob(f"{RB}/benchmark/*.json") + glob.glob(f"{RB}/benchmark/*summary*.txt")):
+    b_ = os.path.basename(f)
+    if b_ in ("target_verify.tsv", "target_verify_full.tsv", "noise_floor.tsv", "noise_floor_cell.tsv", "baseline_trivial.tsv", "baseline_summary.txt", "lattice_contacts.tsv", "r40_cache.json"): continue
+    if sum(1 for _ in open(f)) <= 1: continue                                   # bo'sh (faqat sarlavha) jadvallar: bir namunali run'lar qilinmagan
+    cp(f, f"{RO}/results/{b_}")
+for f in glob.glob(f"{B}/r44/p47_equivalence_test_primary_oxidation*"): cp(f, f"{RO}/results/{os.path.basename(f)}")
+for f in glob.glob(f"{RB}/benchmark/sites2/[A-Z]*/*.fasta"): cp(f, f"{RO}/inputs/fasta/" + os.path.relpath(f, f"{RB}/benchmark/sites2"))
+for f in [x for x in glob.glob(f"{RB}/benchmark/run_boltz_s5/*/mod/*.yaml") if x.split("/run_boltz_s5/")[1].split("/")[0] in RS]: cp(f, f"{RO}/inputs/boltz_yaml_5samples/{os.path.basename(f)}")
+for f in [x for x in glob.glob(f"{RB}/benchmark/run_chai_s5/*/mod/*.fasta") if x.split("/run_chai_s5/")[1].split("/")[0] in RS]: cp(f, f"{RO}/inputs/chai_fasta_5samples/{os.path.basename(f)}")
+for f in glob.glob(f"{RB}/benchmark/msa/*.a3m") + glob.glob(f"{RB}/benchmark/msa/*.fasta") + glob.glob(f"{RB}/benchmark/msa/*.json"):
+    cp(f, f"{RO}/msa/{os.path.basename(f)}")
+def rput(model, site, kind, files):
+    if site not in RS: return
+    for f in files: cp(f, f"{RO}/predictions/{model}/{site}/{kind}/{os.path.basename(f)}")
+    n["r44_" + model] = n.get("r44_" + model, 0) + (1 if files else 0)
+for f in glob.glob(f"{RB}/benchmark/run_boltz_s5/*/mod/boltz_results_*/predictions/*_mod"):
+    rput("boltz2_5samples", os.path.basename(f)[:-4], "mod", [x for x in glob.glob(f"{f}/*") if not x.endswith(".p5.pdb") and not os.path.basename(x).startswith(("pae_", "pde_"))])
+for sd in sorted(glob.glob(f"{RB}/benchmark/run_chai_s5/*/")):
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    rput("chai1_5samples", s, "mod", [x for x in glob.glob(f"{sd}mod/*") if x.endswith((".cif", ".npz", "selected.json"))])
+for sd in sorted(glob.glob(f"{RB}/benchmark/run_af3_s5/*/")):
+    s = os.path.basename(sd.rstrip("/"))
+    if s.startswith("_"): continue
+    rput("alphafold3_5samples", s, "mod", [x for x in glob.glob(f"{sd}mod/{s}_mod_*") if not x.endswith("_data.json")])
+for sd in sorted(glob.glob(f"{RB}/benchmark/run_af3_s5/_out/*_mod/")):
+    s = os.path.basename(sd.rstrip("/"))[:-4]
+    for smp in sorted(glob.glob(f"{sd}seed-*_sample-*/")):
+        rput("alphafold3_5samples", s, "mod/" + os.path.basename(smp.rstrip("/")),
+             [x for x in glob.glob(f"{smp}*") if x.endswith(("_model.cif", "summary_confidences.json"))])
 # AF3 Output Terms §5: har AF3 papkasida shartlar nusxasi + "Legally Binding Terms of Use" matni
 LBT = ("By using this information, you agree to AlphaFold 3 Output Terms of Use found at\n"
        "https://github.com/google-deepmind/alphafold3/blob/main/OUTPUT_TERMS_OF_USE.md.\n\n"
        "To request access to the AlphaFold 3 model parameters, follow the process set out at https://github.com/google-deepmind/alphafold3. "
        "You may only use these if received directly from Google. Use is subject to terms of use available at\n"
        "https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md.\n")
-for d in glob.glob(f"{OUT}/predictions/alphafold3*"):
+for d in glob.glob(f"{OUT}/predictions/alphafold3*") + glob.glob(f"{OUT}/replication_r44/predictions/alphafold3*"):
     shutil.copy(f"{B}/tools/alphafold3/OUTPUT_TERMS_OF_USE.md", f"{d}/OUTPUT_TERMS_OF_USE.md")
     open(f"{d}/Legally_Binding_Terms_of_Use.txt", "w").write(LBT)
 # xavfsizlik: vazn fayllari yo'qligini tekshir

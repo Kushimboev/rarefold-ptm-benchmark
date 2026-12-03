@@ -1,6 +1,7 @@
-<!-- Decision rules: every rule was written before the corresponding number existed; the dates are the dates
-     the rule was fixed in the version-controlled plan. Table S10 of the Supporting Information lists the same
-     rules with their outcomes. -->
+<!-- Decision rules, dated as fixed in the version-controlled plan. Rules without a mark were written before the
+     corresponding number existed; rules marked POST HOC were added afterwards and say what prompted them; corrections
+     (TUZATISH) state whether they preceded the runs. Table S10 of the Supporting Information lists the same rules,
+     in English, with their outcomes. The plan was kept in Uzbek. -->
 
 ## §5 Qaror qoidalari (natijadan OLDIN yozildi, 2026-11-21)
 - **R1 (dataset GO):** filtrdan keyin hold-out'da ≥ 150 yozuv → GO. 100–150 → rezolyutsiyani 2.5 Å ga kengaytirish.
@@ -367,3 +368,57 @@
 - **R41 (POST HOC, 2026-12-02):** muqobil konformerli oksidlanish saytlari har bir modifikatsiyalangan konformerga nisbatan baholanadi; minimum beriladi.
 - **R42 (POST HOC, 2026-12-02):** R34 ishonch tahlili sinf bo'yicha, metil-lizinsiz va har oqsil bir marta sanalib; kanonik nazorat kimyo bo'yicha;
   modifikatsiyalangan bashoratda ota atomlar siljishi; kontaktlar. Oldindan yozilgan R34 hukmlarini o'zgartirmaydi.
+- **R43 (POST HOC, 2026-12-02, yakuniy qoralamaning mustaqil o'qilishidan keyin; hukm bermaydi, faqat tavsiflaydi):** oksidlanish saytlari kontakt turi
+  bo'yicha (ligand, metall yoki boshqa zanjir; faqat panjara; kontaktsiz); ishonch tahlilida Lys va δ-pozitsiya kanonik atomlari solishtirgich sifatida;
+  halokatli saytlarda all-atom modellar orasidagi moslik; LLP kofaktorining kovalent geometriyasi (bog' uzunliklari, ideal CCD ga nisbatan). Skriptlar
+  `p42_r42_review_strata.py` (kontakt va solishtirgichlar) va `p45_r43_llp_geometry.py`. Oldindan yozilgan hukmlarni o'zgartirmaydi.
+- **R44 (OLDINDAN, 2026-12-03, run'dan oldin — mustaqil takrorlash to'plami; Shavkat tasdiqladi):** asosiy to'plam (relize ≥ 2025-07-01, 176 sayt) va uning
+  hukmlari o'zgarmaydi. **Takrorlash to'plami:** X-ray ≤ 2.0 Å, relize 2023-07-01 … 2025-06-30, tier-3 toza 2023-07-01 ga nisbatan, (UniProt, pozitsiya, kod) bo'yicha
+  eng yaxshi rezolyutsiyali vakil, asosiy to'plam kalitlari chiqariladi (218 vakil / 146 oqsil; oksidlanish 53 / 47, hammasi yangi oqsil); kirish tekshiruvi (p2j) bir xil.
+  **Modellar:** Boltz-2, Chai-1, AF3 — asosiy bilan bir xil sozlamalar (5 namuna, seed 42, ColabFold MSA, shablonsiz, monomer, top-ranked). RareFold kirmaydi
+  (o'z maqolasi: o'quv ≤ 2021-09-30, keyingi PDB — validatsiya). **Chizg'ichlar:** oracle/modal kutubxonasi 2023-07-01 dan oldingi strukturalardan; floor kod darajasida
+  o'zgarmaydi; 2 × oracle shu to'plamning o'z oracle'idan. **Birlamchi hukm (oksidlanish):** qo'shnilar ≤ 0.50 Å VA UniProt-darajali qo'shilgan atom medianasi
+  > 2 × oracle uchala modelda ⇒ "takrorlandi"; ≥ 1 modelda bajarilmasa ⇒ "takrorlanmadi"; < 10 tahlil qilinadigan oqsil yoki texnik nosozlik ⇒ "noaniq".
+  **Ikkilamchi:** halokat ulushi (klaster-CI), boshqa sinflar (≥ 10 oqsil bo'lsa o'sha qoida), ishonch tahlili pooled — asosiy jadvallarni almashtirmaydi.
+  **Pilot:** 10 sayt (6 oksidlanish, 2 metil, 2 other; seed bilan tasodifiy); faqat texnik mezonlar: ≥ 9/10 to'liq, 0 quvur xatosi, drift ≤ 0.05 Å, tahlil kodi
+  v6 Table 1 ni aynan qaytaradi, jami ≤ 3 GPU-kun; pilot saytlari yakuniy to'plamga kiradi, ilmiy natijasiga qarab qaror qilinmaydi. Hujjat: `review/35`.
+  Tashqi maslahatchi dizaynni mustaqil tekshiradi (preflight paytida); o'zgarish bo'lsa — run'dan oldin, sanali tuzatish sifatida.
+- **R44a (TUZATISH, 2026-12-03, hech bir run va natijadan OLDIN; preflight + tashqi taqriz `review/37`; Shavkat B variantni tanladi):** R44 ning quyidagi bandlari
+  almashtiriladi. (1) **Oyna:** relize 2024-01-02 … 2025-06-30 (Boltz-2 validatsiya to'plami 2023-06-01 … 2024-01-01, preprint A.1.5); tier-3 2024-01-02 ga nisbatan;
+  vakil faqat oyna ichidan (yuqori chegara; avvalgi sanoqda 11 vakil oynadan tashqarida edi); asosiy to'plam kalitlari chiqariladi; faqat X-ray.
+  (2) **Sinflar:** oksidlanish va LLP; boshqa sinflar yo'q. **Birlamchi:** CSO+CSD (+MHO bo'lsa) — uch model bir xil saytlarda. OCS — alohida ikkilamchi qatlam
+  (uch kislorod simmetrik ⇒ χ1 to'g'ri bo'lsa > 2 Å deyarli imkonsiz; Boltz-2 OD2 ni tashlaydi). LLP — ikkilamchi (v6 'other' qoidasi bilan).
+  (3) **Birlamchi hukm (CSO+CSD, har all-atom model):** (i) R34a: d = qo'shilgan atom RMSD − qo'shni distal (δ+) median, UniProt-klaster bootstrap 95 % CI pastki
+  chegarasi > 0; (ii) v6 qoidasi: qo'shnilar ≤ 0.50 Å VA UniProt-darajali qo'shilgan atom medianasi > 2 × oracle (oracle 2024-01-02 dan oldingi kutubxonadan).
+  Uchala modelda (i) va (ii) ⇒ "takrorlandi"; (i) uchalasida, (ii) ≥ 1 modelda yo'q ⇒ "qisman"; (i) ≥ 1 modelda yo'q ⇒ "takrorlanmadi";
+  biror modelda < 10 tahlil qilinadigan oqsil ⇒ "noaniq". (4) **Kirish:** p2j o'zgarmaydi (asosiy bilan paritet). (5) **GPU:** MSA qayta so'rovi saqlangan a3m bilan
+  bayt-ma-bayt bir xil; versiyalar bir xil (Table S1); Boltz-2 va AF3 bir xil GPU'da bit-ma-bit takrorlanadi, Chai-1 0.6.1 takrorlanmaydi (bir xil GPU'da namuna
+  tanlovi o'zgaradi, sayt darajasida ≤ 0.39 Å) ⇒ har model bitta karta turida; ≤ 0.05 Å drift mezoni shu o'lchov bilan almashtirildi. (6) **GPU-siz nazoratlar
+  (tavsifiy):** zichlik (R35), kontaktlar (R43), oqsil yangiligi (R40), altloc (R41). (7) **Pilot:** 10 sayt (8 oksidlanish, 2 LLP); texnik mezonlar: ≥ 9/10 to'liq,
+  0 quvur xatosi, jami ≤ 1 GPU-kun. (8) **Hisobot qoidasi — TAKLIF, natijadan oldin Shavkat bilan kelishiladi:** yaxshi ⇒ "mustaqil to'plamda takrorlandi" bo'limi;
+  yomon ⇒ yangi bo'lim yo'q, lekin da'vo torayadi va Limitations'da bir jumla; noaniq ⇒ bir jumla yoki hech narsa.
+- **R44b (TUZATISH, 2026-12-03, to'liq run va har qanday natija ko'rilishidan OLDIN; pilot texnik tekshiruvi + 2-mustaqil tashqi taqriz `review/39`):**
+  (1) **Census xatosi tuzatildi:** SIFTS, poly_seq va sayt zanjiri **auth_asym_id** bo'yicha (avval label asym — p2e dan meros; 7os5 da chain=A, auth=AAA ⇒ tier-3 o'tkazib
+  yuborilgan). Natija: CSO_9g68_A_255 chiqdi (Q2K0Z2:249 CSO 2021 da), 8oih (+5 CSD), LLP_8kdk zanjiri D. Altloc QC (`scripts/p48_r44_site_qc.py`): OCS_8qjz_A_12,
+  CSO_9ixc_B_86 — modifikatsiya faqat B/C konformerda ⇒ run'dan oldin chiqarildi (p5 baribir tashlaydi). **Yakuniy: 61 sayt — CSO+CSD 30 sayt / 23 oqsil, OCS 9, LLP 22.**
+  Pilot saytlari (9 ta qoldi) yakuniy to'plamda. **Asosiy 176 da** shu xato 3 ta tier-3-ko'rilgan saytni kiritgan (SEP_9gg7_C_7 ← 5btv 2016, MLZ_8ye8_C_7 ← 3f9y 2008,
+  CME_31df_A_91 ← 8ros 2025-01) — oksidlanish/LLP emas; asosiy to'plam muzlatilgan qoladi, v7 da og'ish + sezgirlik (ularsiz) sifatida yoziladi.
+  (2) **Baholanadigan saytlar:** har model o'zining R18 darvozasi (R18_GATE=mod, bb_window_mod ≤ 1.0 Å) va R17 to'liqligidan o'tgan CSO+CSD saytlari (v6 Table 1 kabi).
+  (3) **(i) R34a:** d = qo'shilgan atom RMSD − median(±8 qo'shni kanoniklarning distal δ+ RMSD); sayt-darajasidagi median(d), UniProt-klaster bootstrap 10 000, seed 0,
+  95 % persentil (p27 bilan aynan); o'tadi ⇔ CI pastki chegarasi > 0. **(ii):** UniProt-darajali (ikki bosqichli) median — butun yon zanjirli kanonik qo'shnilar
+  (p6b ta'rifi) ≤ 0.50 Å **VA** qo'shilgan atom > 2 × oracle_CSO+CSD; oracle_CSO+CSD = barcha tasdiqlangan R44 CSO+CSD saytlarining rmsd_oracle_added medianasi
+  (p2a: P2A_CUTOFF=20240102, P2A_TARGETS=verified) — uzluksiz, modelga bog'liq emas; kod bo'yicha oracle yonida beriladi.
+  (4) **Hukm:** uchala modelda (i) va (ii) ⇒ TAKRORLANDI; uchalasida (i), ≥ 1 modelda (ii) yo'q ⇒ QISMAN — A: qo'shnilar ≤ 0.50, lekin qo'shilgan ≤ 2×oracle;
+  B: qo'shilgan > 2×oracle, lekin qo'shnilar > 0.50; AB: ikkalasi turli modellarda; ≥ 1 modelda (i) yo'q ⇒ TAKRORLANMADI (nechta model, (ii) holati bilan);
+  biror modelda < 10 UniProt oqsil ⇒ NOANIQ.
+  (5) **Sezgirlik (yonida, hukmni almashtirmaydi):** uch model umumiy kesishmasi; asosiy oksidlanish oqsillariga < 40 % identlik (Biopython PairwiseAligner global,
+  BLOSUM62, ochish −10, uzaytirish −0.5; identik pozitsiyalar / qisqa zanjir uzunligi); faqat ko'milgan (RSA < 0.20); kontaktsiz; CSO va CSD alohida; qat'iy QC; altloc minimumi.
+  (6) **Ikkilamchi:** LLP — LLP_9ijl_A_193 va LLP_9ive_A_193 (100 % bir xil ketma-ketlik) bitta oqsil; median, > 2 Å, qo'shnilar, clash (R28), kovalent geometriya
+  (R43; p45 kristall qoldig'ini label_seq bo'yicha topishi tuzatiladi). OCS — model bo'yicha to'liqlik; Chai-1/AF3 median, > 2 Å, d.
+  (7) **Tavsifiy nazoratlar:** R40 yangilik, kontaktlar (p12 mantig'i), zichlik (R35, CSO+CSD halokatlari; xaritasi yo'qlar sanaladi), altloc (R41).
+  (8) **Birlashtirilgan (asosiy + R44) jadval alohida**, v6 jadvallarini almashtirmaydi: halokat ulushi CI, R34b ishonch nisbati, R36, R26.
+  (9) Tahlil kodi `scripts/p47_r44_analyse.py` — natija ochilishidan OLDIN commit qilinadi va asosiy to'plamda (benchmark/) sinaladi.
+  (10) Chai-1: texnik hisobotda o'quv 2021-01-12, baholash 2022-05-01…2023-01-12; keyingi validatsiya e'lon qilinmagan (release notes tekshirilmadi).
+  (11) **Hisobot qoidasi:** taklif — simmetrik 4 natija (`review/39`): har holatda R44 jadvali Results yoki SI da; TAKRORLANDI ⇒ bo'lim + Abstract jumlasi;
+  QISMAN ⇒ bo'lim, nima takrorlangani/takrorlanmagani; TAKRORLANMADI ⇒ bo'lim yoki SI + da'vo torayadi; NOANIQ ⇒ SI da qisqa. **Shavkat bilan natija ochilishidan
+  oldin yakunlanadi.** (12) Apparat: Boltz-2 + AF3 — 4090; Chai-1 — 3090 (Dominator), uzun zanjirlar host-overflow ajratuvchi bilan Dominator'da.
