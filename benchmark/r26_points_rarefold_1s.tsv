@@ -1,7 +1,6 @@
 kind	uniprot	chem	plddt	catastrophic
 ptm	P09769	adduct	93.70	1
 ptm	C3W5S0	adduct	98.60	1
-ptm	Q9NVS9	adduct	83.40	1
 ptm	Q9D6Y7	adduct	93.00	1
 ptm	Q47MA6	adduct	89.40	1
 ptm	P63165	adduct	98.50	1
@@ -99,7 +98,6 @@ ptm	Q55200	methyl	90.80	1
 ptm	Q55200	methyl	96.20	1
 ptm	Q55200	methyl	92.70	1
 ptm	Q55200	methyl	88.70	0
-ptm	P62805	methyl	21.20	1
 ptm	Q7PPB0	methyl	80.90	0
 ptm	Q7PPB0	methyl	89.40	1
 ptm	Q7PPB0	methyl	90.70	1
@@ -154,17 +152,6 @@ canonical	C3W5S0	adduct	98.81	0
 canonical	C3W5S0	adduct	98.75	0
 canonical	C3W5S0	adduct	98.58	1
 canonical	C3W5S0	adduct	98.54	1
-canonical	Q9NVS9	adduct	70.03	1
-canonical	Q9NVS9	adduct	85.49	0
-canonical	Q9NVS9	adduct	60.00	0
-canonical	Q9NVS9	adduct	52.51	0
-canonical	Q9NVS9	adduct	51.87	0
-canonical	Q9NVS9	adduct	54.08	1
-canonical	Q9NVS9	adduct	41.30	0
-canonical	Q9NVS9	adduct	49.66	1
-canonical	Q9NVS9	adduct	58.19	0
-canonical	Q9NVS9	adduct	70.49	0
-canonical	Q9NVS9	adduct	71.43	1
 canonical	Q9D6Y7	adduct	97.48	1
 canonical	Q9D6Y7	adduct	98.19	1
 canonical	Q9D6Y7	adduct	98.81	0
@@ -1435,10 +1422,6 @@ canonical	Q55200	methyl	86.16	1
 canonical	Q55200	methyl	81.26	1
 canonical	Q55200	methyl	79.59	0
 canonical	Q55200	methyl	82.41	0
-canonical	P62805	methyl	18.63	0
-canonical	P62805	methyl	20.33	0
-canonical	P62805	methyl	22.96	0
-canonical	P62805	methyl	36.91	1
 canonical	Q7PPB0	methyl	79.68	1
 canonical	Q7PPB0	methyl	65.37	0
 canonical	Q7PPB0	methyl	49.17	0

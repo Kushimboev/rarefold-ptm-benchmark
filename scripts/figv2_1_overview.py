@@ -12,7 +12,7 @@ ax = fig.add_axes([0.0, 0.47, 1.0, 0.50]); ax.set_xlim(0, 100); ax.set_ylim(0, 5
 ax.text(0.6, 49, "A  One benchmark, four steps", fontweight="bold", fontsize=9.5, color=INK, va="top")
 boxes = [
  ("1  Census of the PDB", ["212 022 PTM residues", "X-ray, ≤ 2.0 Å", "released ≥ 2025-07-01,", "after all training cut-offs", "PTM unseen at the site"],
-  "176 sites; oxidised Cys/Met:\n35 sites, 25 proteins"),
+  "173 sites; oxidised Cys/Met:\n35 sites, 25 proteins"),
  ("2  Predict", ["with the modification", "with the parent residue", "identical MSA, no templates", "5 samples (RareFold: 1),", "model's own top-ranked"],
   "RareFold · Boltz-2\nChai-1 · AlphaFold 3"),
  ("3  Measure locally", ["local residue frame", "backbone gate ≤ 1 Å (±5)", "neighbour side chains", "parent and added atoms", "residue pLDDT"],
@@ -34,7 +34,7 @@ bx.axvspan(0, ORACLE, color="#dfeee6", lw=0, zorder=0); bx.axvspan(CATA, 4.6, co
 bx.text((CATA + 4.6) / 2, 4.45, "catastrophic (> 2 Å)", ha="center", va="center", fontsize=6.8, color=MUTED)
 for v, lab in ((FLOOR, f"floor {FLOOR}"), (ORACLE, f"oracle {ORACLE}"), (GUESS, f"guess {GUESS}")):
     bx.axvline(v, color=MUTED, lw=0.9, ls="--" if v != GUESS else ":", zorder=1)
-for v, lab, ha in ((FLOOR, "floor 0.32", "right"), (ORACLE, "oracle 0.41", "left"), (GUESS, f"model-free guess {GUESS:.2f}", "right")):
+for v, lab, ha in ((FLOOR, f"floor {FLOOR:.2f}", "right"), (ORACLE, f"oracle {ORACLE:.2f}", "left"), (GUESS, f"model-free guess {GUESS:.2f}", "right")):
     bx.text(v + (0.04 if ha == "left" else -0.04), -0.75, lab, ha=ha, va="center", fontsize=7, color=MUTED)
 for j, m in enumerate(M):
     y = 3 - j; r = ci[(m, "median_rmsd_added")]; md, lo, hi = float(r["value"]), float(r["ci_lo"]), float(r["ci_hi"])
@@ -45,5 +45,5 @@ for j, m in enumerate(M):
 bx.set_yticks([3, 2, 1, 0]); bx.set_yticklabels([NAME[m] for m in M])
 bx.set_xlim(0, 4.6); bx.set_ylim(-1.2, 5.0); bx.spines["left"].set_visible(False); bx.tick_params(axis="y", length=0)
 bx.set_xlabel("Added-atom RMSD to the crystal structure (Å), oxidised Cys/Met")
-bx.set_title("B  Every model lands between the oracle and the guess", loc="left", fontweight="bold", x=-0.24, pad=4)
+bx.set_title("B  The all-atom models land between the oracle and the guess", loc="left", fontweight="bold", x=-0.24, pad=4)
 save(fig, "fig1_overview"); print("ok")

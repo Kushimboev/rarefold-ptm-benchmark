@@ -1,7 +1,6 @@
 model	site	uniprot	chem	code	rmsd_added	plddt_added_atoms	plddt_residue_atoms	plddt_residue_main
 chai	CME_10ga_A_49	P09769	adduct	CME	0.578	82.16	89.53	89.50
 chai	CME_29sj_B_15	C3W5S0	adduct	CME	0.461	79.26	89.96	90.00
-chai	CME_31df_A_91	Q9NVS9	adduct	CME	2.249	73.91	86.01	86.00
 chai	CME_44nr_A_72	Q9D6Y7	adduct	CME	1.682	76.86	85.81	85.80
 chai	CME_9efp_A_17	P24280	adduct	CME	0.978	76.13	88.04	88.00
 chai	CME_9iok_A_133	Q47MA6	adduct	CME	1.190	68.27	84.17	84.20
@@ -151,7 +150,6 @@ chai	YCM_29to_B_41	P05164	adduct	YCM	4.025	70.56	83.03	83.00
 chai	YCM_9cyn_A_140	Q04UP1	adduct	YCM	2.971	82.20	91.17	91.20
 af3	CME_10ga_A_49	P09769	adduct	CME	1.672	84.30	91.51	91.50
 af3	CME_29sj_B_15	C3W5S0	adduct	CME	2.282	77.89	89.21	89.20
-af3	CME_31df_A_91	Q9NVS9	adduct	CME	1.115	82.46	91.02	91.00
 af3	CME_44nr_A_72	Q9D6Y7	adduct	CME	1.712	74.98	86.50	86.50
 af3	CME_9efp_A_17	P24280	adduct	CME	1.271	82.35	90.86	90.90
 af3	CME_9iok_A_133	Q47MA6	adduct	CME	4.611	66.56	81.12	81.10

@@ -1,7 +1,6 @@
 site	chem	neighbor_sc_rmsd_median	n_residues
 CME_10ga_A_49	adduct	0.215	13
 CME_29sj_B_15	adduct	0.221	15
-CME_31df_A_91	adduct	0.306	11
 CME_44nr_A_72	adduct	0.247	11
 CME_9efp_A_17	adduct	0.547	11
 CME_9iok_A_133	adduct	0.226	15

@@ -1,9 +1,9 @@
 model	class	sites (proteins)	added atoms, median (Å)	neighbours, whole side chain (Å)	neighbours, distal atoms (Å) [95 % CI]	added − distal per site, median (Å) [95 % CI]	R34a	catastrophic at pLDDT ≥ 90: PTM (n)	distal canonical atoms (n)	ratio [95 % CI]	R34b
 RareFold	oxidised Cys/Met	28 (20)	2.94	2.12	2.99 [2.75–3.15]	+0.40 [-0.53, +0.78]	—	82 % (17)	75.0 % (164)	1.1 [0.9–1.4]	descriptive
-RareFold	all classes	127 (55)	4.30	2.10	2.98 [2.88–3.09]	+1.53 [+0.94, +1.84]	—	93 % (54)	77.3 % (626)	1.2 [1.1–1.3]	descriptive
+RareFold	all classes	125 (53)	4.33	2.10	3.00 [2.89–3.13]	+1.53 [+0.94, +1.97]	—	93 % (54)	77.4 % (623)	1.2 [1.1–1.3]	descriptive
 Boltz-2	oxidised Cys/Met	32 (24)	1.51	0.24	0.38 [0.31–0.54]	+1.22 [+0.80, +1.68]	gap upheld	33 % (24)	14.2 % (239)	2.3 [1.1–4.0]	higher
-Boltz-2	all classes	151 (68)	2.29	0.21	0.37 [0.33–0.40]	+1.78 [+1.36, +2.16]	—	46 % (83)	13.1 % (1136)	3.5 [2.3–4.6]	higher
+Boltz-2	all classes	150 (67)	2.32	0.21	0.36 [0.33–0.40]	+1.80 [+1.40, +2.17]	—	46 % (82)	13.0 % (1127)	3.6 [2.6–4.6]	higher
 Chai-1	oxidised Cys/Met	34 (25)	1.34	0.25	0.38 [0.32–0.53]	+0.83 [+0.43, +1.46]	gap upheld	25 % (20)	6.7 % (224)	3.7 [0.6–10.2]	not shown (CI includes 1)
-Chai-1	all classes	150 (66)	1.70	0.22	0.38 [0.33–0.40]	+1.30 [+0.81, +1.49]	—	25 % (56)	5.3 % (972)	4.7 [1.8–8.5]	higher
+Chai-1	all classes	149 (65)	1.69	0.22	0.38 [0.33–0.40]	+1.29 [+0.81, +1.46]	—	25 % (56)	5.3 % (968)	4.7 [1.8–8.7]	higher
 AlphaFold 3	oxidised Cys/Met	33 (24)	1.19	0.23	0.35 [0.31–0.42]	+0.81 [+0.46, +1.53]	gap upheld	23 % (26)	7.8 % (230)	2.9 [0.7–5.3]	not shown (CI includes 1)
-AlphaFold 3	all classes	150 (66)	1.58	0.21	0.36 [0.31–0.39]	+1.18 [+0.60, +1.36]	—	24 % (85)	6.0 % (973)	3.9 [1.6–6.9]	higher
+AlphaFold 3	all classes	149 (65)	1.58	0.21	0.36 [0.31–0.39]	+1.18 [+0.59, +1.36]	—	24 % (84)	5.9 % (965)	4.0 [1.5–7.0]	higher

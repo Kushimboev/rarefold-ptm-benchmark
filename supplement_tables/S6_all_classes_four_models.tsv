@@ -1,26 +1,26 @@
 model	class	sites	UniProt	floor (Å)	oracle (Å)	model, site median (Å)	model, UniProt median (Å)	modal (Å)	S	> 2 Å (%)
-RareFold	adduct	12	10	0.85	1.00	5.33	5.33	2.76	-1.27	100
-RareFold	methyl	66	7	0.81	0.94	4.34	4.30	4.24	0.16	91
-RareFold	other	16	16	0.36	0.66	12.45	12.45	2.74	-4.68	94
-RareFold	oxidation	28	20	0.32	0.41	2.94	2.65	4.37	0.17	82
-RareFold	persulfide	2	2	0.24	0.17	4.64	4.64	1.51	-2.32	100
-RareFold	phospho	3	3	0.30	0.29	2.33	2.33	0.60	-5.70	67
+RareFold	adduct	11	9	0.85	1.16	5.48	5.48	2.68	-1.64	100
+RareFold	methyl	65	6	0.81	0.87	4.34	4.41	4.68	0.13	91
+RareFold	other	16	16	0.36	0.54	12.45	12.45	2.74	-4.42	94
+RareFold	oxidation	28	20	0.32	0.40	2.94	2.65	2.52	-0.39	82
+RareFold	persulfide	2	2	0.24	0.17	4.64	4.64	1.43	-2.54	100
+RareFold	phospho	3	3	0.30	0.28	2.33	2.33	0.60	-5.54	67
 Boltz-2	acetyl	1	1	2.05	0.75	9.02	9.02	1.93	nan	100
-Boltz-2	adduct	13	11	0.85	1.00	2.23	2.23	2.76	0.60	54
-Boltz-2	methyl	73	6	0.81	0.94	2.37	2.76	4.24	0.72	58
-Boltz-2	other	23	23	0.36	0.66	4.91	4.91	2.74	-1.05	87
-Boltz-2	oxidation	32	24	0.32	0.41	1.51	1.51	4.37	0.61	41
-Boltz-2	persulfide	2	2	0.24	0.17	0.68	0.68	1.51	0.62	0
-Boltz-2	phospho	7	4	0.30	0.29	1.27	1.01	0.60	-0.07	14
-Chai-1	adduct	13	11	0.85	1.00	1.68	1.68	2.76	0.61	46
-Chai-1	methyl	73	6	0.81	0.94	2.17	2.08	4.24	0.69	55
-Chai-1	other	21	21	0.36	0.66	1.09	1.09	2.74	0.71	5
-Chai-1	oxidation	34	25	0.32	0.41	1.34	1.43	4.37	0.75	29
-Chai-1	persulfide	2	2	0.24	0.17	0.69	0.69	1.51	0.61	0
-Chai-1	phospho	7	4	0.30	0.29	0.88	0.78	0.60	0.04	14
-AlphaFold 3	adduct	13	11	0.85	1.00	1.71	1.71	2.76	0.62	38
-AlphaFold 3	methyl	73	6	0.81	0.94	2.12	2.12	4.24	0.71	55
-AlphaFold 3	other	22	22	0.36	0.66	0.60	0.60	2.74	1.01	0
-AlphaFold 3	oxidation	33	24	0.32	0.41	1.19	1.14	4.37	0.72	30
-AlphaFold 3	persulfide	2	2	0.24	0.17	0.38	0.38	1.51	0.84	0
-AlphaFold 3	phospho	7	4	0.30	0.29	0.68	0.69	0.60	-0.03	14
+Boltz-2	adduct	12	10	0.85	1.16	2.31	2.31	2.68	0.44	58
+Boltz-2	methyl	73	6	0.81	0.87	2.37	2.76	4.68	0.66	58
+Boltz-2	other	23	23	0.36	0.54	4.91	4.91	2.74	-1.04	87
+Boltz-2	oxidation	32	24	0.32	0.40	1.51	1.51	2.52	0.40	41
+Boltz-2	persulfide	2	2	0.24	0.17	0.68	0.68	1.43	0.59	0
+Boltz-2	phospho	7	4	0.30	0.28	1.27	1.01	0.60	-0.07	14
+Chai-1	adduct	12	10	0.85	1.16	1.54	1.44	2.68	0.75	42
+Chai-1	methyl	73	6	0.81	0.87	2.17	2.08	4.68	0.69	55
+Chai-1	other	21	21	0.36	0.54	1.09	1.09	2.74	0.67	5
+Chai-1	oxidation	34	25	0.32	0.40	1.34	1.43	2.52	0.49	29
+Chai-1	persulfide	2	2	0.24	0.17	0.69	0.69	1.43	0.58	0
+Chai-1	phospho	7	4	0.30	0.28	0.88	0.78	0.60	-0.28	14
+AlphaFold 3	adduct	12	10	0.85	1.16	1.73	1.73	2.68	0.65	42
+AlphaFold 3	methyl	73	6	0.81	0.87	2.12	2.12	4.68	0.69	55
+AlphaFold 3	other	22	22	0.36	0.54	0.60	0.60	2.74	0.97	0
+AlphaFold 3	oxidation	33	24	0.32	0.40	1.19	1.14	2.52	0.53	30
+AlphaFold 3	persulfide	2	2	0.24	0.17	0.38	0.38	1.43	0.83	0
+AlphaFold 3	phospho	7	4	0.30	0.28	0.68	0.69	0.60	-0.24	14

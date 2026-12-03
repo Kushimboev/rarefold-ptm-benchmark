@@ -34,3 +34,4 @@ r44/benchmark/run_*/
 r44/benchmark/msa/*.a3m
 r44/benchmark/msa/*.part
 r44/benchmark/msa/*.tar.gz
+r44/benchmark/msa/ct_*.txt

@@ -1,18 +1,18 @@
 model	subset	PTM catastrophic at pLDDT ≥ 90 (n)	counting each protein once (proteins)	matched canonical atoms (n)	ratio [95 % CI]
-Boltz-2	all classes	46 % (83)	34 % (33)	13.1 % (1136)	3.5 [2.30–4.60]
-Boltz-2	all classes without methyl-lysine	32 % (34)	31 % (27)	12.1 % (547)	2.7 [1.44–4.10]
+Boltz-2	all classes	46 % (82)	35 % (32)	13.0 % (1127)	3.6 [2.60–4.60]
+Boltz-2	all classes without methyl-lysine	33 % (33)	33 % (26)	11.9 % (538)	2.8 [1.60–4.32]
 Boltz-2	oxidised Cys/Met	33 % (24)	32 % (19)	14.2 % (239)	2.3 [1.10–4.00]
 Boltz-2	methyl-lysine	55 % (49)	47 % (6)	14.1 % (589)	3.9 [3.05–7.88]
-Boltz-2	adduct	38 % (8)	36 % (7)	17.3 % (98)	2.2 [0.00–4.49]
-Chai-1	all classes	25 % (56)	21 % (46)	5.3 % (972)	4.7 [1.80–8.50]
-Chai-1	all classes without methyl-lysine	17 % (47)	16 % (42)	6.7 % (490)	2.5 [0.84–5.19]
+Boltz-2	adduct	43 % (7)	42 % (6)	16.9 % (89)	2.5 [0.54–5.31]
+Chai-1	all classes	25 % (56)	21 % (46)	5.3 % (968)	4.7 [1.80–8.70]
+Chai-1	all classes without methyl-lysine	17 % (47)	16 % (42)	6.6 % (486)	2.6 [0.73–5.25]
 Chai-1	oxidised Cys/Met	25 % (20)	23 % (16)	6.7 % (224)	3.7 [0.60–10.20]
 Chai-1	methyl-lysine	67 % (9)	78 % (4)	3.9 % (482)	16.9 [7.86–49.07]
 Chai-1	other (LLP, PCA)	5 % (20)	5 % (20)	5.5 % (145)	0.9 [0.00–4.17]
-Chai-1	adduct	50 % (4)	50 % (4)	9.8 % (82)	5.1 (too few sites for an interval)
-AlphaFold 3	all classes	24 % (85)	12 % (55)	6.0 % (973)	3.9 [1.60–6.90]
-AlphaFold 3	all classes without methyl-lysine	12 % (60)	8 % (49)	7.6 % (525)	1.5 [0.41–2.77]
+Chai-1	adduct	50 % (4)	50 % (4)	9.0 % (78)	5.6 (too few sites for an interval)
+AlphaFold 3	all classes	24 % (84)	12 % (54)	5.9 % (965)	4.0 [1.50–7.00]
+AlphaFold 3	all classes without methyl-lysine	12 % (59)	8 % (48)	7.5 % (517)	1.6 [0.37–2.98]
 AlphaFold 3	oxidised Cys/Met	23 % (26)	15 % (19)	7.8 % (230)	2.9 [0.70–5.30]
 AlphaFold 3	methyl-lysine	52 % (25)	46 % (6)	4.0 % (448)	12.9 [6.79–18.57]
 AlphaFold 3	other (LLP, PCA)	0 % (21)	0 % (21)	4.6 % (153)	0 (no catastrophic PTM placement)
-AlphaFold 3	adduct	20 % (5)	20 % (5)	10.7 % (84)	1.9 [0.00–6.49]
+AlphaFold 3	adduct	25 % (4)	25 % (4)	10.5 % (76)	2.4 (too few sites for an interval)

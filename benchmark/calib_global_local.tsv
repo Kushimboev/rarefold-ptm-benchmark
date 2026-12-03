@@ -1,7 +1,6 @@
 model	site	code	plddt	global_added	global_ca	local_added	gate
 rarefold	CME_10ga_A_49	CME	93.7	4.775	1.19	5.725	1
 rarefold	CME_29sj_B_15	CME	98.6	3.115	1.35	3.154	1
-rarefold	CME_31df_A_91	CME	83.4	2.423	1.39	3.047	1
 rarefold	CME_44nr_A_72	CME	93.0	8.836	0.95	8.529	1
 rarefold	CME_9efp_A_17	CME	66.0	6.024	1.55	3.565	0
 rarefold	CME_9iok_A_133	CME	89.4	2.401	3.13	3.241	1
@@ -165,7 +164,6 @@ rarefold	YCM_29to_B_41	YCM	58.6	8.365	2.13	8.462	1
 rarefold	YCM_9cyn_A_140	YCM	90.6	6.652	5.08	5.484	1
 boltz	CME_10ga_A_49	CME	88.6	1.648	1.42	1.397	1
 boltz	CME_29sj_B_15	CME	97.0	2.712	1.34	3.407	1
-boltz	CME_31df_A_91	CME	90.2	1.847	0.59	1.937	1
 boltz	CME_44nr_A_72	CME	85.3	2.508	0.7	2.092	1
 boltz	CME_9efp_A_17	CME	95.0	1.391	2.49	1.416	1
 boltz	CME_9iok_A_133	CME	93.2	3.246	2.61	3.476	1

@@ -4,18 +4,18 @@ CSD_45pc_A_152	CSD	OK	oksid Cys/Met	oxidation	1	159	seen	1.02	0.119	0.726	2	2	1	
 CSD_9i5f_A_149	CSD	OK	oksid Cys/Met	oxidation	1	330	seen	0.574	0.125	0.415	2	2	1		95.8			0.277	0.445	2.013	0.918	0.089	1		0.089	0.089
 CSD_9wbe_A_169	CSD	OK	oksid Cys/Met	oxidation	1	395	seen	1.302	0.39	0.961	2	2	1		94.7			0.277	0.445	2.013	0.453	0.168	1		0.168	0.168
 CSD_9ygx_A_109	CSD	eksperimental qoldiq topilmadi																								
-CSO_28uw_A_43	CSO	OK	oksid Cys/Met	oxidation	0	236	seen	0.227	0.084	0.148	1	1	1		98.7			0.319	0.411	4.37	1.046	0.082	1		0.082	0.082
-CSO_29to_B_38	CSO	OK	oksid Cys/Met	oxidation	1	467	seen	2.383	0.196	1.385	1	1	1		82.9			0.319	0.411	4.37	0.502	0.189	1		0.189	0.189
-CSO_34cm_A_25	CSO	OK	oksid Cys/Met	oxidation	1	220	seen	2.38	0.371	1.407	1	1	1		97.5			0.319	0.411	4.37	0.503	0.127	1		0.127	0.127
-CSO_9g3w_A_131	CSO	OK	oksid Cys/Met	oxidation	0	194	seen	0.533	0.108	0.32	1	1	1		91.2			0.319	0.411	4.37	0.969	0.224	1		0.224	0.224
-CSO_9gtw_A_938	CSO	OK	oksid Cys/Met	oxidation	0	952	seen	0.686	0.194	0.426	1	1	1		87.1			0.319	0.411	4.37	0.931	0.175	1		0.175	0.175
-CSO_9mlj_A_156	CSO	OK	oksid Cys/Met	oxidation	1	306	seen	2.479	0.133	1.435	1	1	1		98.2			0.319	0.411	4.37	0.478	0.129	1		0.129	0.129
-CSO_9mlj_A_22	CSO	OK	oksid Cys/Met	oxidation	1	306	seen	2.544	0.916	1.648	1	1	1		98.7			0.319	0.411	4.37	0.461	0.136	1		0.136	0.136
-CSO_9mvo_A_145	CSO	OK	oksid Cys/Met	oxidation	1	305	seen	2.427	0.267	1.418	1	1	1		98.5			0.319	0.411	4.37	0.491	0.113	1		0.113	0.113
-CSO_9qan_A_460	CSO	OK	oksid Cys/Met	oxidation	1	597	seen	2.319	0.155	1.345	1	1	1		96.0			0.319	0.411	4.37	0.518	0.294	1		0.294	0.294
-CSO_9qw5_A_36	CSO	OK	oksid Cys/Met	oxidation	1	302	seen	0.429	0.308	0.353	1	1	1		98.7			0.319	0.411	4.37	0.995	0.156	1		0.156	0.156
-CSO_9syl_A_244	CSO	OK	oksid Cys/Met	oxidation	0	348	seen	2.334	0.134	1.352	1	1	1		90.4			0.319	0.411	4.37	0.514	0.22	1		0.22	0.22
-CSO_9tc2_A_71	CSO	OK	oksid Cys/Met	oxidation	1	189	seen	0.502	0.147	0.314	1	1	1		86.1			0.319	0.411	4.37	0.977	0.121	1		0.121	0.121
-CSO_9vwy_A_114	CSO	OK	oksid Cys/Met	oxidation	1	317	seen	0.225	0.117	0.161	1	1	1		94.2			0.319	0.411	4.37	1.047	0.115	1		0.115	0.115
+CSO_28uw_A_43	CSO	OK	oksid Cys/Met	oxidation	0	236	seen	0.227	0.084	0.148	1	1	1		98.7			0.319	0.398	2.516	1.081	0.082	1		0.082	0.082
+CSO_29to_B_38	CSO	OK	oksid Cys/Met	oxidation	1	467	seen	2.383	0.196	1.385	1	1	1		82.9			0.319	0.398	2.516	0.063	0.189	1		0.189	0.189
+CSO_34cm_A_25	CSO	OK	oksid Cys/Met	oxidation	1	220	seen	2.38	0.371	1.407	1	1	1		97.5			0.319	0.398	2.516	0.064	0.127	1		0.127	0.127
+CSO_9g3w_A_131	CSO	OK	oksid Cys/Met	oxidation	0	194	seen	0.533	0.108	0.32	1	1	1		91.2			0.319	0.398	2.516	0.936	0.224	1		0.224	0.224
+CSO_9gtw_A_938	CSO	OK	oksid Cys/Met	oxidation	0	952	seen	0.686	0.194	0.426	1	1	1		87.1			0.319	0.398	2.516	0.864	0.175	1		0.175	0.175
+CSO_9mlj_A_156	CSO	OK	oksid Cys/Met	oxidation	1	306	seen	2.479	0.133	1.435	1	1	1		98.2			0.319	0.398	2.516	0.017	0.129	1		0.129	0.129
+CSO_9mlj_A_22	CSO	OK	oksid Cys/Met	oxidation	1	306	seen	2.544	0.916	1.648	1	1	1		98.7			0.319	0.398	2.516	-0.013	0.136	1		0.136	0.136
+CSO_9mvo_A_145	CSO	OK	oksid Cys/Met	oxidation	1	305	seen	2.427	0.267	1.418	1	1	1		98.5			0.319	0.398	2.516	0.042	0.113	1		0.113	0.113
+CSO_9qan_A_460	CSO	OK	oksid Cys/Met	oxidation	1	597	seen	2.319	0.155	1.345	1	1	1		96.0			0.319	0.398	2.516	0.093	0.294	1		0.294	0.294
+CSO_9qw5_A_36	CSO	OK	oksid Cys/Met	oxidation	1	302	seen	0.429	0.308	0.353	1	1	1		98.7			0.319	0.398	2.516	0.985	0.156	1		0.156	0.156
+CSO_9syl_A_244	CSO	OK	oksid Cys/Met	oxidation	1	348	seen	2.334	0.134	1.352	1	1	1		90.4			0.319	0.398	2.516	0.086	0.22	1		0.22	0.22
+CSO_9tc2_A_71	CSO	OK	oksid Cys/Met	oxidation	1	189	seen	0.502	0.147	0.314	1	1	1		86.1			0.319	0.398	2.516	0.951	0.121	1		0.121	0.121
+CSO_9vwy_A_114	CSO	OK	oksid Cys/Met	oxidation	1	317	seen	0.225	0.117	0.161	1	1	1		94.2			0.319	0.398	2.516	1.082	0.115	1		0.115	0.115
 CSO_9yfr_A_109	CSO	eksperimental qoldiq topilmadi																								
-OCS_9pwm_A_152	OCS	OK	oksid Cys/Met	oxidation	1	159	seen	1.457	0.17	1.037	3	2	0		97.8			0.315	0.28800000000000003	2.1195	0.362	0.221	1		0.221	0.221
+OCS_9pwm_A_152	OCS	OK	oksid Cys/Met	oxidation	1	159	seen	1.457	0.17	1.037	3	2	0		97.8			0.315	0.28800000000000003	2.074	0.345	0.221	1		0.221	0.221

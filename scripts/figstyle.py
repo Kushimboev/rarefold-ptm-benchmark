@@ -11,7 +11,7 @@ COL = {"rarefold": "#eb6834", "boltz": "#2a78d6", "chai": "#1baf7a", "af3": "#e8
 MK = {"rarefold": "s", "boltz": "o", "chai": "^", "af3": "D"}
 INK, MUTED, GRID, PALE = "#1f1f1e", "#6b6a64", "#e6e5e0", "#f2f1ec"
 EXP = "#6a3d9a"   # 2026-12-02: oksidlangan Cys/Met, faqat eksperiment rasmlari (Fig. 2) uchun urg'u rangi; model ranglariga o'xshamaydi
-FLOOR, ORACLE, GUESS, CATA = 0.32, 0.41, 4.37, 2.0   # 2026-12-02: guess hold-out saytlarda (avval 4.17)
+FLOOR, ORACLE, GUESS, CATA = 0.32, 0.4, 2.52, 2.0   # v7 (2026-12-03): kutubxona auth-zanjir tuzatishidan keyin (v6: 0.32, 0.41, 4.37)
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.titlesize": 9.5, "axes.labelsize": 9,
                      "xtick.labelsize": 8.5, "ytick.labelsize": 8.5, "legend.fontsize": 8, "axes.edgecolor": MUTED,
                      "axes.labelcolor": INK, "xtick.color": MUTED, "ytick.color": INK, "axes.spines.top": False,

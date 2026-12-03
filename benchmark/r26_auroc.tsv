@@ -1,5 +1,5 @@
 model	n_ptm	auroc_ptm	ci_lo	ci_hi	n_canon	auroc_canon	ci_lo_c	ci_hi_c	verdict
-rarefold	127	0.512	0.342	0.698	1665	0.537	0.509	0.582	ishonch yon zanjirda umuman ma'lumot bermaydi
-boltz	151	0.654	0.579	0.771	1943	0.712	0.67	0.756	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)
-chai	150	0.687	0.595	0.792	1953	0.856	0.809	0.891	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)
-af3	150	0.726	0.609	0.864	1947	0.869	0.828	0.902	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)
+rarefold	125	0.507	0.329	0.697	1650	0.539	0.51	0.587	ishonch yon zanjirda umuman ma'lumot bermaydi
+boltz	150	0.655	0.576	0.771	1932	0.713	0.668	0.756	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)
+chai	149	0.686	0.595	0.778	1942	0.856	0.806	0.89	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)
+af3	149	0.726	0.605	0.869	1936	0.869	0.829	0.9	HUKM YO'Q — PTM CI keng (yuqori >= 0.70): 'ajratmaydi' deb ham, 'ajratadi' deb ham bo'lmaydi (qoida faqat bir tomonni belgilaydi)

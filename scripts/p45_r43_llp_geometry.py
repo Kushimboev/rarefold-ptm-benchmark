@@ -16,7 +16,8 @@ def bonds(path, chain=None, num=None):
     out = []
     for ch in gemmi.read_structure(path)[0]:
         for res in ch:
-            if res.name == "LLP" and (num is None or (ch.name == chain and res.seqid.num == num)):
+            # v7 (tashqi audit): kristallda num = label_seq_id; zanjir auth (R44) yoki label asym (asosiy) bo'lishi mumkin
+            if res.name == "LLP" and (num is None or ((ch.name == chain or res.subchain == chain) and res.label_seq == num)):
                 a = {x.name: x.pos for x in res}; out.append({f"{x}-{y}": a[x].dist(a[y]) for x, y in BONDS if x in a and y in a})
     return out
 xt = []

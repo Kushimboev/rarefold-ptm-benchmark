@@ -2,7 +2,6 @@ kind	uniprot	chem	resname	plddt	rmsd	catastrophic
 ptm	P0C6L3	acetyl	-	84.40	-	1
 ptm	P09769	adduct	-	87.80	-	0
 ptm	C3W5S0	adduct	-	97.70	-	0
-ptm	Q9NVS9	adduct	-	90.90	-	0
 ptm	Q9D6Y7	adduct	-	86.40	-	1
 ptm	P24280	adduct	-	93.40	-	0
 ptm	Q47MA6	adduct	-	93.40	-	1
@@ -168,15 +167,6 @@ canonical_dplus	C3W5S0	adduct	MET	94.01	4.680	1
 canonical_dplus	C3W5S0	adduct	ILE	96.38	2.140	1
 canonical_dplus	C3W5S0	adduct	GLU	97.42	3.738	1
 canonical_dplus	C3W5S0	adduct	LEU	96.11	0.418	0
-canonical_dplus	Q9NVS9	adduct	TRP	98.24	0.172	0
-canonical_dplus	Q9NVS9	adduct	PHE	97.31	0.312	0
-canonical_dplus	Q9NVS9	adduct	GLU	96.05	0.385	0
-canonical_dplus	Q9NVS9	adduct	GLU	96.20	0.833	0
-canonical_dplus	Q9NVS9	adduct	GLN	95.22	3.637	1
-canonical_dplus	Q9NVS9	adduct	ASP	92.87	0.316	0
-canonical_dplus	Q9NVS9	adduct	ILE	96.50	0.115	0
-canonical_dplus	Q9NVS9	adduct	GLU	93.87	0.753	0
-canonical_dplus	Q9NVS9	adduct	ASN	96.57	2.240	1
 canonical_dplus	Q9D6Y7	adduct	GLN	96.90	2.224	1
 canonical_dplus	Q9D6Y7	adduct	MET	96.00	2.255	1
 canonical_dplus	Q9D6Y7	adduct	PHE	98.47	0.354	0

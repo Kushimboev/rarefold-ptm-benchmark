@@ -2,7 +2,7 @@ site	ok	reason
 ALY_23ag_B_6	1	
 CME_10ga_A_49	1	
 CME_29sj_B_15	1	
-CME_31df_A_91	1	
+CME_31df_A_91	0	v7: tier-3 cut-off'dan oldin ko'rilgan (8ros 2025-01-29); census label/auth zanjir xatosi (R44b (1))
 CME_44nr_A_72	1	
 CME_9efp_A_17	1	
 CME_9ih9_C_264	0	nishon kodi CME ketma-ketlikda yo'q: ['CSO', 'CSO']
@@ -134,7 +134,7 @@ MLY_9wp7_A_98	1
 MLY_9wp7_B_265	1	
 MLY_9wp7_B_280	1	
 MLZ_21ee_B_9	1	
-MLZ_8ye8_C_7	1	
+MLZ_8ye8_C_7	0	v7: tier-3 cut-off'dan oldin ko'rilgan (3f9y 2008); census label/auth zanjir xatosi (R44b (1))
 MLZ_9d1k_B_269	1	
 MLZ_9d1k_B_77	1	
 MLZ_9d1k_C_207	1	
@@ -172,7 +172,7 @@ PTR_9mq5_B_5	1
 PTR_9ua8_B_3	0	standart qoldiq NCAA sifatida: HIS (raqamlash/entity mos emas)
 PTR_9ua8_B_4	0	standart qoldiq NCAA sifatida: VAL (raqamlash/entity mos emas)
 SEP_8rs8_E_6	1	
-SEP_9gg7_C_7	1	
+SEP_9gg7_C_7	0	v7: tier-3 cut-off'dan oldin ko'rilgan (5btv 2016); census label/auth zanjir xatosi (R44b (1))
 SEP_9hi4_C_37	1	
 SEP_9kbo_A_249	1	
 SEP_9kbo_A_256	1	

@@ -3,32 +3,32 @@ CME_10fv_A_49	10fv	A	49	CME	oksid Cys/Met	20260715	1.8	P09769	127	177	1	clean	1	
 CME_10ga_A_49	10ga	A	49	CME	oksid Cys/Met	20260715	1.6	P09769	127	177	1	clean	1	68.6	0.411	0	adduct
 LLP_10li_A_80	10li	A	80	LLP	boshqa	20260211	1.67	Q8ZNC4	80	478	0	seen	0	53.9	0.228	0	other
 PTR_10pj_A_191	10pj	A	191	PTR	fosfo	20260610	1.59	O60674	1007	316	0	seen	0	110.7	0.421	0	phospho
-PTR_10pj_A_192	10pj	A	192	PTR	fosfo	20260610	1.59	O60674	1008	316	0	seen	0	110.7	0.421	0	phospho
+PTR_10pj_A_192	10pj	A	192	PTR	fosfo	20260610	1.59	O60674	1008	316	0	seen	0	75.9	0.289	0	phospho
 PTR_10pj_B_191	10pj	B	191	PTR	fosfo	20260610	1.59	O60674	1007	316	0	seen	0	125.0	0.475	0	phospho
-PTR_10pj_B_192	10pj	B	192	PTR	fosfo	20260610	1.59	O60674	1008	316	0	seen	0	125.0	0.475	0	phospho
+PTR_10pj_B_192	10pj	B	192	PTR	fosfo	20260610	1.59	O60674	1008	316	0	seen	0	60.4	0.23	0	phospho
 CSO_10qh_A_504	10qh	A	504	CSO	oksid Cys/Met	20260225	1.56	Q73QH2	516	531	0	clean	1	2.1	0.013	1	oxidation
 FTR_10sb_C_5	10sb	C	5	FTR	boshqa	20260603	1.828				0	unknown	0				other
-MLY_10ux_A_125	10ux	A	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	67.4	0.286	0	methyl
+MLY_10ux_A_125	10ux	A	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	20.5	0.087	1	methyl
 MLY_10ux_A_71	10ux	A	71	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	67.4	0.286	0	methyl
-MLY_10ux_B_125	10ux	B	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	48.2	0.204	0	methyl
+MLY_10ux_B_125	10ux	B	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	109.2	0.463	0	methyl
 MLY_10ux_B_71	10ux	B	71	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	48.2	0.204	0	methyl
-MLY_10ux_C_125	10ux	C	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	42.5	0.18	1	methyl
+MLY_10ux_C_125	10ux	C	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	118.1	0.501	0	methyl
 MLY_10ux_C_71	10ux	C	71	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	42.5	0.18	1	methyl
-MLY_10ux_D_125	10ux	D	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	103.5	0.439	0	methyl
+MLY_10ux_D_125	10ux	D	125	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	123.3	0.522	0	methyl
 MLY_10ux_D_71	10ux	D	71	MLY	metil/atsetil	20260805	1.9			167	1	unknown	0	103.5	0.439	0	methyl
 LLP_10yn_A_224	10yn	A	224	LLP	boshqa	20260520	1.65	Q72IH2	226	405	0	clean	1	0.0	0.0	1	other
 LLP_10yn_B_224	10yn	B	224	LLP	boshqa	20260520	1.65	Q72IH2	226	405	0	clean	1	0.0	0.0	1	other
 LLP_10zb_A_224	10zb	A	224	LLP	boshqa	20260520	1.8	Q72IH2	226	405	0	clean	1	0.0	0.0	1	other
 TPO_11gv_A_160	11gv	A	160	TPO	fosfo	20260902	1.59	P24941	160	298	0	seen	0	0.0	0.0	1	phospho
-MSE_11kp_A_145	11kp	A	145	MSE	boshqa	20260812	1.48	A0A7R7JK61	144	172	1	clean	1	120.4	0.537	0	SeMet(control)
-MSE_11kp_A_156	11kp	A	156	MSE	boshqa	20260812	1.48	A0A7R7JK61	155	172	1	clean	1	120.4	0.537	0	SeMet(control)
+MSE_11kp_A_145	11kp	A	145	MSE	boshqa	20260812	1.48	A0A7R7JK61	144	172	1	clean	1	1.2	0.005	1	SeMet(control)
+MSE_11kp_A_156	11kp	A	156	MSE	boshqa	20260812	1.48	A0A7R7JK61	155	172	1	clean	1	4.8	0.022	1	SeMet(control)
 MSE_11kp_A_2	11kp	A	2	MSE	boshqa	20260812	1.48	A0A7R7JK61	1	172	1	clean	1	120.4	0.537	0	SeMet(control)
 CSO_12lg_A_231	12lg	A	231	CSO	oksid Cys/Met	20261104	1.352	P65168	341	422	0	clean	1	23.6	0.141	1	oxidation
 M3L_12yu_B_4	12yu	B	4	M3L	metil/atsetil	20260923	1.5			15	1	unknown	0	38.6	0.164	1	methyl
 MSE_13ct_A_18	13ct	A	18	MSE	boshqa	20260715	1.91	D5AT91	31	111	1	seen	0	174.7	0.78	0	SeMet(control)
-MSE_13ct_A_2	13ct	A	2	MSE	boshqa	20260715	1.91			111	1	unknown	0	174.7	0.78	0	SeMet(control)
-MSE_13ct_A_39	13ct	A	39	MSE	boshqa	20260715	1.91	D5AT91	52	111	1	seen	0	174.7	0.78	0	SeMet(control)
-MSE_13ct_A_41	13ct	A	41	MSE	boshqa	20260715	1.91	D5AT91	54	111	1	seen	0	174.7	0.78	0	SeMet(control)
+MSE_13ct_A_2	13ct	A	2	MSE	boshqa	20260715	1.91			111	1	unknown	0				SeMet(control)
+MSE_13ct_A_39	13ct	A	39	MSE	boshqa	20260715	1.91	D5AT91	52	111	1	seen	0	67.3	0.3	0	SeMet(control)
+MSE_13ct_A_41	13ct	A	41	MSE	boshqa	20260715	1.91	D5AT91	54	111	1	seen	0	1.1	0.005	1	SeMet(control)
 CSD_13ct_A_42	13ct	A	42	CSD	oksid Cys/Met	20260715	1.91	D5AT91	55	111	1	clean	1	54.8	0.328	0	oxidation
 KCX_13ld_A_129	13ld	A	129	KCX	boshqa	20260610	1.9	P10724	129	388	0	seen	0	0.0	0.0	1	carbamyl
 LLP_13ld_A_39	13ld	A	39	LLP	boshqa	20260610	1.9	P10724	39	388	0	seen	0	0.0	0.0	1	other
@@ -69,13 +69,13 @@ SEP_28uw_B_14	28uw	B	14	SEP	fosfo	20260902	1.4				0	unknown	0				phospho
 MLZ_29iw_GA_98	29iw	GA	98	MLZ	metil/atsetil	20260930	1.77				0	unknown	0				methyl
 HIC_29iw_KA_245	29iw	KA	245	HIC	boshqa	20260930	1.77				0	unknown	0				other
 PTR_29rx_A_191	29rx	A	191	PTR	fosfo	20260729	1.8	O60674	1007	316	0	seen	0	111.5	0.424	0	phospho
-PTR_29rx_A_192	29rx	A	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	111.5	0.424	0	phospho
+PTR_29rx_A_192	29rx	A	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	119.5	0.454	0	phospho
 PTR_29rx_B_191	29rx	B	191	PTR	fosfo	20260729	1.8	O60674	1007	316	0	seen	0	94.4	0.359	0	phospho
-PTR_29rx_B_192	29rx	B	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	94.4	0.359	0	phospho
+PTR_29rx_B_192	29rx	B	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	59.7	0.227	0	phospho
 PTR_29rx_C_191	29rx	C	191	PTR	fosfo	20260729	1.8	O60674	1007	316	0	seen	0	130.3	0.495	0	phospho
-PTR_29rx_C_192	29rx	C	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	130.3	0.495	0	phospho
+PTR_29rx_C_192	29rx	C	192	PTR	fosfo	20260729	1.8	O60674	1008	316	0	seen	0	104.4	0.397	0	phospho
 PTR_29ry_A_191	29ry	A	191	PTR	fosfo	20260729	1.75	O60674	1007	316	0	seen	0	123.8	0.471	0	phospho
-PTR_29ry_A_192	29ry	A	192	PTR	fosfo	20260729	1.75	O60674	1008	316	0	seen	0	123.8	0.471	0	phospho
+PTR_29ry_A_192	29ry	A	192	PTR	fosfo	20260729	1.75	O60674	1008	316	0	seen	0	99.7	0.379	0	phospho
 CME_29sj_B_15	29sj	B	15	CME	oksid Cys/Met	20260415	1.86	C3W5S0	8	193	1	clean	1	29.9	0.179	1	adduct
 CME_29sl_B_15	29sl	B	15	CME	oksid Cys/Met	20260415	2.0	C3W5S0	8	193	1	clean	1	29.1	0.174	1	adduct
 ALY_29tm_A_103	29tm	A	103	ALY	metil/atsetil	20260909	1.7				0	unknown	0				acetyl
@@ -186,32 +186,32 @@ SEP_8rs8_E_6	8rs8	E	6	SEP	fosfo	20250716	1.31	Q5UIP0	2265	11	1	clean	1	4.3	0.028
 SEP_8rs8_F_6	8rs8	F	6	SEP	fosfo	20250716	1.31	Q5UIP0	2265	11	1	clean	1	3.2	0.021	1	phospho
 SEP_8rs8_G_6	8rs8	G	6	SEP	fosfo	20250716	1.31	Q5UIP0	2265	11	1	clean	1	2.1	0.014	1	phospho
 SEP_8rs8_H_6	8rs8	H	6	SEP	fosfo	20250716	1.31	Q5UIP0	2265	11	1	clean	1	4.7	0.03	1	phospho
-MSE_8v9s_A_1	8v9s	A	1	MSE	boshqa	20250716	1.86			114	1	unknown	0	19.6	0.088	1	SeMet(control)
-MSE_8v9s_A_109	8v9s	A	109	MSE	boshqa	20250716	1.86			114	1	unknown	0	19.6	0.088	1	SeMet(control)
+MSE_8v9s_A_1	8v9s	A	1	MSE	boshqa	20250716	1.86			114	1	unknown	0				SeMet(control)
+MSE_8v9s_A_109	8v9s	A	109	MSE	boshqa	20250716	1.86			114	1	unknown	0				SeMet(control)
 MSE_8v9s_A_33	8v9s	A	33	MSE	boshqa	20250716	1.86	P03689	129	114	1	clean	1	19.6	0.088	1	SeMet(control)
-MSE_8v9s_A_68	8v9s	A	68	MSE	boshqa	20250716	1.86	P03689	164	114	1	clean	1	19.6	0.088	1	SeMet(control)
-MSE_8v9s_A_89	8v9s	A	89	MSE	boshqa	20250716	1.86	P03689	185	114	1	clean	1	19.6	0.088	1	SeMet(control)
+MSE_8v9s_A_68	8v9s	A	68	MSE	boshqa	20250716	1.86	P03689	164	114	1	clean	1	24.7	0.11	1	SeMet(control)
+MSE_8v9s_A_89	8v9s	A	89	MSE	boshqa	20250716	1.86	P03689	185	114	1	clean	1	10.8	0.048	1	SeMet(control)
 MLZ_8ye8_C_7	8ye8	C	7	MLZ	metil/atsetil	20250716	1.90001382876	P62805	21	12	1	clean	1	42.8	0.181	1	methyl
-MSE_8yia_A_109	8yia	A	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	33.5	0.15	1	SeMet(control)
-MSE_8yia_A_125	8yia	A	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	33.5	0.15	1	SeMet(control)
-MSE_8yia_A_144	8yia	A	144	MSE	boshqa	20251022	1.43			148	1	unknown	0	33.5	0.15	1	SeMet(control)
-MSE_8yia_A_3	8yia	A	3	MSE	boshqa	20251022	1.43			148	1	unknown	0	33.5	0.15	1	SeMet(control)
+MSE_8yia_A_109	8yia	A	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	13.4	0.06	1	SeMet(control)
+MSE_8yia_A_125	8yia	A	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_A_144	8yia	A	144	MSE	boshqa	20251022	1.43			148	1	unknown	0				SeMet(control)
+MSE_8yia_A_3	8yia	A	3	MSE	boshqa	20251022	1.43			148	1	unknown	0				SeMet(control)
 MSE_8yia_A_67	8yia	A	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	33.5	0.15	1	SeMet(control)
-MSE_8yia_B_109	8yia	B	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	86.1	0.384	0	SeMet(control)
-MSE_8yia_B_125	8yia	B	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	86.1	0.384	0	SeMet(control)
-MSE_8yia_B_144	8yia	B	144	MSE	boshqa	20251022	1.43	A0A1B4XBH4	142	148	1	clean	1	86.1	0.384	0	SeMet(control)
+MSE_8yia_B_109	8yia	B	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_B_125	8yia	B	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_B_144	8yia	B	144	MSE	boshqa	20251022	1.43	A0A1B4XBH4	142	148	1	clean	1	148.2	0.661	0	SeMet(control)
 MSE_8yia_B_3	8yia	B	3	MSE	boshqa	20251022	1.43	A0A1B4XBH4	1	148	1	clean	1	86.1	0.384	0	SeMet(control)
-MSE_8yia_B_67	8yia	B	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	86.1	0.384	0	SeMet(control)
-MSE_8yia_C_109	8yia	C	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	52.2	0.233	0	SeMet(control)
-MSE_8yia_C_125	8yia	C	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	52.2	0.233	0	SeMet(control)
-MSE_8yia_C_144	8yia	C	144	MSE	boshqa	20251022	1.43			148	1	unknown	0	52.2	0.233	0	SeMet(control)
-MSE_8yia_C_3	8yia	C	3	MSE	boshqa	20251022	1.43			148	1	unknown	0	52.2	0.233	0	SeMet(control)
+MSE_8yia_B_67	8yia	B	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	26.3	0.118	1	SeMet(control)
+MSE_8yia_C_109	8yia	C	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_C_125	8yia	C	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_C_144	8yia	C	144	MSE	boshqa	20251022	1.43			148	1	unknown	0				SeMet(control)
+MSE_8yia_C_3	8yia	C	3	MSE	boshqa	20251022	1.43			148	1	unknown	0				SeMet(control)
 MSE_8yia_C_67	8yia	C	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	52.2	0.233	0	SeMet(control)
-MSE_8yia_D_109	8yia	D	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	111.2	0.496	0	SeMet(control)
-MSE_8yia_D_125	8yia	D	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	111.2	0.496	0	SeMet(control)
-MSE_8yia_D_144	8yia	D	144	MSE	boshqa	20251022	1.43	A0A1B4XBH4	142	148	1	clean	1	111.2	0.496	0	SeMet(control)
+MSE_8yia_D_109	8yia	D	109	MSE	boshqa	20251022	1.43	A0A1B4XBH4	107	148	1	clean	1	7.9	0.035	1	SeMet(control)
+MSE_8yia_D_125	8yia	D	125	MSE	boshqa	20251022	1.43	A0A1B4XBH4	123	148	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_8yia_D_144	8yia	D	144	MSE	boshqa	20251022	1.43	A0A1B4XBH4	142	148	1	clean	1	84.9	0.379	0	SeMet(control)
 MSE_8yia_D_3	8yia	D	3	MSE	boshqa	20251022	1.43	A0A1B4XBH4	1	148	1	clean	1	111.2	0.496	0	SeMet(control)
-MSE_8yia_D_67	8yia	D	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	111.2	0.496	0	SeMet(control)
+MSE_8yia_D_67	8yia	D	67	MSE	boshqa	20251022	1.43	A0A1B4XBH4	65	148	1	clean	1	29.2	0.13	1	SeMet(control)
 LLP_9aub_A_337	9aub	A	337	LLP	boshqa	20250702	1.49	A0ABZ1KN95	329	538	0	clean	1	2.4	0.01	1	other
 YCM_9b25_A_85	9b25	A	85	YCM	oksid Cys/Met	20250827	1.45	P03372	381	251	1	seen	0	9.3	0.056	1	adduct
 YCM_9b25_B_85	9b25	B	85	YCM	oksid Cys/Met	20250827	1.45	P03372	381	251	1	seen	0	31.5	0.189	1	adduct
@@ -394,22 +394,22 @@ MLY_9d1t_A_557	9d1t	A	557	MLY	metil/atsetil	20250813	1.45	Q25252	557	570	0	clean
 MLY_9d1t_A_565	9d1t	A	565	MLY	metil/atsetil	20250813	1.45	Q25252	565	570	0	clean	1	126.4	0.536	0	methyl
 MLY_9d1t_A_74	9d1t	A	74	MLY	metil/atsetil	20250813	1.45	Q25252	74	570	0	clean	1	32.6	0.138	1	methyl
 MLZ_9d1t_A_92	9d1t	A	92	MLZ	metil/atsetil	20250813	1.45	Q25252	92	570	0	clean	1	31.2	0.132	1	methyl
-MSE_9d7j_A_1	9d7j	A	1	MSE	boshqa	20250702	1.39			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9d7j_A_1	9d7j	A	1	MSE	boshqa	20250702	1.39			271	0	unknown	0				SeMet(control)
 MSE_9d7j_A_128	9d7j	A	128	MSE	boshqa	20250702	1.39	Q97TU5	108	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9d7j_A_21	9d7j	A	21	MSE	boshqa	20250702	1.39			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9d7j_A_21	9d7j	A	21	MSE	boshqa	20250702	1.39			271	0	unknown	0				SeMet(control)
 MSE_9d7j_A_237	9d7j	A	237	MSE	boshqa	20250702	1.39	Q97TU5	217	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9d7j_B_1	9d7j	B	1	MSE	boshqa	20250702	1.39			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9d7j_B_1	9d7j	B	1	MSE	boshqa	20250702	1.39			271	0	unknown	0				SeMet(control)
 MSE_9d7j_B_128	9d7j	B	128	MSE	boshqa	20250702	1.39	Q97TU5	108	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9d7j_B_21	9d7j	B	21	MSE	boshqa	20250702	1.39			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9d7j_B_21	9d7j	B	21	MSE	boshqa	20250702	1.39			271	0	unknown	0				SeMet(control)
 MSE_9d7j_B_237	9d7j	B	237	MSE	boshqa	20250702	1.39	Q97TU5	217	271	0	clean	1	0.0	0.0	1	SeMet(control)
 LLP_9ddd_A_233	9ddd	A	233	LLP	boshqa	20250730	2.0	P9WQ69	233	417	0	clean	1	7.6	0.032	1	other
 CSS_9ddd_A_373	9ddd	A	373	CSS	oksid Cys/Met	20250730	2.0	P9WQ69	373	417	0	clean	1	9.0	0.054	1	persulfide
 LLP_9ddd_B_233	9ddd	B	233	LLP	boshqa	20250730	2.0	P9WQ69	233	417	0	clean	1	5.5	0.023	1	other
 CSS_9ddd_B_373	9ddd	B	373	CSS	oksid Cys/Met	20250730	2.0	P9WQ69	373	417	0	clean	1	6.4	0.039	1	persulfide
 MSE_9dy3_A_113	9dy3	A	113	MSE	boshqa	20250709	1.3	Q9HU18	133	311	0	seen	0	0.0	0.0	1	SeMet(control)
-MSE_9dy3_A_128	9dy3	A	128	MSE	boshqa	20250709	1.3	Q9HU18	148	311	0	seen	0	0.0	0.0	1	SeMet(control)
-MSE_9dy3_A_170	9dy3	A	170	MSE	boshqa	20250709	1.3	Q9HU18	190	311	0	seen	0	0.0	0.0	1	SeMet(control)
-MSE_9dy3_A_199	9dy3	A	199	MSE	boshqa	20250709	1.3	Q9HU18	219	311	0	seen	0	0.0	0.0	1	SeMet(control)
+MSE_9dy3_A_128	9dy3	A	128	MSE	boshqa	20250709	1.3	Q9HU18	148	311	0	seen	0	8.5	0.038	1	SeMet(control)
+MSE_9dy3_A_170	9dy3	A	170	MSE	boshqa	20250709	1.3	Q9HU18	190	311	0	seen	0	1.2	0.005	1	SeMet(control)
+MSE_9dy3_A_199	9dy3	A	199	MSE	boshqa	20250709	1.3	Q9HU18	219	311	0	seen	0	2.4	0.011	1	SeMet(control)
 MSE_9dy3_A_217	9dy3	A	217	MSE	boshqa	20250709	1.3	Q9HU18	237	311	0	seen	0	0.0	0.0	1	SeMet(control)
 MSE_9dy3_A_240	9dy3	A	240	MSE	boshqa	20250709	1.3	Q9HU18	260	311	0	seen	0	0.0	0.0	1	SeMet(control)
 MSE_9dy3_A_285	9dy3	A	285	MSE	boshqa	20250709	1.3	Q9HU18	305	311	0	seen	0	0.0	0.0	1	SeMet(control)
@@ -418,34 +418,34 @@ KCX_9dyp_A_179	9dyp	A	179	KCX	boshqa	20251119	1.5	A0ACM8DFF4	179	468	0	clean	1	0
 KCX_9dyp_B_179	9dyp	B	179	KCX	boshqa	20251119	1.5	A0ACM8DFF4	179	468	0	clean	1	0.0	0.0	1	carbamyl
 KCX_9dyp_C_179	9dyp	C	179	KCX	boshqa	20251119	1.5	A0ACM8DFF4	179	468	0	clean	1	0.0	0.0	1	carbamyl
 KCX_9dyp_D_179	9dyp	D	179	KCX	boshqa	20251119	1.5	A0ACM8DFF4	179	468	0	clean	1	0.0	0.0	1	carbamyl
-MSE_9e0s_A_1	9e0s	A	1	MSE	boshqa	20250827	1.98			185	1	unknown	0	122.8	0.548	0	SeMet(control)
+MSE_9e0s_A_1	9e0s	A	1	MSE	boshqa	20250827	1.98			185	1	unknown	0				SeMet(control)
 MSE_9e0s_A_127	9e0s	A	127	MSE	boshqa	20250827	1.98	Q2PHA2	251	185	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9e0s_A_171	9e0s	A	171	MSE	boshqa	20250827	1.98	Q2PHA2	295	185	1	clean	1	91.8	0.41	0	SeMet(control)
 MSE_9e0s_A_174	9e0s	A	174	MSE	boshqa	20250827	1.98	Q2PHA2	298	185	1	clean	1	52.2	0.233	0	SeMet(control)
 MSE_9e0s_A_4	9e0s	A	4	MSE	boshqa	20250827	1.98			185	1	unknown	0	122.8	0.548	0	SeMet(control)
 MSE_9e0s_A_75	9e0s	A	75	MSE	boshqa	20250827	1.98	Q2PHA2	199	185	1	clean	1	16.0	0.072	1	SeMet(control)
-MSE_9e0s_B_1	9e0s	B	1	MSE	boshqa	20250827	1.98			185	1	unknown	0	143.0	0.638	0	SeMet(control)
+MSE_9e0s_B_1	9e0s	B	1	MSE	boshqa	20250827	1.98			185	1	unknown	0				SeMet(control)
 MSE_9e0s_B_127	9e0s	B	127	MSE	boshqa	20250827	1.98	Q2PHA2	251	185	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9e0s_B_171	9e0s	B	171	MSE	boshqa	20250827	1.98	Q2PHA2	295	185	1	clean	1	78.0	0.348	0	SeMet(control)
 MSE_9e0s_B_174	9e0s	B	174	MSE	boshqa	20250827	1.98	Q2PHA2	298	185	1	clean	1	44.0	0.197	1	SeMet(control)
 MSE_9e0s_B_4	9e0s	B	4	MSE	boshqa	20250827	1.98			185	1	unknown	0	143.0	0.638	0	SeMet(control)
 MSE_9e0s_B_75	9e0s	B	75	MSE	boshqa	20250827	1.98	Q2PHA2	199	185	1	clean	1	12.6	0.056	1	SeMet(control)
-MSE_9e0s_C_1	9e0s	C	1	MSE	boshqa	20250827	1.98			185	1	unknown	0	49.7	0.222	0	SeMet(control)
+MSE_9e0s_C_1	9e0s	C	1	MSE	boshqa	20250827	1.98			185	1	unknown	0				SeMet(control)
 MSE_9e0s_C_127	9e0s	C	127	MSE	boshqa	20250827	1.98	Q2PHA2	251	185	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9e0s_C_171	9e0s	C	171	MSE	boshqa	20250827	1.98	Q2PHA2	295	185	1	clean	1	63.9	0.285	0	SeMet(control)
 MSE_9e0s_C_174	9e0s	C	174	MSE	boshqa	20250827	1.98	Q2PHA2	298	185	1	clean	1	65.8	0.294	0	SeMet(control)
 MSE_9e0s_C_4	9e0s	C	4	MSE	boshqa	20250827	1.98			185	1	unknown	0	49.7	0.222	0	SeMet(control)
 MSE_9e0s_C_75	9e0s	C	75	MSE	boshqa	20250827	1.98	Q2PHA2	199	185	1	clean	1	16.0	0.072	1	SeMet(control)
-MSE_9e72_A_108	9e72	A	108	MSE	boshqa	20260318	1.81	D4GMW1	104	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_116	9e72	A	116	MSE	boshqa	20260318	1.81	D4GMW1	112	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_149	9e72	A	149	MSE	boshqa	20260318	1.81	D4GMW1	145	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_197	9e72	A	197	MSE	boshqa	20260318	1.81	D4GMW1	193	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_199	9e72	A	199	MSE	boshqa	20260318	1.81	D4GMW1	195	259	0	clean	1	5.4	0.024	1	SeMet(control)
+MSE_9e72_A_108	9e72	A	108	MSE	boshqa	20260318	1.81	D4GMW1	104	259	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9e72_A_116	9e72	A	116	MSE	boshqa	20260318	1.81	D4GMW1	112	259	0	clean	1	1.1	0.005	1	SeMet(control)
+MSE_9e72_A_149	9e72	A	149	MSE	boshqa	20260318	1.81	D4GMW1	145	259	0	clean	1	3.9	0.018	1	SeMet(control)
+MSE_9e72_A_197	9e72	A	197	MSE	boshqa	20260318	1.81	D4GMW1	193	259	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9e72_A_199	9e72	A	199	MSE	boshqa	20260318	1.81	D4GMW1	195	259	0	clean	1	1.2	0.005	1	SeMet(control)
 MSE_9e72_A_36	9e72	A	36	MSE	boshqa	20260318	1.81	D4GMW1	32	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_4	9e72	A	4	MSE	boshqa	20260318	1.81			259	0	unknown	0	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_5	9e72	A	5	MSE	boshqa	20260318	1.81			259	0	unknown	0	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_57	9e72	A	57	MSE	boshqa	20260318	1.81	D4GMW1	53	259	0	clean	1	5.4	0.024	1	SeMet(control)
-MSE_9e72_A_76	9e72	A	76	MSE	boshqa	20260318	1.81	D4GMW1	72	259	0	clean	1	5.4	0.024	1	SeMet(control)
+MSE_9e72_A_4	9e72	A	4	MSE	boshqa	20260318	1.81			259	0	unknown	0				SeMet(control)
+MSE_9e72_A_5	9e72	A	5	MSE	boshqa	20260318	1.81			259	0	unknown	0				SeMet(control)
+MSE_9e72_A_57	9e72	A	57	MSE	boshqa	20260318	1.81	D4GMW1	53	259	0	clean	1	2.4	0.011	1	SeMet(control)
+MSE_9e72_A_76	9e72	A	76	MSE	boshqa	20260318	1.81	D4GMW1	72	259	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9e72_B_108	9e72	B	108	MSE	boshqa	20260318	1.81	D4GMW1	104	259	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9e72_B_116	9e72	B	116	MSE	boshqa	20260318	1.81	D4GMW1	112	259	0	clean	1	14.1	0.063	1	SeMet(control)
 MSE_9e72_B_149	9e72	B	149	MSE	boshqa	20260318	1.81	D4GMW1	145	259	0	clean	1	1.2	0.005	1	SeMet(control)
@@ -499,7 +499,7 @@ MSE_9gmj_A_229	9gmj	A	229	MSE	boshqa	20250910	1.6	A0A7C3MIF0	261	568	0	clean	1	0
 MSE_9gmj_A_274	9gmj	A	274	MSE	boshqa	20250910	1.6	A0A7C3MIF0	306	568	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9gmj_A_324	9gmj	A	324	MSE	boshqa	20250910	1.6	A0A7C3MIF0	356	568	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9gmj_A_428	9gmj	A	428	MSE	boshqa	20250910	1.6	A0A7C3MIF0	460	568	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9gmj_A_508	9gmj	A	508	MSE	boshqa	20250910	1.6			568	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9gmj_A_508	9gmj	A	508	MSE	boshqa	20250910	1.6			568	0	unknown	0				SeMet(control)
 CSO_9gsv_A_938	9gsv	A	938	CSO	oksid Cys/Met	20250924	1.8	P10253	938	952	0	seen	0	55.3	0.331	0	oxidation
 CSO_9gsw_A_938	9gsw	A	938	CSO	oksid Cys/Met	20250924	1.95	P10253	938	952	0	seen	0	31.2	0.187	1	oxidation
 CSO_9gtl_A_938	9gtl	A	938	CSO	oksid Cys/Met	20251001	2.0	P10253	938	952	0	seen	0	4.7	0.028	1	oxidation
@@ -525,17 +525,17 @@ PCA_9h39_B_1	9h39	B	1	PCA	boshqa	20250716	1.66	D3KU00	33	227	1	clean	1	15.2	0.06
 PCA_9h3a_A_1	9h3a	A	1	PCA	boshqa	20250716	1.35	D3KU00	33	227	1	clean	1	0.8	0.004	1	other
 MLY_9h3g_CB_113	9h3g	CB	113	MLY	metil/atsetil	20260204	1.82				0	unknown	0				methyl
 HIC_9h3g_V_246	9h3g	V	246	HIC	boshqa	20260204	1.82				0	unknown	0				other
-MSE_9h6h_A_1	9h6h	A	1	MSE	boshqa	20251105	2.0			906	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9h6h_A_1	9h6h	A	1	MSE	boshqa	20251105	2.0			906	0	unknown	0				SeMet(control)
 MSE_9h6h_A_266	9h6h	A	266	MSE	boshqa	20251105	2.0	A0A6N3VET1	307	906	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9h6h_A_384	9h6h	A	384	MSE	boshqa	20251105	2.0	A0A6N3VET1	425	906	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9h6h_A_384	9h6h	A	384	MSE	boshqa	20251105	2.0	A0A6N3VET1	425	906	0	clean	1	0.8	0.004	1	SeMet(control)
 MSE_9h6h_A_448	9h6h	A	448	MSE	boshqa	20251105	2.0	A0A6N3VET1	489	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_A_496	9h6h	A	496	MSE	boshqa	20251105	2.0	A0A6N3VET1	537	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_A_55	9h6h	A	55	MSE	boshqa	20251105	2.0	A0A6N3VET1	96	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_A_651	9h6h	A	651	MSE	boshqa	20251105	2.0	A0A6N3VET1	692	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_A_674	9h6h	A	674	MSE	boshqa	20251105	2.0	A0A6N3VET1	715	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_A_838	9h6h	A	838	MSE	boshqa	20251105	2.0	A0A6N3VET1	879	906	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9h6h_A_865	9h6h	A	865	MSE	boshqa	20251105	2.0	A0A6N3VET1	906	906	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9h6h_B_1	9h6h	B	1	MSE	boshqa	20251105	2.0			906	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9h6h_A_865	9h6h	A	865	MSE	boshqa	20251105	2.0	A0A6N3VET1	906	906	0	clean	1	28.0	0.125	1	SeMet(control)
+MSE_9h6h_B_1	9h6h	B	1	MSE	boshqa	20251105	2.0			906	0	unknown	0				SeMet(control)
 MSE_9h6h_B_266	9h6h	B	266	MSE	boshqa	20251105	2.0	A0A6N3VET1	307	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_B_384	9h6h	B	384	MSE	boshqa	20251105	2.0	A0A6N3VET1	425	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_B_448	9h6h	B	448	MSE	boshqa	20251105	2.0	A0A6N3VET1	489	906	0	clean	1	0.0	0.0	1	SeMet(control)
@@ -544,7 +544,7 @@ MSE_9h6h_B_55	9h6h	B	55	MSE	boshqa	20251105	2.0	A0A6N3VET1	96	906	0	clean	1	0.0	
 MSE_9h6h_B_651	9h6h	B	651	MSE	boshqa	20251105	2.0	A0A6N3VET1	692	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_B_674	9h6h	B	674	MSE	boshqa	20251105	2.0	A0A6N3VET1	715	906	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9h6h_B_838	9h6h	B	838	MSE	boshqa	20251105	2.0	A0A6N3VET1	879	906	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9h6h_B_865	9h6h	B	865	MSE	boshqa	20251105	2.0	A0A6N3VET1	906	906	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9h6h_B_865	9h6h	B	865	MSE	boshqa	20251105	2.0	A0A6N3VET1	906	906	0	clean	1	15.1	0.067	1	SeMet(control)
 CSS_9hds_A_82	9hds	A	82	CSS	oksid Cys/Met	20251022	0.86	P11172	304	258	0	seen	0	49.6	0.297	0	persulfide
 CSS_9hdt_A_82	9hdt	A	82	CSS	oksid Cys/Met	20251022	1.3	P11172	304	258	0	seen	0	75.6	0.453	0	persulfide
 CSS_9hdu_A_82	9hdu	A	82	CSS	oksid Cys/Met	20251022	1.0	P11172	304	258	0	seen	0	72.7	0.435	0	persulfide
@@ -654,25 +654,25 @@ CSS_9hw8_B_82	9hw8	B	82	CSS	oksid Cys/Met	20260715	1.5	P11172	304	258	0	seen	0	1
 CSS_9hxy_A_82	9hxy	A	82	CSS	oksid Cys/Met	20260722	1.6	P11172	304	258	0	seen	0	82.6	0.495	0	persulfide
 CSS_9hy0_A_82	9hy0	A	82	CSS	oksid Cys/Met	20260121	0.95	P11172	304	258	0	seen	0	80.4	0.481	0	persulfide
 PTR_9i24_C_10	9i24	C	10	PTR	fosfo	20251126	1.2	P12259	693	15	1	clean	1	114.3	0.434	0	phospho
-CME_9i4k_A_132	9i4k	A	132	CME	oksid Cys/Met	20260506	1.631	P09382	131	136	1	seen	0	41.4	0.248	0	adduct
+CME_9i4k_A_132	9i4k	A	132	CME	oksid Cys/Met	20260506	1.631	P09382	131	136	1	seen	0	23.1	0.138	1	adduct
 CME_9i4k_A_18	9i4k	A	18	CME	oksid Cys/Met	20260506	1.631	P09382	17	136	1	seen	0	41.4	0.248	0	adduct
-CME_9i4k_A_90	9i4k	A	90	CME	oksid Cys/Met	20260506	1.631	P09382	89	136	1	seen	0	41.4	0.248	0	adduct
-CME_9i4k_B_132	9i4k	B	132	CME	oksid Cys/Met	20260506	1.631	P09382	131	136	1	seen	0	57.4	0.344	0	adduct
+CME_9i4k_A_90	9i4k	A	90	CME	oksid Cys/Met	20260506	1.631	P09382	89	136	1	seen	0	37.5	0.225	0	adduct
+CME_9i4k_B_132	9i4k	B	132	CME	oksid Cys/Met	20260506	1.631	P09382	131	136	1	seen	0	15.0	0.09	1	adduct
 CME_9i4k_B_18	9i4k	B	18	CME	oksid Cys/Met	20260506	1.631	P09382	17	136	1	seen	0	57.4	0.344	0	adduct
-CME_9i4k_B_90	9i4k	B	90	CME	oksid Cys/Met	20260506	1.631	P09382	89	136	1	seen	0	57.4	0.344	0	adduct
-CME_9i4l_A_132	9i4l	A	132	CME	oksid Cys/Met	20260506	1.425	P09382	131	136	1	seen	0	20.1	0.12	1	adduct
+CME_9i4k_B_90	9i4k	B	90	CME	oksid Cys/Met	20260506	1.631	P09382	89	136	1	seen	0	34.8	0.209	0	adduct
+CME_9i4l_A_132	9i4l	A	132	CME	oksid Cys/Met	20260506	1.425	P09382	131	136	1	seen	0	24.2	0.145	1	adduct
 CME_9i4l_A_18	9i4l	A	18	CME	oksid Cys/Met	20260506	1.425	P09382	17	136	1	seen	0	20.1	0.12	1	adduct
-CME_9i4l_A_90	9i4l	A	90	CME	oksid Cys/Met	20260506	1.425	P09382	89	136	1	seen	0	20.1	0.12	1	adduct
-CME_9i4l_B_132	9i4l	B	132	CME	oksid Cys/Met	20260506	1.425	P09382	131	136	1	seen	0	39.5	0.236	0	adduct
+CME_9i4l_A_90	9i4l	A	90	CME	oksid Cys/Met	20260506	1.425	P09382	89	136	1	seen	0	14.5	0.087	1	adduct
+CME_9i4l_B_132	9i4l	B	132	CME	oksid Cys/Met	20260506	1.425	P09382	131	136	1	seen	0	9.8	0.058	1	adduct
 CME_9i4l_B_18	9i4l	B	18	CME	oksid Cys/Met	20260506	1.425	P09382	17	136	1	seen	0	39.5	0.236	0	adduct
-CME_9i4l_B_90	9i4l	B	90	CME	oksid Cys/Met	20260506	1.425	P09382	89	136	1	seen	0	39.5	0.236	0	adduct
-CME_9i4m_A_132	9i4m	A	132	CME	oksid Cys/Met	20260708	1.794	P09382	131	136	1	seen	0	67.5	0.404	0	adduct
+CME_9i4l_B_90	9i4l	B	90	CME	oksid Cys/Met	20260506	1.425	P09382	89	136	1	seen	0	17.1	0.103	1	adduct
+CME_9i4m_A_132	9i4m	A	132	CME	oksid Cys/Met	20260708	1.794	P09382	131	136	1	seen	0	28.1	0.168	1	adduct
 CME_9i4m_A_18	9i4m	A	18	CME	oksid Cys/Met	20260708	1.794	P09382	17	136	1	seen	0	67.5	0.404	0	adduct
-CME_9i4m_A_62	9i4m	A	62	CME	oksid Cys/Met	20260708	1.794	P09382	61	136	1	seen	0	67.5	0.404	0	adduct
-CME_9i4m_A_90	9i4m	A	90	CME	oksid Cys/Met	20260708	1.794	P09382	89	136	1	seen	0	67.5	0.404	0	adduct
-CME_9i4m_B_132	9i4m	B	132	CME	oksid Cys/Met	20260708	1.794	P09382	131	136	1	seen	0	56.6	0.339	0	adduct
+CME_9i4m_A_62	9i4m	A	62	CME	oksid Cys/Met	20260708	1.794	P09382	61	136	1	seen	0	0.0	0.0	1	adduct
+CME_9i4m_A_90	9i4m	A	90	CME	oksid Cys/Met	20260708	1.794	P09382	89	136	1	seen	0	29.5	0.176	1	adduct
+CME_9i4m_B_132	9i4m	B	132	CME	oksid Cys/Met	20260708	1.794	P09382	131	136	1	seen	0	22.5	0.135	1	adduct
 CME_9i4m_B_18	9i4m	B	18	CME	oksid Cys/Met	20260708	1.794	P09382	17	136	1	seen	0	56.6	0.339	0	adduct
-CME_9i4m_B_90	9i4m	B	90	CME	oksid Cys/Met	20260708	1.794	P09382	89	136	1	seen	0	56.6	0.339	0	adduct
+CME_9i4m_B_90	9i4m	B	90	CME	oksid Cys/Met	20260708	1.794	P09382	89	136	1	seen	0	67.9	0.406	0	adduct
 CSD_9i5f_A_149	9i5f	A	149	CSD	oksid Cys/Met	20260218	1.162	O25902	149	330	0	seen	0	0.0	0.0	1	oxidation
 TPO_9i6s_B_4	9i6s	B	4	TPO	fosfo	20250730	1.3	P03372	594	5	1	seen	0	8.6	0.05	1	phospho
 TPO_9i6t_B_4	9i6t	B	4	TPO	fosfo	20250730	1.3	P03372	594	5	1	seen	0	0.0	0.0	1	phospho
@@ -845,14 +845,14 @@ CME_9iok_B_133	9iok	B	133	CME	oksid Cys/Met	20250709	1.8	Q47MA6	222	181	1	clean	
 MHO_9iux_A_62	9iux	A	62	MHO	oksid Cys/Met	20250730	1.53	Q6B0K9	62	141	1	clean	1	2.3	0.01	1	oxidation
 LLP_9j7q_A_196	9j7q	A	196	LLP	boshqa	20250903	1.64	Q2G0V3	196	380	0	clean	1	38.6	0.164	1	other
 OCS_9jni_B_2	9jni	B	2	OCS	oksid Cys/Met	20250827	1.92			4	1	unknown	0	50.3	0.301	0	oxidation
-MSE_9jwy_A_1	9jwy	A	1	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_145	9jwy	A	145	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_162	9jwy	A	162	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_166	9jwy	A	166	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_218	9jwy	A	218	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_306	9jwy	A	306	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_315	9jwy	A	315	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
-MSE_9jwy_A_320	9jwy	A	320	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
+MSE_9jwy_A_1	9jwy	A	1	MSE	boshqa	20250730	2.0			330	0	unknown	0				SeMet(control)
+MSE_9jwy_A_145	9jwy	A	145	MSE	boshqa	20250730	2.0			330	0	unknown	0	6.7	0.03	1	SeMet(control)
+MSE_9jwy_A_162	9jwy	A	162	MSE	boshqa	20250730	2.0			330	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9jwy_A_166	9jwy	A	166	MSE	boshqa	20250730	2.0			330	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9jwy_A_218	9jwy	A	218	MSE	boshqa	20250730	2.0			330	0	unknown	0	36.1	0.161	1	SeMet(control)
+MSE_9jwy_A_306	9jwy	A	306	MSE	boshqa	20250730	2.0			330	0	unknown	0				SeMet(control)
+MSE_9jwy_A_315	9jwy	A	315	MSE	boshqa	20250730	2.0			330	0	unknown	0				SeMet(control)
+MSE_9jwy_A_320	9jwy	A	320	MSE	boshqa	20250730	2.0			330	0	unknown	0				SeMet(control)
 MSE_9jwy_A_64	9jwy	A	64	MSE	boshqa	20250730	2.0			330	0	unknown	0	3.6	0.016	1	SeMet(control)
 CSD_9kah_A_186	9kah	A	186	CSD	oksid Cys/Met	20251029	1.92	Q2VAZ3	170	413	0	clean	1	17.4	0.104	1	oxidation
 CSD_9kah_B_186	9kah	B	186	CSD	oksid Cys/Met	20251029	1.92	Q2VAZ3	170	413	0	clean	1	23.4	0.14	1	oxidation
@@ -876,17 +876,17 @@ TPO_9kbo_D_253	9kbo	D	253	TPO	fosfo	20251119	2.0	Q9NUL5	253	291	0	clean	1	4.3	0.
 SEP_9kbo_D_256	9kbo	D	256	SEP	fosfo	20251119	2.0	Q9NUL5	256	291	0	clean	1	92.2	0.595	0	phospho
 ALY_9kem_E_5	9kem	E	5	ALY	metil/atsetil	20260610	1.94			15	1	unknown	0	206.4	0.874	0	acetyl
 ALY_9kem_E_9	9kem	E	9	ALY	metil/atsetil	20260610	1.94			15	1	unknown	0	8.6	0.036	1	acetyl
-MSE_9kup_A_1	9kup	A	1	MSE	boshqa	20251022	1.5			179	1	unknown	0	133.7	0.597	0	SeMet(control)
-MSE_9kup_A_108	9kup	A	108	MSE	boshqa	20251022	1.5	A0ABF7PFR0	132	179	1	clean	1	133.7	0.597	0	SeMet(control)
-MSE_9kup_A_129	9kup	A	129	MSE	boshqa	20251022	1.5	A0ABF7PFR0	153	179	1	clean	1	133.7	0.597	0	SeMet(control)
-MSE_9kup_A_21	9kup	A	21	MSE	boshqa	20251022	1.5			179	1	unknown	0	133.7	0.597	0	SeMet(control)
+MSE_9kup_A_1	9kup	A	1	MSE	boshqa	20251022	1.5			179	1	unknown	0				SeMet(control)
+MSE_9kup_A_108	9kup	A	108	MSE	boshqa	20251022	1.5	A0ABF7PFR0	132	179	1	clean	1	3.6	0.016	1	SeMet(control)
+MSE_9kup_A_129	9kup	A	129	MSE	boshqa	20251022	1.5	A0ABF7PFR0	153	179	1	clean	1	70.2	0.313	0	SeMet(control)
+MSE_9kup_A_21	9kup	A	21	MSE	boshqa	20251022	1.5			179	1	unknown	0				SeMet(control)
 MSE_9kup_A_33	9kup	A	33	MSE	boshqa	20251022	1.5	A0ABF7PFR0	57	179	1	clean	1	133.7	0.597	0	SeMet(control)
-MSE_9kup_A_34	9kup	A	34	MSE	boshqa	20251022	1.5	A0ABF7PFR0	58	179	1	clean	1	133.7	0.597	0	SeMet(control)
-MSE_9kup_B_1	9kup	B	1	MSE	boshqa	20251022	1.5			179	1	unknown	0	89.6	0.4	0	SeMet(control)
-MSE_9kup_B_108	9kup	B	108	MSE	boshqa	20251022	1.5	A0ABF7PFR0	132	179	1	clean	1	89.6	0.4	0	SeMet(control)
-MSE_9kup_B_129	9kup	B	129	MSE	boshqa	20251022	1.5	A0ABF7PFR0	153	179	1	clean	1	89.6	0.4	0	SeMet(control)
-MSE_9kup_B_21	9kup	B	21	MSE	boshqa	20251022	1.5			179	1	unknown	0	89.6	0.4	0	SeMet(control)
-MSE_9kup_B_33	9kup	B	33	MSE	boshqa	20251022	1.5			179	1	unknown	0	89.6	0.4	0	SeMet(control)
+MSE_9kup_A_34	9kup	A	34	MSE	boshqa	20251022	1.5	A0ABF7PFR0	58	179	1	clean	1	14.2	0.063	1	SeMet(control)
+MSE_9kup_B_1	9kup	B	1	MSE	boshqa	20251022	1.5			179	1	unknown	0				SeMet(control)
+MSE_9kup_B_108	9kup	B	108	MSE	boshqa	20251022	1.5	A0ABF7PFR0	132	179	1	clean	1	22.9	0.102	1	SeMet(control)
+MSE_9kup_B_129	9kup	B	129	MSE	boshqa	20251022	1.5	A0ABF7PFR0	153	179	1	clean	1	74.7	0.334	0	SeMet(control)
+MSE_9kup_B_21	9kup	B	21	MSE	boshqa	20251022	1.5			179	1	unknown	0				SeMet(control)
+MSE_9kup_B_33	9kup	B	33	MSE	boshqa	20251022	1.5			179	1	unknown	0				SeMet(control)
 MSE_9kup_B_34	9kup	B	34	MSE	boshqa	20251022	1.5	A0ABF7PFR0	58	179	1	clean	1	89.6	0.4	0	SeMet(control)
 MSE_9kyj_A_2	9kyj	A	2	MSE	boshqa	20250820	1.57	Q9D1F3	1	158	1	seen	0	65.0	0.29	0	SeMet(control)
 MSE_9kyj_A_59	9kyj	A	59	MSE	boshqa	20250820	1.57	Q9D1F3	58	158	1	seen	0	44.2	0.198	1	SeMet(control)
@@ -926,24 +926,24 @@ PCA_9l9z_A_1	9l9z	A	1	PCA	boshqa	20260114	1.5				0	unknown	0				other
 PCA_9l9z_B_1	9l9z	B	1	PCA	boshqa	20260114	1.5				0	unknown	0				other
 LLP_9lep_A_202	9lep	A	202	LLP	boshqa	20260114	2.0	O15382	229	365	0	clean	1	0.0	0.0	1	other
 LLP_9lep_B_202	9lep	B	202	LLP	boshqa	20260114	2.0	O15382	229	365	0	clean	1	0.0	0.0	1	other
-HYP_9lln_A_24	9lln	A	24	HYP	boshqa	20260722	1.72			36	1	unknown	0	39.0	0.246	0	other
-HYP_9lln_A_30	9lln	A	30	HYP	boshqa	20260722	1.72			36	1	unknown	0	39.0	0.246	0	other
-HYP_9lln_A_33	9lln	A	33	HYP	boshqa	20260722	1.72			36	1	unknown	0	39.0	0.246	0	other
-HYP_9lln_B_23	9lln	B	23	HYP	boshqa	20260722	1.72			34	1	unknown	0	60.6	0.381	0	other
-HYP_9lln_B_29	9lln	B	29	HYP	boshqa	20260722	1.72			34	1	unknown	0	60.6	0.381	0	other
-HYP_9lln_B_32	9lln	B	32	HYP	boshqa	20260722	1.72			34	1	unknown	0	60.6	0.381	0	other
-HYP_9lln_C_25	9lln	C	25	HYP	boshqa	20260722	1.72			38	1	unknown	0	52.7	0.331	0	other
-HYP_9lln_C_31	9lln	C	31	HYP	boshqa	20260722	1.72			38	1	unknown	0	52.7	0.331	0	other
-HYP_9lln_C_34	9lln	C	34	HYP	boshqa	20260722	1.72			38	1	unknown	0	52.7	0.331	0	other
-HYP_9lln_D_25	9lln	D	25	HYP	boshqa	20260722	1.72			36	1	unknown	0	62.3	0.392	0	other
-HYP_9lln_D_31	9lln	D	31	HYP	boshqa	20260722	1.72			36	1	unknown	0	35.8	0.225	0	other
-HYP_9lln_D_34	9lln	D	34	HYP	boshqa	20260722	1.72			36	1	unknown	0	45.3	0.285	0	other
-HYP_9lln_E_22	9lln	E	22	HYP	boshqa	20260722	1.72			35	1	unknown	0	56.3	0.354	0	other
-HYP_9lln_E_28	9lln	E	28	HYP	boshqa	20260722	1.72			35	1	unknown	0	43.0	0.271	0	other
-HYP_9lln_E_37	9lln	E	37	HYP	boshqa	20260722	1.72			35	1	unknown	0	85.6	0.538	0	other
-HYP_9lln_F_19	9lln	F	19	HYP	boshqa	20260722	1.72			37	1	unknown	0	43.2	0.271	0	other
-HYP_9lln_F_25	9lln	F	25	HYP	boshqa	20260722	1.72			37	1	unknown	0	43.2	0.271	0	other
-HYP_9lln_F_34	9lln	F	34	HYP	boshqa	20260722	1.72			37	1	unknown	0	45.9	0.288	0	other
+HYP_9lln_A_24	9lln	A	24	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_A_30	9lln	A	30	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_A_33	9lln	A	33	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_B_23	9lln	B	23	HYP	boshqa	20260722	1.72			34	1	unknown	0				other
+HYP_9lln_B_29	9lln	B	29	HYP	boshqa	20260722	1.72			34	1	unknown	0				other
+HYP_9lln_B_32	9lln	B	32	HYP	boshqa	20260722	1.72			34	1	unknown	0				other
+HYP_9lln_C_25	9lln	C	25	HYP	boshqa	20260722	1.72			38	1	unknown	0				other
+HYP_9lln_C_31	9lln	C	31	HYP	boshqa	20260722	1.72			38	1	unknown	0				other
+HYP_9lln_C_34	9lln	C	34	HYP	boshqa	20260722	1.72			38	1	unknown	0				other
+HYP_9lln_D_25	9lln	D	25	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_D_31	9lln	D	31	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_D_34	9lln	D	34	HYP	boshqa	20260722	1.72			36	1	unknown	0				other
+HYP_9lln_E_22	9lln	E	22	HYP	boshqa	20260722	1.72			35	1	unknown	0				other
+HYP_9lln_E_28	9lln	E	28	HYP	boshqa	20260722	1.72			35	1	unknown	0				other
+HYP_9lln_E_37	9lln	E	37	HYP	boshqa	20260722	1.72			35	1	unknown	0				other
+HYP_9lln_F_19	9lln	F	19	HYP	boshqa	20260722	1.72			37	1	unknown	0				other
+HYP_9lln_F_25	9lln	F	25	HYP	boshqa	20260722	1.72			37	1	unknown	0				other
+HYP_9lln_F_34	9lln	F	34	HYP	boshqa	20260722	1.72			37	1	unknown	0				other
 HYP_9llo_A_16	9llo	A	16	HYP	boshqa	20260722	1.8			38	1	unknown	0	32.7	0.206	0	other
 HYP_9llo_A_25	9llo	A	25	HYP	boshqa	20260722	1.8			38	1	unknown	0	52.3	0.329	0	other
 HYP_9llo_B_16	9llo	B	16	HYP	boshqa	20260722	1.8			38	1	unknown	0	9.7	0.061	1	other
@@ -959,7 +959,7 @@ ALY_9mpg_E_6	9mpg	E	6	ALY	metil/atsetil	20260408	1.8			18	1	unknown	0	136.8	0.58
 ALY_9mpg_E_9	9mpg	E	9	ALY	metil/atsetil	20260408	1.8			18	1	unknown	0	0.0	0.0	1	acetyl
 ALY_9mpg_F_6	9mpg	F	6	ALY	metil/atsetil	20260408	1.8			18	1	unknown	0	181.0	0.767	0	acetyl
 ALY_9mpg_F_9	9mpg	F	9	ALY	metil/atsetil	20260408	1.8			18	1	unknown	0	0.0	0.0	1	acetyl
-PTR_9mq5_B_27	9mq5	B	27	PTR	fosfo	20250730	1.7	O95297	263	33	1	clean	1	15.3	0.058	1	phospho
+PTR_9mq5_B_27	9mq5	B	27	PTR	fosfo	20250730	1.7	O95297	263	33	1	clean	1	40.1	0.153	1	phospho
 PTR_9mq5_B_5	9mq5	B	5	PTR	fosfo	20250730	1.7	O95297	241	33	1	clean	1	15.3	0.058	1	phospho
 PCA_9ms9_B_1	9ms9	B	1	PCA	boshqa	20260114	1.46				0	unknown	0				other
 CSO_9mvm_A_153	9mvm	A	153	CSO	oksid Cys/Met	20250723	1.96	P0DTD1	3408	314	0	seen	0	0.0	0.0	1	oxidation
@@ -984,14 +984,14 @@ MLY_9nkq_A_37	9nkq	A	37	MLY	metil/atsetil	20260204	1.43			68	1	unknown	0	70.8	0.
 MLY_9nkq_B_37	9nkq	B	37	MLY	metil/atsetil	20260204	1.43			68	1	unknown	0	95.1	0.403	0	methyl
 MLY_9nkq_C_37	9nkq	C	37	MLY	metil/atsetil	20260204	1.43				0	unknown	0				methyl
 MLY_9nks_A_37	9nks	A	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	90.2	0.382	0	methyl
-MLY_9nks_B_37	9nks	B	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	85.2	0.361	0	methyl
+MLY_9nks_B_37	9nks	B	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	168.5	0.714	0	methyl
 MLY_9nks_B_6	9nks	B	6	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	85.2	0.361	0	methyl
 MLY_9nks_C_37	9nks	C	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	75.0	0.318	0	methyl
-MLY_9nks_D_37	9nks	D	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	184.5	0.782	0	methyl
+MLY_9nks_D_37	9nks	D	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	186.0	0.788	0	methyl
 MLY_9nks_D_6	9nks	D	6	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	184.5	0.782	0	methyl
-MLY_9nks_E_37	9nks	E	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	180.2	0.764	0	methyl
+MLY_9nks_E_37	9nks	E	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	129.1	0.547	0	methyl
 MLY_9nks_E_6	9nks	E	6	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	180.2	0.764	0	methyl
-MLY_9nks_F_37	9nks	F	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	105.9	0.449	0	methyl
+MLY_9nks_F_37	9nks	F	37	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	67.7	0.287	0	methyl
 MLY_9nks_F_6	9nks	F	6	MLY	metil/atsetil	20260204	1.6			68	1	unknown	0	105.9	0.449	0	methyl
 CSO_9nm5_A_53	9nm5	A	53	CSO	oksid Cys/Met	20260311	1.85	P15104	53	373	0	clean	1	42.8	0.256	0	oxidation
 CSO_9nm5_B_53	9nm5	B	53	CSO	oksid Cys/Met	20260311	1.85	P15104	53	373	0	clean	1	47.2	0.282	0	oxidation
@@ -1010,7 +1010,7 @@ ALY_9nnt_D_4	9nnt	D	4	ALY	metil/atsetil	20260211	1.59			10	1	unknown	0	0.0	0.0	1
 ALY_9nnt_D_7	9nnt	D	7	ALY	metil/atsetil	20260211	1.59			10	1	unknown	0	20.4	0.086	1	acetyl
 ALY_9nnt_E_4	9nnt	E	4	ALY	metil/atsetil	20260211	1.59			10	1	unknown	0	0.0	0.0	1	acetyl
 ALY_9nnt_E_7	9nnt	E	7	ALY	metil/atsetil	20260211	1.59			10	1	unknown	0	13.9	0.059	1	acetyl
-MSE_9np8_A_1	9np8	A	1	MSE	boshqa	20251112	2.0			798	0	unknown	0	96.4	0.43	0	SeMet(control)
+MSE_9np8_A_1	9np8	A	1	MSE	boshqa	20251112	2.0			798	0	unknown	0				SeMet(control)
 MSE_9np8_A_139	9np8	A	139	MSE	boshqa	20251112	2.0			798	0	unknown	0	0.0	0.0	1	SeMet(control)
 MSE_9np8_A_167	9np8	A	167	MSE	boshqa	20251112	2.0			798	0	unknown	0	65.7	0.293	0	SeMet(control)
 MSE_9np8_A_202	9np8	A	202	MSE	boshqa	20251112	2.0			798	0	unknown	0	0.0	0.0	1	SeMet(control)
@@ -1043,24 +1043,24 @@ CAF_9nxl_A_252	9nxl	A	252	CAF	oksid Cys/Met	20251008	1.8			476	0	unknown	0	11.4	
 CSO_9nxl_A_50	9nxl	A	50	CSO	oksid Cys/Met	20251008	1.8			476	0	unknown	0	4.4	0.026	1	oxidation
 CAF_9nxl_B_252	9nxl	B	252	CAF	oksid Cys/Met	20251008	1.8			476	0	unknown	0	11.4	0.068	1	adduct
 CSO_9nxl_B_50	9nxl	B	50	CSO	oksid Cys/Met	20251008	1.8			476	0	unknown	0	0.0	0.0	1	oxidation
-MSE_9nyo_A_1	9nyo	A	1	MSE	boshqa	20250702	1.75			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9nyo_A_1	9nyo	A	1	MSE	boshqa	20250702	1.75			271	0	unknown	0				SeMet(control)
 MSE_9nyo_A_128	9nyo	A	128	MSE	boshqa	20250702	1.75	Q97TU5	108	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9nyo_A_21	9nyo	A	21	MSE	boshqa	20250702	1.75			271	0	unknown	0	0.0	0.0	1	SeMet(control)
-MSE_9nyo_A_237	9nyo	A	237	MSE	boshqa	20250702	1.75	Q97TU5	217	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9nyo_B_1	9nyo	B	1	MSE	boshqa	20250702	1.75			271	0	unknown	0	0.0	0.0	1	SeMet(control)
+MSE_9nyo_A_21	9nyo	A	21	MSE	boshqa	20250702	1.75			271	0	unknown	0				SeMet(control)
+MSE_9nyo_A_237	9nyo	A	237	MSE	boshqa	20250702	1.75	Q97TU5	217	271	0	clean	1	16.0	0.072	1	SeMet(control)
+MSE_9nyo_B_1	9nyo	B	1	MSE	boshqa	20250702	1.75			271	0	unknown	0				SeMet(control)
 MSE_9nyo_B_128	9nyo	B	128	MSE	boshqa	20250702	1.75	Q97TU5	108	271	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9nyo_B_21	9nyo	B	21	MSE	boshqa	20250702	1.75			271	0	unknown	0	0.0	0.0	1	SeMet(control)
-MSE_9nyo_B_237	9nyo	B	237	MSE	boshqa	20250702	1.75	Q97TU5	217	271	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9nyo_B_21	9nyo	B	21	MSE	boshqa	20250702	1.75			271	0	unknown	0				SeMet(control)
+MSE_9nyo_B_237	9nyo	B	237	MSE	boshqa	20250702	1.75	Q97TU5	217	271	0	clean	1	7.0	0.031	1	SeMet(control)
 MSE_9o00_A_126	9o00	A	126	MSE	boshqa	20260415	1.93	O29876	121	203	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9o00_A_163	9o00	A	163	MSE	boshqa	20260415	1.93	O29876	158	203	1	clean	1	49.7	0.222	0	SeMet(control)
 MSE_9o00_A_176	9o00	A	176	MSE	boshqa	20260415	1.93	O29876	171	203	1	clean	1	78.0	0.348	0	SeMet(control)
 MSE_9o00_A_189	9o00	A	189	MSE	boshqa	20260415	1.93	O29876	184	203	1	clean	1	1.7	0.008	1	SeMet(control)
 MSE_9o00_A_197	9o00	A	197	MSE	boshqa	20260415	1.93	O29876	192	203	1	clean	1	94.2	0.421	0	SeMet(control)
 MSE_9o03_A_126	9o03	A	126	MSE	boshqa	20260415	2.0	O29876	121	203	1	clean	1	3.9	0.018	1	SeMet(control)
-MSE_9o03_A_163	9o03	A	163	MSE	boshqa	20260415	2.0	O29876	158	203	1	clean	1	3.9	0.018	1	SeMet(control)
-MSE_9o03_A_176	9o03	A	176	MSE	boshqa	20260415	2.0	O29876	171	203	1	clean	1	3.9	0.018	1	SeMet(control)
-MSE_9o03_A_189	9o03	A	189	MSE	boshqa	20260415	2.0	O29876	184	203	1	clean	1	3.9	0.018	1	SeMet(control)
-MSE_9o03_A_197	9o03	A	197	MSE	boshqa	20260415	2.0	O29876	192	203	1	clean	1	3.9	0.018	1	SeMet(control)
+MSE_9o03_A_163	9o03	A	163	MSE	boshqa	20260415	2.0	O29876	158	203	1	clean	1	8.0	0.036	1	SeMet(control)
+MSE_9o03_A_176	9o03	A	176	MSE	boshqa	20260415	2.0	O29876	171	203	1	clean	1	73.6	0.328	0	SeMet(control)
+MSE_9o03_A_189	9o03	A	189	MSE	boshqa	20260415	2.0	O29876	184	203	1	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9o03_A_197	9o03	A	197	MSE	boshqa	20260415	2.0	O29876	192	203	1	clean	1	77.4	0.345	0	SeMet(control)
 MLZ_9o3w_DA_5	9o3w	DA	5	MLZ	metil/atsetil	20260304	1.9				0	unknown	0				methyl
 HIC_9o3w_E_245	9o3w	E	245	HIC	boshqa	20260304	1.9				0	unknown	0				other
 M3L_9o3w_OA_98	9o3w	OA	98	M3L	metil/atsetil	20260304	1.9				0	unknown	0				methyl
@@ -1073,30 +1073,30 @@ ALY_9oof_A_120	9oof	A	120	ALY	metil/atsetil	20260211	1.681	Q9H7Z6	274	295	0	seen
 ALY_9ooj_A_120	9ooj	A	120	ALY	metil/atsetil	20260211	1.82	Q9H7Z6	274	295	0	seen	0	0.0	0.0	1	acetyl
 CSO_9ou1_A_285	9ou1	A	285	CSO	oksid Cys/Met	20250702	1.45	E9JVD4	285	327	0	clean	1	16.7	0.1	1	oxidation
 CSO_9ou1_B_285	9ou1	B	285	CSO	oksid Cys/Met	20250702	1.45	E9JVD4	285	327	0	clean	1	10.3	0.062	1	oxidation
-MSE_9p3h_A_164	9p3h	A	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	45.1	0.201	0	SeMet(control)
-MSE_9p3h_A_186	9p3h	A	186	MSE	boshqa	20260617	1.85	B2FKX1	183	444	0	clean	1	45.1	0.201	0	SeMet(control)
-MSE_9p3h_A_394	9p3h	A	394	MSE	boshqa	20260617	1.85			444	0	unknown	0	45.1	0.201	0	SeMet(control)
+MSE_9p3h_A_164	9p3h	A	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	13.2	0.059	1	SeMet(control)
+MSE_9p3h_A_186	9p3h	A	186	MSE	boshqa	20260617	1.85	B2FKX1	183	444	0	clean	1	27.1	0.121	1	SeMet(control)
+MSE_9p3h_A_394	9p3h	A	394	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
 MSE_9p3h_A_4	9p3h	A	4	MSE	boshqa	20260617	1.85	B2FKX1	1	444	0	clean	1	45.1	0.201	0	SeMet(control)
-MSE_9p3h_A_441	9p3h	A	441	MSE	boshqa	20260617	1.85			444	0	unknown	0	45.1	0.201	0	SeMet(control)
-MSE_9p3h_A_443	9p3h	A	443	MSE	boshqa	20260617	1.85			444	0	unknown	0	45.1	0.201	0	SeMet(control)
-MSE_9p3h_B_164	9p3h	B	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	36.6	0.163	1	SeMet(control)
-MSE_9p3h_B_186	9p3h	B	186	MSE	boshqa	20260617	1.85			444	0	unknown	0	36.6	0.163	1	SeMet(control)
-MSE_9p3h_B_394	9p3h	B	394	MSE	boshqa	20260617	1.85			444	0	unknown	0	36.6	0.163	1	SeMet(control)
+MSE_9p3h_A_441	9p3h	A	441	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_A_443	9p3h	A	443	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_B_164	9p3h	B	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	58.3	0.26	0	SeMet(control)
+MSE_9p3h_B_186	9p3h	B	186	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_B_394	9p3h	B	394	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
 MSE_9p3h_B_4	9p3h	B	4	MSE	boshqa	20260617	1.85	B2FKX1	1	444	0	clean	1	36.6	0.163	1	SeMet(control)
-MSE_9p3h_B_441	9p3h	B	441	MSE	boshqa	20260617	1.85			444	0	unknown	0	36.6	0.163	1	SeMet(control)
-MSE_9p3h_B_443	9p3h	B	443	MSE	boshqa	20260617	1.85			444	0	unknown	0	36.6	0.163	1	SeMet(control)
-MSE_9p3h_C_164	9p3h	C	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	58.9	0.263	0	SeMet(control)
-MSE_9p3h_C_186	9p3h	C	186	MSE	boshqa	20260617	1.85			444	0	unknown	0	58.9	0.263	0	SeMet(control)
-MSE_9p3h_C_394	9p3h	C	394	MSE	boshqa	20260617	1.85			444	0	unknown	0	58.9	0.263	0	SeMet(control)
+MSE_9p3h_B_441	9p3h	B	441	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_B_443	9p3h	B	443	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_C_164	9p3h	C	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	65.7	0.293	0	SeMet(control)
+MSE_9p3h_C_186	9p3h	C	186	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_C_394	9p3h	C	394	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
 MSE_9p3h_C_4	9p3h	C	4	MSE	boshqa	20260617	1.85	B2FKX1	1	444	0	clean	1	58.9	0.263	0	SeMet(control)
-MSE_9p3h_C_441	9p3h	C	441	MSE	boshqa	20260617	1.85			444	0	unknown	0	58.9	0.263	0	SeMet(control)
-MSE_9p3h_C_443	9p3h	C	443	MSE	boshqa	20260617	1.85			444	0	unknown	0	58.9	0.263	0	SeMet(control)
-MSE_9p3h_D_164	9p3h	D	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	63.7	0.285	0	SeMet(control)
-MSE_9p3h_D_186	9p3h	D	186	MSE	boshqa	20260617	1.85			444	0	unknown	0	63.7	0.285	0	SeMet(control)
-MSE_9p3h_D_394	9p3h	D	394	MSE	boshqa	20260617	1.85			444	0	unknown	0	63.7	0.285	0	SeMet(control)
+MSE_9p3h_C_441	9p3h	C	441	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_C_443	9p3h	C	443	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_D_164	9p3h	D	164	MSE	boshqa	20260617	1.85	B2FKX1	161	444	0	clean	1	42.6	0.19	1	SeMet(control)
+MSE_9p3h_D_186	9p3h	D	186	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_D_394	9p3h	D	394	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
 MSE_9p3h_D_4	9p3h	D	4	MSE	boshqa	20260617	1.85	B2FKX1	1	444	0	clean	1	63.7	0.285	0	SeMet(control)
-MSE_9p3h_D_441	9p3h	D	441	MSE	boshqa	20260617	1.85			444	0	unknown	0	63.7	0.285	0	SeMet(control)
-MSE_9p3h_D_443	9p3h	D	443	MSE	boshqa	20260617	1.85			444	0	unknown	0	63.7	0.285	0	SeMet(control)
+MSE_9p3h_D_441	9p3h	D	441	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
+MSE_9p3h_D_443	9p3h	D	443	MSE	boshqa	20260617	1.85			444	0	unknown	0				SeMet(control)
 PCA_9p4c_B_1	9p4c	B	1	PCA	boshqa	20251112	1.52				0	unknown	0				other
 MSE_9p4u_A_185	9p4u	A	185	MSE	boshqa	20260624	2.0	Q18BY6	656	249	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9p50_A_134	9p50	A	134	MSE	boshqa	20260624	2.0	Q9KPS7	161	233	1	clean	1	0.0	0.0	1	SeMet(control)
@@ -1106,9 +1106,9 @@ MSE_9p50_B_134	9p50	B	134	MSE	boshqa	20260624	2.0	Q9KPS7	161	233	1	clean	1	0.0	0
 MSE_9p50_B_38	9p50	B	38	MSE	boshqa	20260624	2.0	Q9KPS7	65	233	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9p50_B_51	9p50	B	51	MSE	boshqa	20260624	2.0	Q9KPS7	78	233	1	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9p6d_A_219	9p6d	A	219	MSE	boshqa	20260624	2.0	Q18BL4	262	313	0	clean	1	9.8	0.044	1	SeMet(control)
-MSE_9p6d_A_85	9p6d	A	85	MSE	boshqa	20260624	2.0			313	0	unknown	0	9.8	0.044	1	SeMet(control)
+MSE_9p6d_A_85	9p6d	A	85	MSE	boshqa	20260624	2.0			313	0	unknown	0				SeMet(control)
 MSE_9p6d_B_219	9p6d	B	219	MSE	boshqa	20260624	2.0	Q18BL4	262	313	0	clean	1	10.9	0.049	1	SeMet(control)
-MSE_9p6d_B_85	9p6d	B	85	MSE	boshqa	20260624	2.0			313	0	unknown	0	10.9	0.049	1	SeMet(control)
+MSE_9p6d_B_85	9p6d	B	85	MSE	boshqa	20260624	2.0			313	0	unknown	0				SeMet(control)
 TPO_9pc1_A_197	9pc1	A	197	TPO	fosfo	20260513	1.552				0	unknown	0				phospho
 SEP_9pc1_A_338	9pc1	A	338	SEP	fosfo	20260513	1.552				0	unknown	0				phospho
 LLP_9pep_A_295	9pep	A	295	LLP	boshqa	20260311	1.92	A0A443I7W9	275	490	0	clean	1	0.0	0.0	1	other
@@ -1119,78 +1119,78 @@ LLP_9pep_E_295	9pep	E	295	LLP	boshqa	20260311	1.92	A0A443I7W9	275	490	0	clean	1	
 LLP_9pep_F_295	9pep	F	295	LLP	boshqa	20260311	1.92	A0A443I7W9	275	490	0	clean	1	23.7	0.1	1	other
 PCA_9pi9_E_1	9pi9	E	1	PCA	boshqa	20251210	1.56	P09758	31	250	1	clean	1	9.1	0.041	1	other
 PCA_9pi9_F_1	9pi9	F	1	PCA	boshqa	20251210	1.56			250	1	unknown	0				other
-MSE_9pl3_A_134	9pl3	A	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_246	9pl3	A	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_269	9pl3	A	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	2.4	0.011	1	SeMet(control)
+MSE_9pl3_A_134	9pl3	A	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl3_A_246	9pl3	A	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	22.8	0.102	1	SeMet(control)
+MSE_9pl3_A_269	9pl3	A	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	2.7	0.012	1	SeMet(control)
 MSE_9pl3_A_30	9pl3	A	30	MSE	boshqa	20260715	1.95	Q8DYG3	61	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_326	9pl3	A	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_375	9pl3	A	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	2.4	0.011	1	SeMet(control)
+MSE_9pl3_A_326	9pl3	A	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	90.7	0.405	0	SeMet(control)
+MSE_9pl3_A_375	9pl3	A	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	35.0	0.156	1	SeMet(control)
 MSE_9pl3_A_391	9pl3	A	391	MSE	boshqa	20260715	1.95	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl3_A_392	9pl3	A	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	2.4	0.011	1	SeMet(control)
+MSE_9pl3_A_392	9pl3	A	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl3_A_407	9pl3	A	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_433	9pl3	A	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_A_486	9pl3	A	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	2.4	0.011	1	SeMet(control)
-MSE_9pl3_B_134	9pl3	B	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_246	9pl3	B	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_269	9pl3	B	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	1.2	0.005	1	SeMet(control)
+MSE_9pl3_A_433	9pl3	A	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	5.0	0.022	1	SeMet(control)
+MSE_9pl3_A_486	9pl3	A	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	9.7	0.043	1	SeMet(control)
+MSE_9pl3_B_134	9pl3	B	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl3_B_246	9pl3	B	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	22.1	0.099	1	SeMet(control)
+MSE_9pl3_B_269	9pl3	B	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	2.7	0.012	1	SeMet(control)
 MSE_9pl3_B_30	9pl3	B	30	MSE	boshqa	20260715	1.95	Q8DYG3	61	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_326	9pl3	B	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_375	9pl3	B	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_391	9pl3	B	391	MSE	boshqa	20260715	1.95	Q8DYG3	422	507	0	clean	1	2.3	0.01	1	SeMet(control)
-MSE_9pl3_B_392	9pl3	B	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_407	9pl3	B	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	1.2	0.005	1	SeMet(control)
+MSE_9pl3_B_326	9pl3	B	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	65.9	0.294	0	SeMet(control)
+MSE_9pl3_B_375	9pl3	B	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	36.4	0.162	1	SeMet(control)
+MSE_9pl3_B_391	9pl3	B	391	MSE	boshqa	20260715	1.95	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl3_B_392	9pl3	B	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	2.3	0.01	1	SeMet(control)
+MSE_9pl3_B_407	9pl3	B	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl3_B_433	9pl3	B	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	1.2	0.005	1	SeMet(control)
-MSE_9pl3_B_486	9pl3	B	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	1.2	0.005	1	SeMet(control)
+MSE_9pl3_B_486	9pl3	B	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	9.7	0.043	1	SeMet(control)
 MSE_9pl4_A_134	9pl4	A	134	MSE	boshqa	20260715	1.8	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_246	9pl4	A	246	MSE	boshqa	20260715	1.8	Q8DYG3	277	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_269	9pl4	A	269	MSE	boshqa	20260715	1.8	Q8DYG3	300	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_A_246	9pl4	A	246	MSE	boshqa	20260715	1.8	Q8DYG3	277	507	0	clean	1	1.1	0.005	1	SeMet(control)
+MSE_9pl4_A_269	9pl4	A	269	MSE	boshqa	20260715	1.8	Q8DYG3	300	507	0	clean	1	4.1	0.018	1	SeMet(control)
 MSE_9pl4_A_30	9pl4	A	30	MSE	boshqa	20260715	1.8	Q8DYG3	61	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_326	9pl4	A	326	MSE	boshqa	20260715	1.8	Q8DYG3	357	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_375	9pl4	A	375	MSE	boshqa	20260715	1.8	Q8DYG3	406	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_A_326	9pl4	A	326	MSE	boshqa	20260715	1.8	Q8DYG3	357	507	0	clean	1	64.8	0.289	0	SeMet(control)
+MSE_9pl4_A_375	9pl4	A	375	MSE	boshqa	20260715	1.8	Q8DYG3	406	507	0	clean	1	19.2	0.086	1	SeMet(control)
 MSE_9pl4_A_391	9pl4	A	391	MSE	boshqa	20260715	1.8	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl4_A_392	9pl4	A	392	MSE	boshqa	20260715	1.8	Q8DYG3	423	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_407	9pl4	A	407	MSE	boshqa	20260715	1.8	Q8DYG3	438	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_A_407	9pl4	A	407	MSE	boshqa	20260715	1.8	Q8DYG3	438	507	0	clean	1	1.2	0.005	1	SeMet(control)
 MSE_9pl4_A_433	9pl4	A	433	MSE	boshqa	20260715	1.8	Q8DYG3	464	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_A_486	9pl4	A	486	MSE	boshqa	20260715	1.8	Q8DYG3	517	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_A_486	9pl4	A	486	MSE	boshqa	20260715	1.8	Q8DYG3	517	507	0	clean	1	1.1	0.005	1	SeMet(control)
 MSE_9pl4_B_134	9pl4	B	134	MSE	boshqa	20260715	1.8	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_246	9pl4	B	246	MSE	boshqa	20260715	1.8	Q8DYG3	277	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_269	9pl4	B	269	MSE	boshqa	20260715	1.8	Q8DYG3	300	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_B_246	9pl4	B	246	MSE	boshqa	20260715	1.8	Q8DYG3	277	507	0	clean	1	9.7	0.043	1	SeMet(control)
+MSE_9pl4_B_269	9pl4	B	269	MSE	boshqa	20260715	1.8	Q8DYG3	300	507	0	clean	1	1.2	0.005	1	SeMet(control)
 MSE_9pl4_B_30	9pl4	B	30	MSE	boshqa	20260715	1.8	Q8DYG3	61	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_326	9pl4	B	326	MSE	boshqa	20260715	1.8	Q8DYG3	357	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_375	9pl4	B	375	MSE	boshqa	20260715	1.8	Q8DYG3	406	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_391	9pl4	B	391	MSE	boshqa	20260715	1.8	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_B_326	9pl4	B	326	MSE	boshqa	20260715	1.8	Q8DYG3	357	507	0	clean	1	73.4	0.328	0	SeMet(control)
+MSE_9pl4_B_375	9pl4	B	375	MSE	boshqa	20260715	1.8	Q8DYG3	406	507	0	clean	1	12.4	0.055	1	SeMet(control)
+MSE_9pl4_B_391	9pl4	B	391	MSE	boshqa	20260715	1.8	Q8DYG3	422	507	0	clean	1	1.2	0.005	1	SeMet(control)
 MSE_9pl4_B_392	9pl4	B	392	MSE	boshqa	20260715	1.8	Q8DYG3	423	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_407	9pl4	B	407	MSE	boshqa	20260715	1.8	Q8DYG3	438	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_433	9pl4	B	433	MSE	boshqa	20260715	1.8	Q8DYG3	464	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl4_B_486	9pl4	B	486	MSE	boshqa	20260715	1.8	Q8DYG3	517	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl4_B_407	9pl4	B	407	MSE	boshqa	20260715	1.8	Q8DYG3	438	507	0	clean	1	2.4	0.011	1	SeMet(control)
+MSE_9pl4_B_433	9pl4	B	433	MSE	boshqa	20260715	1.8	Q8DYG3	464	507	0	clean	1	1.4	0.006	1	SeMet(control)
+MSE_9pl4_B_486	9pl4	B	486	MSE	boshqa	20260715	1.8	Q8DYG3	517	507	0	clean	1	7.5	0.034	1	SeMet(control)
 MSE_9pl6_A_134	9pl6	A	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_A_246	9pl6	A	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_A_269	9pl6	A	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_A_246	9pl6	A	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	25.5	0.114	1	SeMet(control)
+MSE_9pl6_A_269	9pl6	A	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	3.8	0.017	1	SeMet(control)
 MSE_9pl6_A_30	9pl6	A	30	MSE	boshqa	20260715	1.95	Q8DYG3	61	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_A_326	9pl6	A	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_A_375	9pl6	A	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_A_326	9pl6	A	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	77.0	0.344	0	SeMet(control)
+MSE_9pl6_A_375	9pl6	A	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	33.8	0.151	1	SeMet(control)
 MSE_9pl6_A_391	9pl6	A	391	MSE	boshqa	20260715	1.95	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl6_A_392	9pl6	A	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl6_A_407	9pl6	A	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl6_A_433	9pl6	A	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_A_486	9pl6	A	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_A_486	9pl6	A	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	2.2	0.01	1	SeMet(control)
 MSE_9pl6_B_134	9pl6	B	134	MSE	boshqa	20260715	1.95	Q8DYG3	165	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_246	9pl6	B	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_269	9pl6	B	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_B_246	9pl6	B	246	MSE	boshqa	20260715	1.95	Q8DYG3	277	507	0	clean	1	26.9	0.12	1	SeMet(control)
+MSE_9pl6_B_269	9pl6	B	269	MSE	boshqa	20260715	1.95	Q8DYG3	300	507	0	clean	1	4.1	0.018	1	SeMet(control)
 MSE_9pl6_B_30	9pl6	B	30	MSE	boshqa	20260715	1.95	Q8DYG3	61	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_326	9pl6	B	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_375	9pl6	B	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_B_326	9pl6	B	326	MSE	boshqa	20260715	1.95	Q8DYG3	357	507	0	clean	1	85.1	0.38	0	SeMet(control)
+MSE_9pl6_B_375	9pl6	B	375	MSE	boshqa	20260715	1.95	Q8DYG3	406	507	0	clean	1	26.7	0.119	1	SeMet(control)
 MSE_9pl6_B_391	9pl6	B	391	MSE	boshqa	20260715	1.95	Q8DYG3	422	507	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9pl6_B_392	9pl6	B	392	MSE	boshqa	20260715	1.95	Q8DYG3	423	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_407	9pl6	B	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_433	9pl6	B	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	0.0	0.0	1	SeMet(control)
-MSE_9pl6_B_486	9pl6	B	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9pl6_B_407	9pl6	B	407	MSE	boshqa	20260715	1.95	Q8DYG3	438	507	0	clean	1	1.2	0.005	1	SeMet(control)
+MSE_9pl6_B_433	9pl6	B	433	MSE	boshqa	20260715	1.95	Q8DYG3	464	507	0	clean	1	1.4	0.006	1	SeMet(control)
+MSE_9pl6_B_486	9pl6	B	486	MSE	boshqa	20260715	1.95	Q8DYG3	517	507	0	clean	1	11.8	0.053	1	SeMet(control)
 HIC_9pn5_JA_243	9pn5	JA	243	HIC	boshqa	20260520	1.75				0	unknown	0				other
 TPO_9pss_A_186	9pss	A	186	TPO	fosfo	20260128	1.93	Q9NWZ3	342	304	0	seen	0	128.6	0.748	0	phospho
-TPO_9pss_A_189	9pss	A	189	TPO	fosfo	20260128	1.93	Q9NWZ3	345	304	0	seen	0	128.6	0.748	0	phospho
+TPO_9pss_A_189	9pss	A	189	TPO	fosfo	20260128	1.93	Q9NWZ3	345	304	0	seen	0	55.5	0.323	0	phospho
 SEP_9pss_A_190	9pss	A	190	SEP	fosfo	20260128	1.93	Q9NWZ3	346	304	0	seen	0	167.1	1.078	0	phospho
 TPO_9pss_B_186	9pss	B	186	TPO	fosfo	20260128	1.93	Q9NWZ3	342	304	0	seen	0	96.4	0.561	0	phospho
-TPO_9pss_B_189	9pss	B	189	TPO	fosfo	20260128	1.93	Q9NWZ3	345	304	0	seen	0	96.4	0.561	0	phospho
+TPO_9pss_B_189	9pss	B	189	TPO	fosfo	20260128	1.93	Q9NWZ3	345	304	0	seen	0	53.5	0.311	0	phospho
 SEP_9pss_B_190	9pss	B	190	SEP	fosfo	20260128	1.93	Q9NWZ3	346	304	0	seen	0	181.8	1.173	0	phospho
 ALY_9pu8_B_10	9pu8	B	10	ALY	metil/atsetil	20260422	1.4				0	unknown	0				acetyl
 HYP_9puf_A_10	9puf	A	10	HYP	boshqa	20260408	1.297				0	unknown	0				other
@@ -1253,29 +1253,29 @@ CSO_9qam_A_457	9qam	A	457	CSO	oksid Cys/Met	20251112	1.85	P12821	1101	578	0	seen
 CSO_9qan_A_460	9qan	A	460	CSO	oksid Cys/Met	20250903	1.5	P12821	1101	597	0	seen	0	18.3	0.11	1	oxidation
 CSO_9qap_A_457	9qap	A	457	CSO	oksid Cys/Met	20250903	1.5	P12821	1101	578	0	seen	0	26.7	0.16	1	oxidation
 CSO_9qaq_A_457	9qaq	A	457	CSO	oksid Cys/Met	20250903	1.9	P12821	1101	578	0	seen	0	39.4	0.236	0	oxidation
-MSE_9qbl_A_1	9qbl	A	1	MSE	boshqa	20251217	1.5			321	0	unknown	0	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_12	9qbl	A	12	MSE	boshqa	20251217	1.5			321	0	unknown	0	6.0	0.027	1	SeMet(control)
+MSE_9qbl_A_1	9qbl	A	1	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_A_12	9qbl	A	12	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
 MSE_9qbl_A_131	9qbl	A	131	MSE	boshqa	20251217	1.5	A7ICE8	254	321	0	clean	1	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_15	9qbl	A	15	MSE	boshqa	20251217	1.5			321	0	unknown	0	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_171	9qbl	A	171	MSE	boshqa	20251217	1.5	A7ICE8	294	321	0	clean	1	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_21	9qbl	A	21	MSE	boshqa	20251217	1.5			321	0	unknown	0	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_255	9qbl	A	255	MSE	boshqa	20251217	1.5	A7ICE8	378	321	0	clean	1	6.0	0.027	1	SeMet(control)
-MSE_9qbl_A_309	9qbl	A	309	MSE	boshqa	20251217	1.5	A7ICE8	432	321	0	clean	1	6.0	0.027	1	SeMet(control)
-MSE_9qbl_B_1	9qbl	B	1	MSE	boshqa	20251217	1.5			482	0	unknown	0	39.6	0.177	1	SeMet(control)
+MSE_9qbl_A_15	9qbl	A	15	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_A_171	9qbl	A	171	MSE	boshqa	20251217	1.5	A7ICE8	294	321	0	clean	1	56.7	0.253	0	SeMet(control)
+MSE_9qbl_A_21	9qbl	A	21	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_A_255	9qbl	A	255	MSE	boshqa	20251217	1.5	A7ICE8	378	321	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9qbl_A_309	9qbl	A	309	MSE	boshqa	20251217	1.5	A7ICE8	432	321	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9qbl_B_1	9qbl	B	1	MSE	boshqa	20251217	1.5			482	0	unknown	0				SeMet(control)
 MSE_9qbl_B_12	9qbl	B	12	MSE	boshqa	20251217	1.5	A7ICE9	12	482	0	clean	1	39.6	0.177	1	SeMet(control)
 MSE_9qbl_B_177	9qbl	B	177	MSE	boshqa	20251217	1.5	A7ICE9	177	482	0	clean	1	28.7	0.128	1	SeMet(control)
 CME_9qbl_B_22	9qbl	B	22	CME	oksid Cys/Met	20251217	1.5	A7ICE9	22	482	0	clean	1	20.5	0.123	1	adduct
 MSE_9qbl_B_278	9qbl	B	278	MSE	boshqa	20251217	1.5	A7ICE9	278	482	0	clean	1	2.4	0.011	1	SeMet(control)
 MSE_9qbl_B_358	9qbl	B	358	MSE	boshqa	20251217	1.5	A7ICE9	358	482	0	clean	1	37.5	0.167	1	SeMet(control)
-MSE_9qbl_C_1	9qbl	C	1	MSE	boshqa	20251217	1.5			321	0	unknown	0	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_12	9qbl	C	12	MSE	boshqa	20251217	1.5			321	0	unknown	0	15.7	0.07	1	SeMet(control)
+MSE_9qbl_C_1	9qbl	C	1	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_C_12	9qbl	C	12	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
 MSE_9qbl_C_131	9qbl	C	131	MSE	boshqa	20251217	1.5	A7ICE8	254	321	0	clean	1	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_15	9qbl	C	15	MSE	boshqa	20251217	1.5			321	0	unknown	0	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_171	9qbl	C	171	MSE	boshqa	20251217	1.5	A7ICE8	294	321	0	clean	1	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_21	9qbl	C	21	MSE	boshqa	20251217	1.5			321	0	unknown	0	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_255	9qbl	C	255	MSE	boshqa	20251217	1.5	A7ICE8	378	321	0	clean	1	15.7	0.07	1	SeMet(control)
-MSE_9qbl_C_309	9qbl	C	309	MSE	boshqa	20251217	1.5	A7ICE8	432	321	0	clean	1	15.7	0.07	1	SeMet(control)
-MSE_9qbl_D_1	9qbl	D	1	MSE	boshqa	20251217	1.5			482	0	unknown	0	39.2	0.175	1	SeMet(control)
+MSE_9qbl_C_15	9qbl	C	15	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_C_171	9qbl	C	171	MSE	boshqa	20251217	1.5	A7ICE8	294	321	0	clean	1	70.7	0.316	0	SeMet(control)
+MSE_9qbl_C_21	9qbl	C	21	MSE	boshqa	20251217	1.5			321	0	unknown	0				SeMet(control)
+MSE_9qbl_C_255	9qbl	C	255	MSE	boshqa	20251217	1.5	A7ICE8	378	321	0	clean	1	1.4	0.006	1	SeMet(control)
+MSE_9qbl_C_309	9qbl	C	309	MSE	boshqa	20251217	1.5	A7ICE8	432	321	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9qbl_D_1	9qbl	D	1	MSE	boshqa	20251217	1.5			482	0	unknown	0				SeMet(control)
 MSE_9qbl_D_12	9qbl	D	12	MSE	boshqa	20251217	1.5	A7ICE9	12	482	0	clean	1	39.2	0.175	1	SeMet(control)
 MSE_9qbl_D_177	9qbl	D	177	MSE	boshqa	20251217	1.5	A7ICE9	177	482	0	clean	1	14.7	0.066	1	SeMet(control)
 CME_9qbl_D_22	9qbl	D	22	CME	oksid Cys/Met	20251217	1.5	A7ICE9	22	482	0	clean	1	54.2	0.324	0	adduct
@@ -1305,19 +1305,19 @@ SEP_9qni_B_5	9qni	B	5	SEP	fosfo	20250903	1.8				0	unknown	0				phospho
 SEP_9qnj_B_6	9qnj	B	6	SEP	fosfo	20250903	1.3				0	unknown	0				phospho
 TPO_9qnk_B_5	9qnk	B	5	TPO	fosfo	20250903	1.6				0	unknown	0				phospho
 SEP_9qnl_B_5	9qnl	B	5	SEP	fosfo	20250903	1.3	Q92934	118	10	1	clean	1	12.9	0.083	1	phospho
-MSE_9qq7_A_132	9qq7	A	132	MSE	boshqa	20260415	1.8	E9RJ23	130	234	1	clean	1	11.0	0.049	1	SeMet(control)
-MSE_9qq7_A_200	9qq7	A	200	MSE	boshqa	20260415	1.8	E9RJ23	198	234	1	clean	1	11.0	0.049	1	SeMet(control)
-MSE_9qq7_A_209	9qq7	A	209	MSE	boshqa	20260415	1.8	E9RJ23	207	234	1	clean	1	11.0	0.049	1	SeMet(control)
-MSE_9qq7_A_3	9qq7	A	3	MSE	boshqa	20260415	1.8			234	1	unknown	0	11.0	0.049	1	SeMet(control)
+MSE_9qq7_A_132	9qq7	A	132	MSE	boshqa	20260415	1.8	E9RJ23	130	234	1	clean	1	1.4	0.006	1	SeMet(control)
+MSE_9qq7_A_200	9qq7	A	200	MSE	boshqa	20260415	1.8	E9RJ23	198	234	1	clean	1	3.9	0.018	1	SeMet(control)
+MSE_9qq7_A_209	9qq7	A	209	MSE	boshqa	20260415	1.8	E9RJ23	207	234	1	clean	1	114.5	0.511	0	SeMet(control)
+MSE_9qq7_A_3	9qq7	A	3	MSE	boshqa	20260415	1.8			234	1	unknown	0				SeMet(control)
 MSE_9qq7_A_55	9qq7	A	55	MSE	boshqa	20260415	1.8	E9RJ23	53	234	1	clean	1	11.0	0.049	1	SeMet(control)
-MSE_9qq7_A_94	9qq7	A	94	MSE	boshqa	20260415	1.8	E9RJ23	92	234	1	clean	1	11.0	0.049	1	SeMet(control)
+MSE_9qq7_A_94	9qq7	A	94	MSE	boshqa	20260415	1.8	E9RJ23	92	234	1	clean	1	1.1	0.005	1	SeMet(control)
 CME_9qqj_A_159	9qqj	A	159	CME	oksid Cys/Met	20260211	1.69	P63086	159	358	0	seen	0	50.3	0.301	0	adduct
 CSO_9qqt_A_55	9qqt	A	55	CSO	oksid Cys/Met	20250723	0.98	A0A284VQI9	55	566	0	clean	1	0.0	0.0	1	oxidation
 CSO_9qr1_A_51	9qr1	A	51	CSO	oksid Cys/Met	20250716	0.98			562	0	unknown	0	0.0	0.0	1	oxidation
 CSO_9qr1_D_51	9qr1	D	51	CSO	oksid Cys/Met	20250716	0.98			562	0	unknown	0	7.5	0.045	1	oxidation
 CME_9qtg_B_33	9qtg	B	33	CME	oksid Cys/Met	20260408	1.55	P63165	52	77	1	clean	1	3.8	0.022	1	adduct
 CSO_9qw5_A_36	9qw5	A	36	CSO	oksid Cys/Met	20260429	1.25	Q00511	36	302	0	seen	0	4.3	0.026	1	oxidation
-MSE_9qwl_A_1	9qwl	A	1	MSE	boshqa	20260429	1.95			140	1	unknown	0	66.1	0.295	0	SeMet(control)
+MSE_9qwl_A_1	9qwl	A	1	MSE	boshqa	20260429	1.95			140	1	unknown	0				SeMet(control)
 MSE_9qwl_A_105	9qwl	A	105	MSE	boshqa	20260429	1.95			140	1	unknown	0	78.7	0.351	0	SeMet(control)
 MSE_9qwl_A_58	9qwl	A	58	MSE	boshqa	20260429	1.95			140	1	unknown	0	66.1	0.295	0	SeMet(control)
 MSE_9qwl_A_80	9qwl	A	80	MSE	boshqa	20260429	1.95			140	1	unknown	0	102.5	0.457	0	SeMet(control)
@@ -1347,112 +1347,112 @@ SEP_9rag_C_40	9rag	C	40	SEP	fosfo	20260311	1.99	A0A024E1J5	40	788	0	clean	1				p
 SEP_9rag_C_5	9rag	C	5	SEP	fosfo	20260311	1.99	A0A024E1J5	5	788	0	clean	1				phospho
 SEP_9rdu_A_142	9rdu	A	142	SEP	fosfo	20251231	1.42	P25321	140	353	0	seen	0	83.4	0.538	0	phospho
 TPO_9rdu_A_200	9rdu	A	200	TPO	fosfo	20251231	1.42	P25321	198	353	0	seen	0	32.6	0.19	1	phospho
-SEP_9rdu_A_341	9rdu	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	83.4	0.538	0	phospho
+SEP_9rdu_A_341	9rdu	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	25.9	0.167	1	phospho
 SEP_9rdv_A_142	9rdv	A	142	SEP	fosfo	20251231	1.32	P25321	140	353	0	seen	0	74.8	0.483	0	phospho
 TPO_9rdv_A_200	9rdv	A	200	TPO	fosfo	20251231	1.32	P25321	198	353	0	seen	0	47.0	0.273	0	phospho
-SEP_9rdv_A_341	9rdv	A	341	SEP	fosfo	20251231	1.32	P25321	339	353	0	seen	0	74.8	0.483	0	phospho
+SEP_9rdv_A_341	9rdv	A	341	SEP	fosfo	20251231	1.32	P25321	339	353	0	seen	0	35.6	0.23	0	phospho
 SEP_9rdw_A_142	9rdw	A	142	SEP	fosfo	20251231	1.44	P25321	140	353	0	seen	0	84.5	0.545	0	phospho
 TPO_9rdw_A_200	9rdw	A	200	TPO	fosfo	20251231	1.44	P25321	198	353	0	seen	0	23.9	0.139	1	phospho
-SEP_9rdw_A_341	9rdw	A	341	SEP	fosfo	20251231	1.44	P25321	339	353	0	seen	0	84.5	0.545	0	phospho
+SEP_9rdw_A_341	9rdw	A	341	SEP	fosfo	20251231	1.44	P25321	339	353	0	seen	0	42.0	0.271	0	phospho
 SEP_9rdx_A_142	9rdx	A	142	SEP	fosfo	20251231	1.5	P25321	140	353	0	seen	0	59.1	0.382	0	phospho
 TPO_9rdx_A_200	9rdx	A	200	TPO	fosfo	20251231	1.5	P25321	198	353	0	seen	0	4.6	0.027	1	phospho
-SEP_9rdx_A_341	9rdx	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	59.1	0.382	0	phospho
+SEP_9rdx_A_341	9rdx	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	34.3	0.221	0	phospho
 SEP_9rdy_A_142	9rdy	A	142	SEP	fosfo	20251231	1.5	P25321	140	353	0	seen	0	50.6	0.326	0	phospho
 TPO_9rdy_A_200	9rdy	A	200	TPO	fosfo	20251231	1.5	P25321	198	353	0	seen	0	33.6	0.196	1	phospho
-SEP_9rdy_A_341	9rdy	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	50.6	0.326	0	phospho
+SEP_9rdy_A_341	9rdy	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	23.6	0.152	1	phospho
 SEP_9rdz_A_142	9rdz	A	142	SEP	fosfo	20251231	1.64	P25321	140	353	0	seen	0	54.6	0.353	0	phospho
 TPO_9rdz_A_200	9rdz	A	200	TPO	fosfo	20251231	1.64	P25321	198	353	0	seen	0	30.2	0.175	1	phospho
-SEP_9rdz_A_341	9rdz	A	341	SEP	fosfo	20251231	1.64	P25321	339	353	0	seen	0	54.6	0.353	0	phospho
+SEP_9rdz_A_341	9rdz	A	341	SEP	fosfo	20251231	1.64	P25321	339	353	0	seen	0	52.7	0.34	0	phospho
 SEP_9re0_A_142	9re0	A	142	SEP	fosfo	20251231	1.58	P25321	140	353	0	seen	0	58.1	0.375	0	phospho
 TPO_9re0_A_200	9re0	A	200	TPO	fosfo	20251231	1.58	P25321	198	353	0	seen	0	28.9	0.168	1	phospho
-SEP_9re0_A_341	9re0	A	341	SEP	fosfo	20251231	1.58	P25321	339	353	0	seen	0	58.1	0.375	0	phospho
+SEP_9re0_A_341	9re0	A	341	SEP	fosfo	20251231	1.58	P25321	339	353	0	seen	0	28.9	0.187	1	phospho
 SEP_9re1_A_142	9re1	A	142	SEP	fosfo	20251231	1.41	P25321	140	353	0	seen	0	58.1	0.375	0	phospho
 TPO_9re1_A_200	9re1	A	200	TPO	fosfo	20251231	1.41	P25321	198	353	0	seen	0	3.5	0.02	1	phospho
-SEP_9re1_A_341	9re1	A	341	SEP	fosfo	20251231	1.41	P25321	339	353	0	seen	0	58.1	0.375	0	phospho
+SEP_9re1_A_341	9re1	A	341	SEP	fosfo	20251231	1.41	P25321	339	353	0	seen	0	17.1	0.111	1	phospho
 SEP_9re2_A_142	9re2	A	142	SEP	fosfo	20251231	1.68	P25321	140	353	0	seen	0	81.9	0.529	0	phospho
 TPO_9re2_A_200	9re2	A	200	TPO	fosfo	20251231	1.68	P25321	198	353	0	seen	0	41.6	0.242	0	phospho
-SEP_9re2_A_341	9re2	A	341	SEP	fosfo	20251231	1.68	P25321	339	353	0	seen	0	81.9	0.529	0	phospho
+SEP_9re2_A_341	9re2	A	341	SEP	fosfo	20251231	1.68	P25321	339	353	0	seen	0	114.2	0.737	0	phospho
 SEP_9re3_A_142	9re3	A	142	SEP	fosfo	20251231	1.57	P25321	140	353	0	seen	0	62.4	0.403	0	phospho
 TPO_9re3_A_200	9re3	A	200	TPO	fosfo	20251231	1.57	P25321	198	353	0	seen	0	3.6	0.021	1	phospho
-SEP_9re3_A_341	9re3	A	341	SEP	fosfo	20251231	1.57	P25321	339	353	0	seen	0	62.4	0.403	0	phospho
+SEP_9re3_A_341	9re3	A	341	SEP	fosfo	20251231	1.57	P25321	339	353	0	seen	0	36.4	0.235	0	phospho
 SEP_9re4_A_142	9re4	A	142	SEP	fosfo	20251231	1.47	P25321	140	353	0	seen	0	71.6	0.462	0	phospho
 TPO_9re4_A_200	9re4	A	200	TPO	fosfo	20251231	1.47	P25321	198	353	0	seen	0	29.4	0.171	1	phospho
-SEP_9re4_A_341	9re4	A	341	SEP	fosfo	20251231	1.47	P25321	339	353	0	seen	0	71.6	0.462	0	phospho
+SEP_9re4_A_341	9re4	A	341	SEP	fosfo	20251231	1.47	P25321	339	353	0	seen	0	57.0	0.368	0	phospho
 SEP_9re5_A_142	9re5	A	142	SEP	fosfo	20251231	1.7	P25321	140	353	0	seen	0	83.2	0.537	0	phospho
 TPO_9re5_A_200	9re5	A	200	TPO	fosfo	20251231	1.7	P25321	198	353	0	seen	0	2.3	0.013	1	phospho
-SEP_9re5_A_341	9re5	A	341	SEP	fosfo	20251231	1.7	P25321	339	353	0	seen	0	83.2	0.537	0	phospho
+SEP_9re5_A_341	9re5	A	341	SEP	fosfo	20251231	1.7	P25321	339	353	0	seen	0	87.5	0.565	0	phospho
 SEP_9re6_A_142	9re6	A	142	SEP	fosfo	20251231	1.45	P25321	140	353	0	seen	0	92.8	0.599	0	phospho
 TPO_9re6_A_200	9re6	A	200	TPO	fosfo	20251231	1.45	P25321	198	353	0	seen	0	14.7	0.086	1	phospho
-SEP_9re6_A_341	9re6	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	92.8	0.599	0	phospho
+SEP_9re6_A_341	9re6	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	34.3	0.221	0	phospho
 SEP_9re7_A_142	9re7	A	142	SEP	fosfo	20251231	1.46	P25321	140	353	0	seen	0	93.7	0.604	0	phospho
 TPO_9re7_A_200	9re7	A	200	TPO	fosfo	20251231	1.46	P25321	198	353	0	seen	0	30.2	0.175	1	phospho
-SEP_9re7_A_341	9re7	A	341	SEP	fosfo	20251231	1.46	P25321	339	353	0	seen	0	93.7	0.604	0	phospho
+SEP_9re7_A_341	9re7	A	341	SEP	fosfo	20251231	1.46	P25321	339	353	0	seen	0	23.6	0.152	1	phospho
 SEP_9re8_A_142	9re8	A	142	SEP	fosfo	20251231	1.5	P25321	140	353	0	seen	0	59.1	0.382	0	phospho
 TPO_9re8_A_200	9re8	A	200	TPO	fosfo	20251231	1.5	P25321	198	353	0	seen	0	28.8	0.168	1	phospho
-SEP_9re8_A_341	9re8	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	59.1	0.382	0	phospho
+SEP_9re8_A_341	9re8	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	27.9	0.18	1	phospho
 SEP_9re9_A_142	9re9	A	142	SEP	fosfo	20251231	1.41	P25321	140	353	0	seen	0	76.5	0.494	0	phospho
 TPO_9re9_A_200	9re9	A	200	TPO	fosfo	20251231	1.41	P25321	198	353	0	seen	0	49.0	0.285	0	phospho
-SEP_9re9_A_341	9re9	A	341	SEP	fosfo	20251231	1.41	P25321	339	353	0	seen	0	76.5	0.494	0	phospho
+SEP_9re9_A_341	9re9	A	341	SEP	fosfo	20251231	1.41	P25321	339	353	0	seen	0	16.1	0.104	1	phospho
 SEP_9rea_A_142	9rea	A	142	SEP	fosfo	20251231	1.52	P25321	140	353	0	seen	0	58.9	0.38	0	phospho
 TPO_9rea_A_200	9rea	A	200	TPO	fosfo	20251231	1.52	P25321	198	353	0	seen	0	35.2	0.205	0	phospho
-SEP_9rea_A_341	9rea	A	341	SEP	fosfo	20251231	1.52	P25321	339	353	0	seen	0	58.9	0.38	0	phospho
+SEP_9rea_A_341	9rea	A	341	SEP	fosfo	20251231	1.52	P25321	339	353	0	seen	0	16.1	0.104	1	phospho
 SEP_9reb_A_142	9reb	A	142	SEP	fosfo	20251231	1.39	P25321	140	353	0	seen	0	71.5	0.461	0	phospho
 TPO_9reb_A_200	9reb	A	200	TPO	fosfo	20251231	1.39	P25321	198	353	0	seen	0	11.5	0.067	1	phospho
-SEP_9reb_A_341	9reb	A	341	SEP	fosfo	20251231	1.39	P25321	339	353	0	seen	0	71.5	0.461	0	phospho
+SEP_9reb_A_341	9reb	A	341	SEP	fosfo	20251231	1.39	P25321	339	353	0	seen	0	22.5	0.145	1	phospho
 SEP_9rec_A_142	9rec	A	142	SEP	fosfo	20251231	1.2	P25321	140	353	0	seen	0	55.9	0.361	0	phospho
 TPO_9rec_A_200	9rec	A	200	TPO	fosfo	20251231	1.2	P25321	198	353	0	seen	0	12.6	0.073	1	phospho
-SEP_9rec_A_341	9rec	A	341	SEP	fosfo	20251231	1.2	P25321	339	353	0	seen	0	55.9	0.361	0	phospho
+SEP_9rec_A_341	9rec	A	341	SEP	fosfo	20251231	1.2	P25321	339	353	0	seen	0	35.6	0.23	0	phospho
 SEP_9red_A_142	9red	A	142	SEP	fosfo	20251231	1.31	P25321	140	353	0	seen	0	68.8	0.444	0	phospho
 TPO_9red_A_200	9red	A	200	TPO	fosfo	20251231	1.31	P25321	198	353	0	seen	0	18.8	0.109	1	phospho
-SEP_9red_A_341	9red	A	341	SEP	fosfo	20251231	1.31	P25321	339	353	0	seen	0	68.8	0.444	0	phospho
+SEP_9red_A_341	9red	A	341	SEP	fosfo	20251231	1.31	P25321	339	353	0	seen	0	27.9	0.18	1	phospho
 SEP_9ree_A_142	9ree	A	142	SEP	fosfo	20251231	1.34	P25321	140	353	0	seen	0	72.0	0.465	0	phospho
 TPO_9ree_A_200	9ree	A	200	TPO	fosfo	20251231	1.34	P25321	198	353	0	seen	0	42.6	0.247	0	phospho
-SEP_9ree_A_341	9ree	A	341	SEP	fosfo	20251231	1.34	P25321	339	353	0	seen	0	72.0	0.465	0	phospho
+SEP_9ree_A_341	9ree	A	341	SEP	fosfo	20251231	1.34	P25321	339	353	0	seen	0	50.6	0.326	0	phospho
 SEP_9ref_A_142	9ref	A	142	SEP	fosfo	20251231	1.42	P25321	140	353	0	seen	0	47.4	0.306	0	phospho
 TPO_9ref_A_200	9ref	A	200	TPO	fosfo	20251231	1.42	P25321	198	353	0	seen	0	35.8	0.208	0	phospho
-SEP_9ref_A_341	9ref	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	47.4	0.306	0	phospho
+SEP_9ref_A_341	9ref	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	61.3	0.395	0	phospho
 SEP_9reg_A_142	9reg	A	142	SEP	fosfo	20251231	1.35	P25321	140	353	0	seen	0	66.4	0.429	0	phospho
 TPO_9reg_A_200	9reg	A	200	TPO	fosfo	20251231	1.35	P25321	198	353	0	seen	0	16.9	0.098	1	phospho
-SEP_9reg_A_341	9reg	A	341	SEP	fosfo	20251231	1.35	P25321	339	353	0	seen	0	66.4	0.429	0	phospho
+SEP_9reg_A_341	9reg	A	341	SEP	fosfo	20251231	1.35	P25321	339	353	0	seen	0	23.6	0.152	1	phospho
 SEP_9reh_A_142	9reh	A	142	SEP	fosfo	20251231	1.33	P25321	140	353	0	seen	0	59.1	0.382	0	phospho
 TPO_9reh_A_200	9reh	A	200	TPO	fosfo	20251231	1.33	P25321	198	353	0	seen	0	28.8	0.168	1	phospho
-SEP_9reh_A_341	9reh	A	341	SEP	fosfo	20251231	1.33	P25321	339	353	0	seen	0	59.1	0.382	0	phospho
+SEP_9reh_A_341	9reh	A	341	SEP	fosfo	20251231	1.33	P25321	339	353	0	seen	0	39.9	0.257	0	phospho
 SEP_9rei_A_142	9rei	A	142	SEP	fosfo	20251231	1.42	P25321	140	353	0	seen	0	76.8	0.496	0	phospho
 TPO_9rei_A_200	9rei	A	200	TPO	fosfo	20251231	1.42	P25321	198	353	0	seen	0	31.0	0.18	1	phospho
-SEP_9rei_A_341	9rei	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	76.8	0.496	0	phospho
+SEP_9rei_A_341	9rei	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	51.6	0.333	0	phospho
 SEP_9rej_A_142	9rej	A	142	SEP	fosfo	20251231	1.4	P25321	140	353	0	seen	0	86.1	0.556	0	phospho
 TPO_9rej_A_200	9rej	A	200	TPO	fosfo	20251231	1.4	P25321	198	353	0	seen	0	33.0	0.192	1	phospho
-SEP_9rej_A_341	9rej	A	341	SEP	fosfo	20251231	1.4	P25321	339	353	0	seen	0	86.1	0.556	0	phospho
+SEP_9rej_A_341	9rej	A	341	SEP	fosfo	20251231	1.4	P25321	339	353	0	seen	0	84.2	0.543	0	phospho
 SEP_9rek_A_142	9rek	A	142	SEP	fosfo	20251231	1.38	P25321	140	353	0	seen	0	85.2	0.55	0	phospho
 TPO_9rek_A_200	9rek	A	200	TPO	fosfo	20251231	1.38	P25321	198	353	0	seen	0	7.1	0.041	1	phospho
-SEP_9rek_A_341	9rek	A	341	SEP	fosfo	20251231	1.38	P25321	339	353	0	seen	0	85.2	0.55	0	phospho
+SEP_9rek_A_341	9rek	A	341	SEP	fosfo	20251231	1.38	P25321	339	353	0	seen	0	54.7	0.353	0	phospho
 SEP_9rel_A_142	9rel	A	142	SEP	fosfo	20251231	1.42	P25321	140	353	0	seen	0	61.3	0.395	0	phospho
 TPO_9rel_A_200	9rel	A	200	TPO	fosfo	20251231	1.42	P25321	198	353	0	seen	0	1.2	0.007	1	phospho
-SEP_9rel_A_341	9rel	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	61.3	0.395	0	phospho
+SEP_9rel_A_341	9rel	A	341	SEP	fosfo	20251231	1.42	P25321	339	353	0	seen	0	32.1	0.207	0	phospho
 SEP_9rem_A_142	9rem	A	142	SEP	fosfo	20251231	1.43	P25321	140	353	0	seen	0	50.4	0.325	0	phospho
 TPO_9rem_A_200	9rem	A	200	TPO	fosfo	20251231	1.43	P25321	198	353	0	seen	0	9.1	0.053	1	phospho
-SEP_9rem_A_341	9rem	A	341	SEP	fosfo	20251231	1.43	P25321	339	353	0	seen	0	50.4	0.325	0	phospho
+SEP_9rem_A_341	9rem	A	341	SEP	fosfo	20251231	1.43	P25321	339	353	0	seen	0	32.1	0.207	0	phospho
 SEP_9ren_A_142	9ren	A	142	SEP	fosfo	20251231	1.38	P25321	140	353	0	seen	0	55.9	0.361	0	phospho
 TPO_9ren_A_200	9ren	A	200	TPO	fosfo	20251231	1.38	P25321	198	353	0	seen	0	27.7	0.161	1	phospho
-SEP_9ren_A_341	9ren	A	341	SEP	fosfo	20251231	1.38	P25321	339	353	0	seen	0	55.9	0.361	0	phospho
+SEP_9ren_A_341	9ren	A	341	SEP	fosfo	20251231	1.38	P25321	339	353	0	seen	0	26.8	0.173	1	phospho
 SEP_9reo_A_142	9reo	A	142	SEP	fosfo	20251231	1.45	P25321	140	353	0	seen	0	70.7	0.456	0	phospho
 TPO_9reo_A_200	9reo	A	200	TPO	fosfo	20251231	1.45	P25321	198	353	0	seen	0	1.2	0.007	1	phospho
-SEP_9reo_A_341	9reo	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	70.7	0.456	0	phospho
+SEP_9reo_A_341	9reo	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	38.6	0.249	0	phospho
 SEP_9rep_A_142	9rep	A	142	SEP	fosfo	20251231	1.44	P25321	140	353	0	seen	0	74.0	0.477	0	phospho
 TPO_9rep_A_200	9rep	A	200	TPO	fosfo	20251231	1.44	P25321	198	353	0	seen	0	27.9	0.162	1	phospho
-SEP_9rep_A_341	9rep	A	341	SEP	fosfo	20251231	1.44	P25321	339	353	0	seen	0	74.0	0.477	0	phospho
+SEP_9rep_A_341	9rep	A	341	SEP	fosfo	20251231	1.44	P25321	339	353	0	seen	0	40.9	0.264	0	phospho
 SEP_9req_A_142	9req	A	142	SEP	fosfo	20251231	1.5	P25321	140	353	0	seen	0	88.7	0.573	0	phospho
 TPO_9req_A_200	9req	A	200	TPO	fosfo	20251231	1.5	P25321	198	353	0	seen	0	33.7	0.196	1	phospho
-SEP_9req_A_341	9req	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	88.7	0.573	0	phospho
+SEP_9req_A_341	9req	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	50.4	0.325	0	phospho
 SEP_9rer_A_142	9rer	A	142	SEP	fosfo	20251231	1.45	P25321	140	353	0	seen	0	58.9	0.38	0	phospho
 TPO_9rer_A_200	9rer	A	200	TPO	fosfo	20251231	1.45	P25321	198	353	0	seen	0	50.4	0.293	0	phospho
-SEP_9rer_A_341	9rer	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	58.9	0.38	0	phospho
+SEP_9rer_A_341	9rer	A	341	SEP	fosfo	20251231	1.45	P25321	339	353	0	seen	0	47.6	0.307	0	phospho
 SEP_9res_A_142	9res	A	142	SEP	fosfo	20251231	1.5	P25321	140	353	0	seen	0	77.1	0.498	0	phospho
 TPO_9res_A_200	9res	A	200	TPO	fosfo	20251231	1.5	P25321	198	353	0	seen	0	3.4	0.02	1	phospho
-SEP_9res_A_341	9res	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	77.1	0.498	0	phospho
+SEP_9res_A_341	9res	A	341	SEP	fosfo	20251231	1.5	P25321	339	353	0	seen	0	97.4	0.628	0	phospho
 SEP_9ret_A_142	9ret	A	142	SEP	fosfo	20251231	1.75	P25321	140	353	0	seen	0	79.7	0.514	0	phospho
 TPO_9ret_A_200	9ret	A	200	TPO	fosfo	20251231	1.75	P25321	198	353	0	seen	0	20.3	0.118	1	phospho
-SEP_9ret_A_341	9ret	A	341	SEP	fosfo	20251231	1.75	P25321	339	353	0	seen	0	79.7	0.514	0	phospho
+SEP_9ret_A_341	9ret	A	341	SEP	fosfo	20251231	1.75	P25321	339	353	0	seen	0	86.2	0.556	0	phospho
 KCX_9rex_C_220	9rex	C	220	KCX	boshqa	20260617	1.95	P41020	220	570	0	seen	0	0.0	0.0	1	carbamyl
 KCX_9rey_C_220	9rey	C	220	KCX	boshqa	20260617	1.96	P41020	220	570	0	seen	0	0.0	0.0	1	carbamyl
 CSS_9rey_C_322	9rey	C	322	CSS	oksid Cys/Met	20260617	1.96	P41020	322	570	0	clean	1	72.0	0.431	0	persulfide
@@ -1505,7 +1505,7 @@ LLP_9rwd_C_252	9rwd	C	252	LLP	boshqa	20250813	1.3	P34897	280	476	0	seen	0	0.0	0.
 LLP_9rwd_D_252	9rwd	D	252	LLP	boshqa	20250813	1.3	P34897	280	476	0	seen	0	0.0	0.0	1	other
 OCS_9rwx_A_86	9rwx	A	86	OCS	oksid Cys/Met	20260722	1.6	A0A0D0G9C2	85	454	0	clean	1	43.9	0.263	0	oxidation
 KCX_9rzh_A_114	9rzh	A	114	KCX	boshqa	20260729	1.38	W1NXW4	94	314	0	clean	1	65.7	0.279	0	carbamyl
-KCX_9rzh_A_172	9rzh	A	172	KCX	boshqa	20260729	1.38	W1NXW4	152	314	0	clean	1	65.7	0.279	0	carbamyl
+KCX_9rzh_A_172	9rzh	A	172	KCX	boshqa	20260729	1.38	W1NXW4	152	314	0	clean	1	33.6	0.142	1	carbamyl
 KCX_9rzj_A_115	9rzj	A	115	KCX	boshqa	20260729	1.75	W1NXW4	94	315	0	clean	1	95.5	0.405	0	carbamyl
 KCX_9rzj_A_173	9rzj	A	173	KCX	boshqa	20260729	1.75	W1NXW4	152	315	0	clean	1	57.9	0.246	0	carbamyl
 SEP_9s1s_C_2	9s1s	C	2	SEP	fosfo	20251210	1.62				0	unknown	0				phospho
@@ -1537,60 +1537,60 @@ SEP_9sab_C_1	9sab	C	1	SEP	fosfo	20260114	1.5				0	unknown	0				phospho
 SEP_9sab_D_1	9sab	D	1	SEP	fosfo	20260114	1.5				0	unknown	0				phospho
 TPO_9se8_A_182	9se8	A	182	TPO	fosfo	20260826	2.0	O75385	180	285	0	seen	0	26.4	0.154	1	phospho
 TPO_9se8_B_182	9se8	B	182	TPO	fosfo	20260826	2.0	O75385	180	285	0	seen	0	12.7	0.074	1	phospho
-MSE_9sij_A_1	9sij	A	1	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_122	9sij	A	122	MSE	boshqa	20260909	1.643	Q858F5	821	371	0	clean	1	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_206	9sij	A	206	MSE	boshqa	20260909	1.643	Q858F5	905	371	0	clean	1	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_21	9sij	A	21	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_24	9sij	A	24	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_252	9sij	A	252	MSE	boshqa	20260909	1.643	Q858F5	951	371	0	clean	1	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_256	9sij	A	256	MSE	boshqa	20260909	1.643	Q858F5	955	371	0	clean	1	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_30	9sij	A	30	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_60	9sij	A	60	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
-MSE_9sij_A_67	9sij	A	67	MSE	boshqa	20260909	1.643			371	0	unknown	0	2.5	0.011	1	SeMet(control)
+MSE_9sij_A_1	9sij	A	1	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
+MSE_9sij_A_122	9sij	A	122	MSE	boshqa	20260909	1.643	Q858F5	821	371	0	clean	1	1.4	0.006	1	SeMet(control)
+MSE_9sij_A_206	9sij	A	206	MSE	boshqa	20260909	1.643	Q858F5	905	371	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9sij_A_21	9sij	A	21	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
+MSE_9sij_A_24	9sij	A	24	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
+MSE_9sij_A_252	9sij	A	252	MSE	boshqa	20260909	1.643	Q858F5	951	371	0	clean	1	2.2	0.01	1	SeMet(control)
+MSE_9sij_A_256	9sij	A	256	MSE	boshqa	20260909	1.643	Q858F5	955	371	0	clean	1	1.2	0.005	1	SeMet(control)
+MSE_9sij_A_30	9sij	A	30	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
+MSE_9sij_A_60	9sij	A	60	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
+MSE_9sij_A_67	9sij	A	67	MSE	boshqa	20260909	1.643			371	0	unknown	0				SeMet(control)
 MSE_9sij_A_95	9sij	A	95	MSE	boshqa	20260909	1.643	Q858F5	794	371	0	clean	1	2.5	0.011	1	SeMet(control)
 TPO_9siv_A_222	9siv	A	222	TPO	fosfo	20260909	1.5	P48730	220	296	0	seen	0	117.6	0.684	0	phospho
 TPO_9siv_B_222	9siv	B	222	TPO	fosfo	20260909	1.5	P48730	220	296	0	seen	0	115.1	0.669	0	phospho
 CSO_9ssa_A_460	9ssa	A	460	CSO	oksid Cys/Met	20260218	1.9	P12821	1101	597	0	seen	0	44.0	0.263	0	oxidation
 YCM_9swy_A_252	9swy	A	252	YCM	oksid Cys/Met	20260128	1.72	A0A229XUD0	277	484	0	clean	1				adduct
 CME_9sxl_A_131	9sxl	A	131	CME	oksid Cys/Met	20261021	1.8	P63086	125	364	0	seen	0	8.5	0.051	1	adduct
-CME_9sxl_A_165	9sxl	A	165	CME	oksid Cys/Met	20261021	1.8	P63086	159	364	0	seen	0	8.5	0.051	1	adduct
-CME_9sxl_A_170	9sxl	A	170	CME	oksid Cys/Met	20261021	1.8	P63086	164	364	0	seen	0	8.5	0.051	1	adduct
+CME_9sxl_A_165	9sxl	A	165	CME	oksid Cys/Met	20261021	1.8	P63086	159	364	0	seen	0	67.6	0.405	0	adduct
+CME_9sxl_A_170	9sxl	A	170	CME	oksid Cys/Met	20261021	1.8	P63086	164	364	0	seen	0	22.4	0.134	1	adduct
 CME_9sxm_A_131	9sxm	A	131	CME	oksid Cys/Met	20261021	1.42	P63086	125	364	0	seen	0	8.3	0.05	1	adduct
-CME_9sxm_A_165	9sxm	A	165	CME	oksid Cys/Met	20261021	1.42	P63086	159	364	0	seen	0	8.3	0.05	1	adduct
+CME_9sxm_A_165	9sxm	A	165	CME	oksid Cys/Met	20261021	1.42	P63086	159	364	0	seen	0	48.8	0.293	0	adduct
 CME_9sxn_A_165	9sxn	A	165	CME	oksid Cys/Met	20261021	1.64	P63086	159	364	0	seen	0	50.3	0.301	0	adduct
 CME_9sxo_A_131	9sxo	A	131	CME	oksid Cys/Met	20261021	1.44	P63086	125	364	0	seen	0	19.1	0.114	1	adduct
-CME_9sxo_A_165	9sxo	A	165	CME	oksid Cys/Met	20261021	1.44	P63086	159	364	0	seen	0	19.1	0.114	1	adduct
-CME_9sxo_A_258	9sxo	A	258	CME	oksid Cys/Met	20261021	1.44	P63086	252	364	0	seen	0	19.1	0.114	1	adduct
+CME_9sxo_A_165	9sxo	A	165	CME	oksid Cys/Met	20261021	1.44	P63086	159	364	0	seen	0	49.6	0.297	0	adduct
+CME_9sxo_A_258	9sxo	A	258	CME	oksid Cys/Met	20261021	1.44	P63086	252	364	0	seen	0	77.0	0.461	0	adduct
 CME_9sxr_A_165	9sxr	A	165	CME	oksid Cys/Met	20261021	2.0	P63086	159	364	0	seen	0	64.7	0.387	0	adduct
 CME_9sxs_A_165	9sxs	A	165	CME	oksid Cys/Met	20261021	1.87	P63086	159	364	0	seen	0	48.6	0.291	0	adduct
 CME_9sxt_A_131	9sxt	A	131	CME	oksid Cys/Met	20261021	1.72	P63086	125	364	0	seen	0	11.7	0.07	1	adduct
-CME_9sxt_A_165	9sxt	A	165	CME	oksid Cys/Met	20261021	1.72	P63086	159	364	0	seen	0	11.7	0.07	1	adduct
+CME_9sxt_A_165	9sxt	A	165	CME	oksid Cys/Met	20261021	1.72	P63086	159	364	0	seen	0	47.8	0.286	0	adduct
 CME_9sxw_A_165	9sxw	A	165	CME	oksid Cys/Met	20261021	1.75	P63086	159	364	0	seen	0	55.0	0.329	0	adduct
 CME_9sxx_A_165	9sxx	A	165	CME	oksid Cys/Met	20261021	1.74	P63086	159	364	0	seen	0	59.5	0.356	0	adduct
 CME_9sxz_A_131	9sxz	A	131	CME	oksid Cys/Met	20261021	1.5	P63086	125	364	0	seen	0	14.5	0.087	1	adduct
-CME_9sxz_A_165	9sxz	A	165	CME	oksid Cys/Met	20261021	1.5	P63086	159	364	0	seen	0	14.5	0.087	1	adduct
-CME_9sxz_A_258	9sxz	A	258	CME	oksid Cys/Met	20261021	1.5	P63086	252	364	0	seen	0	14.5	0.087	1	adduct
+CME_9sxz_A_165	9sxz	A	165	CME	oksid Cys/Met	20261021	1.5	P63086	159	364	0	seen	0	65.1	0.39	0	adduct
+CME_9sxz_A_258	9sxz	A	258	CME	oksid Cys/Met	20261021	1.5	P63086	252	364	0	seen	0	104.6	0.626	0	adduct
 CME_9sy0_A_131	9sy0	A	131	CME	oksid Cys/Met	20261021	1.55	P63086	125	364	0	seen	0	21.1	0.126	1	adduct
-CME_9sy0_A_165	9sy0	A	165	CME	oksid Cys/Met	20261021	1.55	P63086	159	364	0	seen	0	21.1	0.126	1	adduct
-CME_9sy0_A_258	9sy0	A	258	CME	oksid Cys/Met	20261021	1.55	P63086	252	364	0	seen	0	21.1	0.126	1	adduct
+CME_9sy0_A_165	9sy0	A	165	CME	oksid Cys/Met	20261021	1.55	P63086	159	364	0	seen	0	47.3	0.283	0	adduct
+CME_9sy0_A_258	9sy0	A	258	CME	oksid Cys/Met	20261021	1.55	P63086	252	364	0	seen	0	99.5	0.596	0	adduct
 CME_9sy2_A_165	9sy2	A	165	CME	oksid Cys/Met	20261021	1.62	P63086	159	364	0	seen	0	47.3	0.283	0	adduct
-CSO_9syk_A_244	9syk	A	244	CSO	oksid Cys/Met	20261028	1.8	O14717	287	348	0	seen	0	94.0	0.563	0	oxidation
-CSO_9syk_A_249	9syk	A	249	CSO	oksid Cys/Met	20261028	1.8	O14717	292	348	0	clean	1	94.0	0.563	0	oxidation
+CSO_9syk_A_244	9syk	A	244	CSO	oksid Cys/Met	20261028	1.8	O14717	287	348	0	seen	0	8.6	0.051	1	oxidation
+CSO_9syk_A_249	9syk	A	249	CSO	oksid Cys/Met	20261028	1.8	O14717	292	348	0	clean	1	11.3	0.068	1	oxidation
 CME_9syk_A_26	9syk	A	26	CME	oksid Cys/Met	20261028	1.8	O14717	24	348	0	clean	1	156.4	0.937	0	adduct
 CSO_9syk_A_81	9syk	A	81	CSO	oksid Cys/Met	20261028	1.8	O14717	79	348	0	clean	1	94.0	0.563	0	oxidation
-CSO_9syl_A_244	9syl	A	244	CSO	oksid Cys/Met	20261028	1.7	O14717	287	348	0	seen	0	69.0	0.413	0	oxidation
-CSO_9syl_A_249	9syl	A	249	CSO	oksid Cys/Met	20261028	1.7	O14717	292	348	0	clean	1	69.0	0.413	0	oxidation
+CSO_9syl_A_244	9syl	A	244	CSO	oksid Cys/Met	20261028	1.7	O14717	287	348	0	seen	0	9.6	0.058	1	oxidation
+CSO_9syl_A_249	9syl	A	249	CSO	oksid Cys/Met	20261028	1.7	O14717	292	348	0	clean	1	0.0	0.0	1	oxidation
 CME_9syl_A_26	9syl	A	26	CME	oksid Cys/Met	20261028	1.7	O14717	24	348	0	clean	1	179.8	1.077	0	adduct
 CSO_9syl_A_81	9syl	A	81	CSO	oksid Cys/Met	20261028	1.7	O14717	79	348	0	clean	1	69.0	0.413	0	oxidation
-CME_9sym_A_142	9sym	A	142	CME	oksid Cys/Met	20261028	2.0	O14717	140	348	0	clean	1	128.6	0.77	0	adduct
-CME_9sym_A_249	9sym	A	249	CME	oksid Cys/Met	20261028	2.0	O14717	292	348	0	clean	1	128.6	0.77	0	adduct
+CME_9sym_A_142	9sym	A	142	CME	oksid Cys/Met	20261028	2.0	O14717	140	348	0	clean	1	79.2	0.474	0	adduct
+CME_9sym_A_249	9sym	A	249	CME	oksid Cys/Met	20261028	2.0	O14717	292	348	0	clean	1	34.2	0.205	0	adduct
 CME_9sym_A_26	9sym	A	26	CME	oksid Cys/Met	20261028	2.0	O14717	24	348	0	clean	1	128.6	0.77	0	adduct
-CSO_9szn_A_108	9szn	A	108	CSO	oksid Cys/Met	20260520	1.99	Q93009	315	353	0	clean	1	4.7	0.028	1	oxidation
-CSO_9szn_A_127	9szn	A	127	CSO	oksid Cys/Met	20260520	1.99	Q93009	334	353	0	clean	1	4.7	0.028	1	oxidation
+CSO_9szn_A_108	9szn	A	108	CSO	oksid Cys/Met	20260520	1.99	Q93009	315	353	0	clean	1	86.6	0.519	0	oxidation
+CSO_9szn_A_127	9szn	A	127	CSO	oksid Cys/Met	20260520	1.99	Q93009	334	353	0	clean	1	16.1	0.096	1	oxidation
 CSO_9szn_A_16	9szn	A	16	CSO	oksid Cys/Met	20260520	1.99	Q93009	223	353	0	clean	1	4.7	0.028	1	oxidation
-CSO_9szn_A_271	9szn	A	271	CSO	oksid Cys/Met	20260520	1.99	Q93009	478	353	0	clean	1	4.7	0.028	1	oxidation
+CSO_9szn_A_271	9szn	A	271	CSO	oksid Cys/Met	20260520	1.99	Q93009	478	353	0	clean	1	8.6	0.051	1	oxidation
 PTR_9t1u_A_191	9t1u	A	191	PTR	fosfo	20260729	1.65	O60674	1007	316	0	seen	0	120.3	0.458	0	phospho
-PTR_9t1u_A_192	9t1u	A	192	PTR	fosfo	20260729	1.65	O60674	1008	316	0	seen	0	120.3	0.458	0	phospho
+PTR_9t1u_A_192	9t1u	A	192	PTR	fosfo	20260729	1.65	O60674	1008	316	0	seen	0	89.2	0.339	0	phospho
 PCA_9t46_C_1	9t46	C	1	PCA	boshqa	20260513	1.65				0	unknown	0				other
 LLP_9t6a_A_277	9t6a	A	277	LLP	boshqa	20260930	1.25	I6YG46	277	460	0	clean	1	20.6	0.087	1	other
 SEP_9t8y_B_5	9t8y	B	5	SEP	fosfo	20260408	1.795	Q16236	344	12	1	clean	1	12.9	0.083	1	phospho
@@ -1603,7 +1603,7 @@ SEP_9tec_A_128	9tec	A	128	SEP	fosfo	20261028	1.38	P25321	140	339	0	seen	0	70.3	0
 TPO_9tec_A_186	9tec	A	186	TPO	fosfo	20261028	1.38	P25321	198	339	0	seen	0	39.0	0.227	0	phospho
 SEP_9tec_A_327	9tec	A	327	SEP	fosfo	20261028	1.38	P25321	339	339	0	seen	0	31.5	0.203	0	phospho
 CSO_9tel_A_273	9tel	A	273	CSO	oksid Cys/Met	20251231	1.436	G0YYQ5	274	673	0	clean	1	32.6	0.195	1	oxidation
-SEP_9tes_B_10	9tes	B	10	SEP	fosfo	20260408	1.217	Q53EL6	76	13	1	clean	1	0.0	0.0	1	phospho
+SEP_9tes_B_10	9tes	B	10	SEP	fosfo	20260408	1.217	Q53EL6	76	13	1	clean	1	28.3	0.183	1	phospho
 SEP_9tes_B_5	9tes	B	5	SEP	fosfo	20260408	1.217	Q53EL6	71	13	1	clean	1	0.0	0.0	1	phospho
 SEP_9tfu_B_5	9tfu	B	5	SEP	fosfo	20260408	1.997	P18848	219	13	1	clean	1	24.6	0.159	1	phospho
 SEP_9tg7_B_5	9tg7	B	5	SEP	fosfo	20260408	1.684	P30291	53	12	1	clean	1	31.5	0.203	0	phospho
@@ -1618,7 +1618,7 @@ KCX_9ti2_F_146	9ti2	F	146	KCX	boshqa	20260225	1.69	P0A434	169	342	0	seen	0	0.0	0
 CSO_9tkv_A_25	9tkv	A	25	CSO	oksid Cys/Met	20251231	1.488	D3TI84	266	692	0	clean	1	12.0	0.072	1	oxidation
 CSO_9tl1_A_25	9tl1	A	25	CSO	oksid Cys/Met	20251231	1.704	D3TI84	266	692	0	clean	1	4.5	0.027	1	oxidation
 PTR_9tm5_A_191	9tm5	A	191	PTR	fosfo	20260729	1.45	O60674	1007	316	0	seen	0	113.7	0.432	0	phospho
-PTR_9tm5_A_192	9tm5	A	192	PTR	fosfo	20260729	1.45	O60674	1008	316	0	seen	0	113.7	0.432	0	phospho
+PTR_9tm5_A_192	9tm5	A	192	PTR	fosfo	20260729	1.45	O60674	1008	316	0	seen	0	109.3	0.415	0	phospho
 CSO_9tm6_A_25	9tm6	A	25	CSO	oksid Cys/Met	20251231	1.982	D3TI84	266	692	0	clean	1	0.0	0.0	1	oxidation
 TPO_9tph_C_3	9tph	C	3	TPO	fosfo	20260415	2.0			6	1	unknown	0	60.8	0.353	0	phospho
 TPO_9tph_D_3	9tph	D	3	TPO	fosfo	20260415	2.0			6	1	unknown	0	38.6	0.224	0	phospho
@@ -1688,7 +1688,7 @@ HYP_9ufg_C_27	9ufg	C	27	HYP	boshqa	20260415	1.9			29	1	unknown	0	63.8	0.401	0	ot
 HYP_9ufg_C_3	9ufg	C	3	HYP	boshqa	20260415	1.9			29	1	unknown	0	33.5	0.211	0	other
 HYP_9ufg_C_6	9ufg	C	6	HYP	boshqa	20260415	1.9			29	1	unknown	0	16.8	0.105	1	other
 HYP_9ufg_C_9	9ufg	C	9	HYP	boshqa	20260415	1.9			29	1	unknown	0	24.2	0.152	1	other
-MSE_9uon_A_1	9uon	A	1	MSE	boshqa	20260429	1.55			490	0	unknown	0	1.1	0.005	1	SeMet(control)
+MSE_9uon_A_1	9uon	A	1	MSE	boshqa	20260429	1.55			490	0	unknown	0				SeMet(control)
 MSE_9uon_A_105	9uon	A	105	MSE	boshqa	20260429	1.55	A0A5C0C9F4	105	490	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9uon_A_174	9uon	A	174	MSE	boshqa	20260429	1.55	A0A5C0C9F4	174	490	0	clean	1	0.0	0.0	1	SeMet(control)
 MSE_9uon_A_30	9uon	A	30	MSE	boshqa	20260429	1.55	A0A5C0C9F4	30	490	0	clean	1	1.1	0.005	1	SeMet(control)
@@ -1708,13 +1708,13 @@ CSD_9uu9_A_174	9uu9	A	174	CSD	oksid Cys/Met	20260527	1.4	A2ZEX7	167	402	0	clean	
 CSD_9uu9_B_174	9uu9	B	174	CSD	oksid Cys/Met	20260527	1.4	A2ZEX7	167	402	0	clean	1	0.0	0.0	1	oxidation
 CSD_9uua_A_174	9uua	A	174	CSD	oksid Cys/Met	20260527	1.435	A2ZEX7	167	402	0	clean	1	8.8	0.053	1	oxidation
 CSD_9uua_B_174	9uua	B	174	CSD	oksid Cys/Met	20260527	1.435	A2ZEX7	167	402	0	clean	1	8.8	0.053	1	oxidation
-MSE_9uvm_A_1	9uvm	A	1	MSE	boshqa	20260121	1.8			479	0	unknown	0	2.4	0.011	1	SeMet(control)
+MSE_9uvm_A_1	9uvm	A	1	MSE	boshqa	20260121	1.8			479	0	unknown	0				SeMet(control)
 MSE_9uvm_A_154	9uvm	A	154	MSE	boshqa	20260121	1.8	A3CPB6	154	479	0	seen	0	2.4	0.011	1	SeMet(control)
 MSE_9uvm_A_222	9uvm	A	222	MSE	boshqa	20260121	1.8	A3CPB6	222	479	0	seen	0	9.7	0.043	1	SeMet(control)
 MSE_9uvm_A_226	9uvm	A	226	MSE	boshqa	20260121	1.8	A3CPB6	226	479	0	seen	0	1.1	0.005	1	SeMet(control)
 MSE_9uvm_A_394	9uvm	A	394	MSE	boshqa	20260121	1.8	A3CPB6	394	479	0	seen	0	4.6	0.02	1	SeMet(control)
 MSE_9uvm_A_414	9uvm	A	414	MSE	boshqa	20260121	1.8	A3CPB6	414	479	0	seen	0	0.0	0.0	1	SeMet(control)
-MSE_9uvm_A_9	9uvm	A	9	MSE	boshqa	20260121	1.8			479	0	unknown	0	2.4	0.011	1	SeMet(control)
+MSE_9uvm_A_9	9uvm	A	9	MSE	boshqa	20260121	1.8			479	0	unknown	0				SeMet(control)
 LLP_9uvs_A_291	9uvs	A	291	LLP	boshqa	20260429	1.73	A0A1L3IA00	291	464	0	clean	1	0.0	0.0	1	other
 LLP_9uvs_B_291	9uvs	B	291	LLP	boshqa	20260429	1.73	A0A1L3IA00	291	464	0	clean	1	0.0	0.0	1	other
 HYP_9vb8_B_10	9vb8	B	10	HYP	boshqa	20260527	1.6			26	1	unknown	0	14.9	0.094	1	other
@@ -1826,16 +1826,16 @@ HYP_9vme_C_6	9vme	C	6	HYP	boshqa	20260701	1.94			28	1	unknown	0	56.5	0.355	0	oth
 HYP_9vme_C_9	9vme	C	9	HYP	boshqa	20260701	1.94			28	1	unknown	0	61.9	0.39	0	other
 PCA_9vn8_A_1	9vn8	A	1	PCA	boshqa	20260701	1.65	A0A086T4F9	27	479	0	clean	1	66.2	0.294	0	other
 MLZ_9vno_B_4	9vno	B	4	MLZ	metil/atsetil	20260204	1.5	Q2RAD9	5	12	1	clean	1	0.0	0.0	1	methyl
-MSE_9vtv_A_17	9vtv	A	17	MSE	boshqa	20251105	1.9			262	0	unknown	0	30.9	0.138	1	SeMet(control)
-MSE_9vtv_A_20	9vtv	A	20	MSE	boshqa	20251105	1.9			262	0	unknown	0	30.9	0.138	1	SeMet(control)
-MSE_9vtv_A_26	9vtv	A	26	MSE	boshqa	20251105	1.9			262	0	unknown	0	30.9	0.138	1	SeMet(control)
+MSE_9vtv_A_17	9vtv	A	17	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
+MSE_9vtv_A_20	9vtv	A	20	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
+MSE_9vtv_A_26	9vtv	A	26	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
 MSE_9vtv_A_87	9vtv	A	87	MSE	boshqa	20251105	1.9	A0A0H3B0R1	80	262	0	clean	1	30.9	0.138	1	SeMet(control)
-MSE_9vtv_A_99	9vtv	A	99	MSE	boshqa	20251105	1.9	A0A0H3B0R1	92	262	0	clean	1	30.9	0.138	1	SeMet(control)
-MSE_9vtv_B_17	9vtv	B	17	MSE	boshqa	20251105	1.9			262	0	unknown	0	32.7	0.146	1	SeMet(control)
-MSE_9vtv_B_20	9vtv	B	20	MSE	boshqa	20251105	1.9			262	0	unknown	0	32.7	0.146	1	SeMet(control)
-MSE_9vtv_B_26	9vtv	B	26	MSE	boshqa	20251105	1.9			262	0	unknown	0	32.7	0.146	1	SeMet(control)
+MSE_9vtv_A_99	9vtv	A	99	MSE	boshqa	20251105	1.9	A0A0H3B0R1	92	262	0	clean	1	0.0	0.0	1	SeMet(control)
+MSE_9vtv_B_17	9vtv	B	17	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
+MSE_9vtv_B_20	9vtv	B	20	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
+MSE_9vtv_B_26	9vtv	B	26	MSE	boshqa	20251105	1.9			262	0	unknown	0				SeMet(control)
 MSE_9vtv_B_87	9vtv	B	87	MSE	boshqa	20251105	1.9	A0A0H3B0R1	80	262	0	clean	1	32.7	0.146	1	SeMet(control)
-MSE_9vtv_B_99	9vtv	B	99	MSE	boshqa	20251105	1.9	A0A0H3B0R1	92	262	0	clean	1	32.7	0.146	1	SeMet(control)
+MSE_9vtv_B_99	9vtv	B	99	MSE	boshqa	20251105	1.9	A0A0H3B0R1	92	262	0	clean	1	0.0	0.0	1	SeMet(control)
 CSO_9vwy_A_114	9vwy	A	114	CSO	oksid Cys/Met	20250730	1.83	P0DTD1	1674	317	0	seen	0	0.0	0.0	1	oxidation
 CSD_9wbe_A_169	9wbe	A	169	CSD	oksid Cys/Met	20260304	1.91	P13114	169	395	0	seen	0	7.5	0.045	1	oxidation
 CSD_9wbe_B_169	9wbe	B	169	CSD	oksid Cys/Met	20260304	1.91	P13114	169	395	0	seen	0	19.4	0.116	1	oxidation
@@ -1942,11 +1942,11 @@ CSO_9ygw_B_109	9ygw	B	109	CSO	oksid Cys/Met	20251126	0.88	Q46948	106	199	1	clean
 CSD_9ygx_A_109	9ygx	A	109	CSD	oksid Cys/Met	20251015	0.97	Q99497	106	192	1	seen	0	0.0	0.0	1	oxidation
 MSE_9yi3_A_13	9yi3	A	13	MSE	boshqa	20251015	1.82	O32504	37	276	0	seen	0	0.0	0.0	1	SeMet(control)
 MSE_9yi3_A_191	9yi3	A	191	MSE	boshqa	20251015	1.82	O32504	215	276	0	seen	0	82.1	0.367	0	SeMet(control)
-MSE_9yi3_A_199	9yi3	A	199	MSE	boshqa	20251015	1.82	O32504	223	276	0	seen	0	82.1	0.367	0	SeMet(control)
+MSE_9yi3_A_199	9yi3	A	199	MSE	boshqa	20251015	1.82	O32504	223	276	0	seen	0	54.4	0.243	0	SeMet(control)
 MSE_9yi3_A_95	9yi3	A	95	MSE	boshqa	20251015	1.82	O32504	119	276	0	seen	0	19.4	0.087	1	SeMet(control)
 MSE_9yi3_B_13	9yi3	B	13	MSE	boshqa	20251015	1.82	O32504	37	276	0	seen	0	0.0	0.0	1	SeMet(control)
 MSE_9yi3_B_191	9yi3	B	191	MSE	boshqa	20251015	1.82	O32504	215	276	0	seen	0	65.6	0.293	0	SeMet(control)
-MSE_9yi3_B_199	9yi3	B	199	MSE	boshqa	20251015	1.82	O32504	223	276	0	seen	0	65.6	0.293	0	SeMet(control)
+MSE_9yi3_B_199	9yi3	B	199	MSE	boshqa	20251015	1.82	O32504	223	276	0	seen	0	19.2	0.086	1	SeMet(control)
 MSE_9yi3_B_95	9yi3	B	95	MSE	boshqa	20251015	1.82	O32504	119	276	0	seen	0	28.2	0.126	1	SeMet(control)
 CSO_9ykf_A_109	9ykf	A	109	CSO	oksid Cys/Met	20251022	0.98	Q46948	106	199	1	clean	1	0.0	0.0	1	oxidation
 CSO_9ykf_B_109	9ykf	B	109	CSO	oksid Cys/Met	20251022	0.98	Q46948	106	199	1	clean	1	0.0	0.0	1	oxidation

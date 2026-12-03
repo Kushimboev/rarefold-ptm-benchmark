@@ -2,7 +2,6 @@ site	chem	neighbor_sc_rmsd_median	n_residues
 ALY_23ag_B_6	acetyl	1.032	3
 CME_10ga_A_49	adduct	0.180	13
 CME_29sj_B_15	adduct	0.320	15
-CME_31df_A_91	adduct	0.266	11
 CME_44nr_A_72	adduct	0.261	11
 CME_9efp_A_17	adduct	0.410	11
 CME_9iok_A_133	adduct	0.305	15

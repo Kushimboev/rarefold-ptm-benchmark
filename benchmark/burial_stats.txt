@@ -3,21 +3,21 @@ clean saytlar: 316 · RSA hisoblangan 305 · RSA yo'q 11
 tasnif: saytning MEDIAN RSA si; < 0.20 = ko'milgan
 
 sinf              jami  komilgan  sirtda  medianRSA
-SeMet(control)     114        85      29      0.015
+SeMet(control)     114        88      26      0.013
 methyl              77        24      53      0.284
-oxidation           41        31      10      0.077
+oxidation           41        31      10      0.081
 other               24        23       1      0.007
-phospho             23        17       6      0.058
+phospho             23        17       6      0.083
 adduct              16         9       7      0.164
-carbamyl             6         4       2      0.002
+carbamyl             6         5       1      0.002
 persulfide           3         2       1      0.046
 acetyl               1         1       0      0.036
 
 === R14a: kodlararo median(RSA) vs floor_added ===
 kod     n_juft  n_sayt   medRSA  floor_added
-CME        160      12    0.200         0.85
+CME        160      12    0.191         0.85
 CSD         90       7    0.064         0.28
-CSO        231      29    0.077         0.32
+CSO        231      29    0.081         0.32
 CSS         27       3    0.046         0.24
 KCX        128       6    0.002         0.36
 LLP         94      20    0.001         0.36
@@ -27,16 +27,15 @@ MLY        273      49    0.284         0.81
 MLZ         67      25    0.303         0.56
 OCS         73       3    0.170         0.32
 PCA        116       4    0.033         0.18
-PTR         49       3    0.058         0.55
+PTR         49       3    0.153         0.55
 SEP        130      15    0.083         0.43
 TPO         75       5    0.013         0.30
 YCM         35       4    0.068         1.48
 
-R14a: Spearman rho = 0.541, p = 0.0160, n_kod = 16 => tasdiqlanmadi
+R14a: Spearman rho = 0.582, p = 0.0074, n_kod = 16 => TASDIQ
   (chegara o'lchovdan oldin: rho >= 0.50 va p < 0.01)
 
 === R14b: bitta kod ichida buried vs exposed floor_added ===
 ⚠ Bu nazorat kimyoviy uzunlik effektini chiqaradi: bir xil kod ichida solishtiriladi.
 kod     buried n  bur med  exposed n  exp med  nisbat
-CSO            3     0.61          3     0.23    0.38x
 MLY            8     0.24         18     0.38    1.59x

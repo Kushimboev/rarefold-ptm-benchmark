@@ -1,7 +1,7 @@
 model	class	catastrophic placements	with clash (< 2.2 Å)	%	median closest approach (Å)
 RareFold	oxidation	23	6	26	2.64
-RareFold	methyl	60	11	18	3.48
-RareFold	adduct	12	8	67	1.59
+RareFold	methyl	59	11	19	3.52
+RareFold	adduct	11	7	64	1.55
 RareFold	phospho	2	2	100	1.00
 RareFold	other	15	15	100	0.69
 Boltz-2	oxidation	13	0	0	3.41
@@ -11,7 +11,7 @@ Boltz-2	phospho	1	0	0	2.65
 Boltz-2	other	20	20	100	1.40
 Chai-1	oxidation	10	1	10	3.31
 Chai-1	methyl	40	0	0	3.64
-Chai-1	adduct	6	0	0	3.52
+Chai-1	adduct	5	0	0	3.74
 Chai-1	phospho	1	0	0	3.30
 Chai-1	other	1	0	0	2.60
 AlphaFold 3	oxidation	10	0	0	3.55

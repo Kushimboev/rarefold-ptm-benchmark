@@ -2,7 +2,8 @@
 # Foydalanish: post.sh <mod|canon>  — butun tahlilni qayta yurgizadi; benchmark/ va paper/supplement/ snapshot'ini S/snap_<gate>/ ga oladi
 set -u; GATE=$1; export R18_GATE=$GATE
 B=${RFPTM_BASE:-/home/md/Desktop/Shavkat_PhD/RareFold_PTM}; S=${WORK:-/tmp/rfptm_review25}
-P=${PY:-/home/md/miniconda3/bin/python3}; C=${PY_GEMMI:-/home/md/miniconda3/envs/chai1/bin/python};   # PY: biopython bor python; PY_GEMMI: gemmi bor python L=$S/post_$GATE; mkdir -p $L; cd $B
+P=${PY:-/home/md/miniconda3/bin/python3}; C=${PY_GEMMI:-/home/md/miniconda3/envs/chai1/bin/python};   # PY: biopython bor python; PY_GEMMI: gemmi bor python
+L=$S/post_$GATE; mkdir -p $L; cd $B   # v7: bu qator avval izoh ichida qolib ketgan edi (run() L ni topmasdi)
 run(){ local name=$1; shift; "$@" > $L/$name.log 2>&1; echo "$name exit=$?"; }
 for m in rarefold boltz chai af3 boltz_s5 chai_s5 af3_s5 boltz_seen; do run p5_$m $P scripts/p5_analyse.py $m; done
 run p5b $P scripts/p5b_summary.py rarefold boltz chai af3

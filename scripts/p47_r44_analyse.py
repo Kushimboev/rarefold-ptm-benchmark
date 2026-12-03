@@ -82,7 +82,10 @@ def block(label, SS, oracle=None):
         L.append(f"{m:6} sayt {s['sites']:3} ({s['prot']} oqsil) | qo'shilgan: sayt-median {s['added_site']:.2f}, UniProt-median {s['added_u']:.2f} "
                  f"{'>' if s['added_u'] > 2*oracle else '≤'} {2*oracle:.2f} | qo'shnilar (butun YZ) UniProt {s['nbw_u']:.2f} (sayt {s['nbw_site']:.2f}) | "
                  f"d median {s['d']:+.2f} [{s['d_lo']:+.2f}, {s['d_hi']:+.2f}] (n={s['n_d']}) | >2 Å {100*s['cat']:.0f}% [{100*s['cat_lo']:.0f}–{100*s['cat_hi']:.0f}]")
-    L.append("HUKM: " + verdict(st, oracle)); return st
+    v = verdict(st, oracle); L.append("HUKM: " + v)
+    BLOCKS.append(dict(label=label, oracle=oracle, verdict=v, models={m: {k: (None if isinstance(x, float) and np.isnan(x) else x) for k, x in st[m].items()} for m in MODELS}))   # SI uchun (faqat chiqish)
+    return st
+BLOCKS = []
 main = block("BIRLAMCHI", SITES)
 if SENS:
     common = set.intersection(*[{x["site"] for x in SITES[m]} for m in MODELS])
@@ -116,3 +119,4 @@ with open(f"{BM}/r44_{TAG}_sites.tsv", "w") as o:
     for m in MODELS:
         for x in SITES[m]: o.write(m + "\t" + "\t".join(f"{x[k]:.3f}" if isinstance(x[k], float) else str(x[k]) for k in K) + "\n")
 open(f"{BM}/r44_{TAG}_summary.txt", "w").write("\n".join(L) + "\n"); print("\n".join(L))
+import json; json.dump(dict(codes=sorted(CODES), oracle=ORACLE, per_code_oracle=per_code_oracle, blocks=BLOCKS), open(f"{BM}/r44_{TAG}_stats.json", "w"), indent=1, default=float)

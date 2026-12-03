@@ -1,7 +1,6 @@
 kind	uniprot	chem	resname	plddt	rmsd	catastrophic
 ptm	P09769	adduct	-	93.70	-	1
 ptm	C3W5S0	adduct	-	98.60	-	1
-ptm	Q9NVS9	adduct	-	83.40	-	1
 ptm	Q9D6Y7	adduct	-	93.00	-	1
 ptm	Q47MA6	adduct	-	89.40	-	1
 ptm	P63165	adduct	-	98.50	-	1
@@ -99,7 +98,6 @@ ptm	Q55200	methyl	-	90.80	-	1
 ptm	Q55200	methyl	-	96.20	-	1
 ptm	Q55200	methyl	-	92.70	-	1
 ptm	Q55200	methyl	-	88.70	-	0
-ptm	P62805	methyl	-	21.20	-	1
 ptm	Q7PPB0	methyl	-	80.90	-	0
 ptm	Q7PPB0	methyl	-	89.40	-	1
 ptm	Q7PPB0	methyl	-	90.70	-	1
@@ -143,15 +141,6 @@ canonical_dplus	C3W5S0	adduct	MET	98.70	3.094	1
 canonical_dplus	C3W5S0	adduct	ILE	98.91	2.754	1
 canonical_dplus	C3W5S0	adduct	GLU	98.81	3.633	1
 canonical_dplus	C3W5S0	adduct	LEU	98.78	3.516	1
-canonical_dplus	Q9NVS9	adduct	TRP	87.88	6.633	1
-canonical_dplus	Q9NVS9	adduct	PHE	94.83	3.916	1
-canonical_dplus	Q9NVS9	adduct	GLU	92.88	2.845	1
-canonical_dplus	Q9NVS9	adduct	GLU	86.56	2.956	1
-canonical_dplus	Q9NVS9	adduct	GLN	87.75	4.631	1
-canonical_dplus	Q9NVS9	adduct	ASP	74.80	2.948	1
-canonical_dplus	Q9NVS9	adduct	ILE	69.26	1.847	0
-canonical_dplus	Q9NVS9	adduct	GLU	78.03	2.502	1
-canonical_dplus	Q9NVS9	adduct	ASN	90.58	0.734	0
 canonical_dplus	Q9D6Y7	adduct	GLN	97.26	1.938	0
 canonical_dplus	Q9D6Y7	adduct	MET	98.22	2.803	1
 canonical_dplus	Q9D6Y7	adduct	PHE	98.01	5.128	1
@@ -1039,9 +1028,6 @@ canonical_dplus	Q55200	methyl	PHE	89.78	5.217	1
 canonical_dplus	Q55200	methyl	ASN	86.60	4.236	1
 canonical_dplus	Q55200	methyl	LYS	82.39	2.449	1
 canonical_dplus	Q55200	methyl	GLU	82.44	0.948	0
-canonical_dplus	P62805	methyl	HIS	18.77	1.469	0
-canonical_dplus	P62805	methyl	ARG	20.19	1.118	0
-canonical_dplus	P62805	methyl	ARG	37.02	2.374	1
 canonical_dplus	Q7PPB0	methyl	GLU	95.64	4.325	1
 canonical_dplus	Q7PPB0	methyl	ILE	95.78	0.814	0
 canonical_dplus	Q7PPB0	methyl	ASP	90.07	2.651	1

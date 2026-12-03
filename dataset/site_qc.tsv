@@ -2,7 +2,6 @@ site	code	occupancy_min_heavy	altloc	B_ratio_to_structure_median	chain_length	no
 ALY_23ag_B_6	ALY	1.0		1.16	11	
 CME_10ga_A_49	CME	1.0		1.59	177	
 CME_29sj_B_15	CME	1.0		1.03	193	
-CME_31df_A_91	CME	1.0		1.33	280	
 CME_44nr_A_72	CME	0.5	A	1.04	233	
 CME_9efp_A_17	CME	1.0		0.96	304	
 CME_9iok_A_133	CME	1.0		1.21	181	
@@ -121,7 +120,6 @@ MLY_9wp7_A_98	MLY	1.0		1.19	311
 MLY_9wp7_B_265	MLY	1.0		1.14	313	
 MLY_9wp7_B_280	MLY	1.0		1.32	313	
 MLZ_21ee_B_9	MLZ	1.0		1.73	15	
-MLZ_8ye8_C_7	MLZ	1.0		1.36	12	
 MLZ_9d1k_B_269	MLZ	1.0		1.13	540	
 MLZ_9d1k_B_77	MLZ	1.0		1.12	540	
 MLZ_9d1k_C_207	MLZ	1.0		0.76	540	
@@ -154,7 +152,6 @@ PTR_9i24_C_10	PTR	1.0		1.95	15
 PTR_9mq5_B_27	PTR	1.0		1.04	33	
 PTR_9mq5_B_5	PTR	0.6	A,B	0.73	33	
 SEP_8rs8_E_6	SEP	1.0		0.95	11	
-SEP_9gg7_C_7	SEP	1.0		1.02	14	
 SEP_9hi4_C_37	SEP	1.0		1.16	220	
 SEP_9kbo_A_249	SEP	1.0		0.93	291	
 SEP_9kbo_A_256	SEP	1.0		0.9	291	

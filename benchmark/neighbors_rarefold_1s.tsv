@@ -1,7 +1,6 @@
 site	chem	neighbor_sc_rmsd_median	n_residues
 CME_10ga_A_49	adduct	1.492	13
 CME_29sj_B_15	adduct	2.364	15
-CME_31df_A_91	adduct	1.633	11
 CME_44nr_A_72	adduct	2.755	11
 CME_9iok_A_133	adduct	2.541	15
 CME_9qtg_B_33	adduct	1.799	15
@@ -99,7 +98,6 @@ MLY_9wp7_A_68	methyl	2.304	14
 MLY_9wp7_A_98	methyl	1.925	15
 MLY_9wp7_B_265	methyl	2.237	11
 MLY_9wp7_B_280	methyl	2.631	13
-MLZ_8ye8_C_7	methyl	1.180	4
 MLZ_9d1k_B_269	methyl	2.273	15
 MLZ_9d1k_B_77	methyl	1.975	15
 MLZ_9d1k_C_207	methyl	2.469	13

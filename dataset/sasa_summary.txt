@@ -1,34 +1,38 @@
-=== clean to'plam: kimyoviy sinf x komilganlik (mustaqil sayt) ===
-sinf              jami  komilgan  sirtda  RSAyoq
-SeMet(control)     114        94      31       0
-methyl              77        32      60       0
-oxidation           42        32      12       2
-phospho             31        19       6       8
-other               25        23       1       1
-adduct              17        10       9       3
-carbamyl             6         4       2       0
-persulfide           3         2       1       0
-acetyl               1         1       0       0
+SASA hisoblangan: 1687/1971
+RSA chegarasi: < 0.2 = komilgan (buried)
 
-=== kod bo'yicha (mustaqil sayt) ===
-kod    sinf             jami  komilgan  sirtda
-MSE    SeMet(control)    114        94      31
-MLY    methyl             49        21      42
-CSO    oxidation          30        22       8
-MLZ    methyl             25        10      16
-SEP    phospho            21        12       4
-LLP    other              20        20       0
-CME    adduct             13         7       7
-CSD    oxidation           7         6       1
-KCX    carbamyl            6         4       2
-TPO    phospho             5         5       1
-PTR    phospho             5         2       1
-PCA    other               4         3       1
-YCM    adduct              4         3       2
-CSS    persulfide          3         2       1
-M3L    methyl              3         1       2
-OCS    oxidation           3         2       2
-MHO    oxidation           2         2       1
+⚠ SASA faqat asimmetrik birlik modeli ustida — kristall qo'shnilari KIRMAYDI.
+  Ya'ni 'sirtda' = shu modelda ochiq; haqiqiy kristall kontaktini tekshirish uchun
+  biologik birlik/simmetriya kerak (preprintdan keyin).
 
-oxidation sinfi RSA taqsimoti (n=93 qoldiq): median 0.06 · p25 0.00 · p75 0.18
-  RSA<0.20 (komilgan): 78%
+=== clean to'plam: kimyoviy sinf × ko'milganlik (mustaqil sayt) ===
+sinf              jami   komilgan  sirtda   SASA yoq
+SeMet(control)     114         94      28          0
+methyl              77         32      60          0
+oxidation           42         32      12          2
+phospho             31         19       6          8
+other               25         23       1          1
+adduct              17         10       9          3
+carbamyl             6          5       2          0
+persulfide           3          2       1          0
+acetyl               1          1       0          0
+
+=== clean to'plam: kod bo'yicha (mustaqil sayt) ===
+kod    sinf            jami   komilgan  sirtda
+MSE    SeMet(control)   114         94      28
+MLY    methyl            49         21      42
+CSO    oxidation         30         22       8
+MLZ    methyl            25         10      16
+SEP    phospho           21         12       4
+LLP    other             20         20       0
+CME    adduct            13          7       7
+CSD    oxidation          7          6       1
+KCX    carbamyl           6          5       2
+TPO    phospho            5          5       1
+PTR    phospho            5          2       1
+PCA    other              4          3       1
+YCM    adduct             4          3       2
+CSS    persulfide         3          2       1
+M3L    methyl             3          1       2
+OCS    oxidation          3          2       2
+MHO    oxidation          2          2       1
