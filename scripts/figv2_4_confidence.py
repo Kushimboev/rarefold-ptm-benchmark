@@ -27,8 +27,8 @@ for k, m in enumerate(M):
     ptm = [r for r in pts[m] if r["kind"] == "ptm" and r["chem"] == "oxidation"]
     can = [r for r in pts[m] if r["kind"] == "canonical" and r["chem"] == "oxidation"]
     yp = [rate(ptm, lo, hi) for _, lo, hi in BINS]; yc = [rate(can, lo, hi)[0] for _, lo, hi in BINS]
-    a.plot(range(3), yc, ls=(0, (3, 1.6)), color=COL[m], lw=1.2, marker=MK[m], markersize=4, markerfacecolor="white", markeredgecolor=COL[m])
-    a.plot(range(3), [y for y, _ in yp], ls="-", color=COL[m], lw=2.0, marker=MK[m], markersize=5)
+    a.plot([x + 0.05 for x in range(3)], yc, ls=(0, (3, 1.6)), color=COL[m], lw=1.2, marker=MK[m], markersize=4, markerfacecolor="white", markeredgecolor=COL[m])
+    a.plot([x - 0.05 for x in range(3)], [y for y, _ in yp], ls="-", color=COL[m], lw=2.0, marker=MK[m], markersize=5)   # small dodge: PTM and canonical markers never hide each other
     for j, (y, n) in enumerate(yp):
         if np.isnan(y): a.text(j, 93, "n < 5", ha="center", va="center", fontsize=7.2, color=MUTED, fontstyle="italic")
     a.set_xticks(range(3)); a.set_xticklabels([f"{b}\n({n})" for (b, _, _), (_, n) in zip(BINS, yp)], fontsize=7.2)
@@ -74,9 +74,9 @@ bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 85); bx.
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)", x=0.30); bx.set_axisbelow(True)
 for gx_ in (20, 40): bx.plot([gx_, gx_], [min(ys) - 0.7, max(ys) + 1.3], color=GRID, lw=0.6, zorder=0)
 bx.set_title("B  Failures at pLDDT ≥ 90", loc="left", fontweight="bold", color=INK, x=-0.34, pad=14)
-bx.text(-0.34, 1.015, "open: canonical; filled: PTM", transform=bx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
+bx.text(-0.34, 1.015, "open: canonical; filled: PTM; grey italic: CI spans 1", transform=bx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
 # ---------------- C ----------------
-cx = fig.add_axes([0.085, 0.075, 0.575, 0.37])
+cx = fig.add_axes([0.085, 0.075, 0.545, 0.37])
 S = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r31_samples.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation": S[(r["model"], r["site"])].append((int(r["top"]), float(r["rmsd_added"])))
@@ -100,7 +100,7 @@ cx.set_xlim(-1, x + 2.6); cx.set_ylim(0, 6.2); cx.set_ylabel("added-atom RMSD (�
 cx.text(x + 2.5, 0.5, "≤ 1 Å", ha="right", va="center", fontsize=7.2, color=MUTED); cx.text(x + 2.5, 2.12, "> 2 Å", ha="right", va="bottom", fontsize=7.2, color=MUTED)
 title(cx, "C", "One seed rarely samples the right rotamer", "catastrophic sites; filled: top-ranked, open: other four; ring: best ≤ 1 Å")
 # ---------------- D ----------------
-dx = fig.add_axes([0.80, 0.075, 0.175, 0.37])
+dx = fig.add_axes([0.765, 0.075, 0.125, 0.37])
 R37 = list(csv.DictReader(open(f"{BASE}/benchmark/r37_samples.tsv"), delimiter="\t"))
 SUM = {r["model"]: r for r in csv.DictReader(open(f"{BASE}/benchmark/r37_summary.tsv"), delimiter="\t")}
 D = {}
@@ -113,18 +113,19 @@ for m in ("boltz", "chai", "af3"):
     best5 = np.median([min(float(x["rmsd_added"]) for x in v) for v in by.values()])
     assert len(by) == int(SUM[m]["sites"]), (m, len(by))
     D[m] = (top5, float(SUM[m]["top25_median"]), best5, float(SUM[m]["best25_median"]))
-for k, m in enumerate(("boltz", "chai", "af3")):
-    y = 2 - k; t5, t25, b5, b25 = D[m]
-    for (a5, a25), dy, filled in (((t5, t25), 0.17, True), ((b5, b25), -0.17, False)):
-        dx.annotate("", xy=(a25, y + dy), xytext=(a5, y + dy), arrowprops=dict(arrowstyle="-|>", color=COL[m], lw=1.3, mutation_scale=8, shrinkA=3, shrinkB=3))
-        dx.scatter([a5], [y + dy], marker=MK[m], s=13, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.0, zorder=3)     # 5 samples: small
-        dx.scatter([a25], [y + dy], marker=MK[m], s=40, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.3, zorder=4)   # 25 samples: large
-dx.axvline(ORACLE, color=MUTED, lw=0.8, ls=(0, (6, 2, 1, 2))); dx.text(ORACLE + 0.03, -0.42, "oracle", fontsize=7.2, color=MUTED, va="center")
-dx.set_yticks([2, 1, 0]); dx.set_yticklabels([NAME[m] for m in ("boltz", "chai", "af3")], fontsize=7.2); dx.tick_params(axis="y", length=0)
-dx.set_xlim(0.2, 1.8); dx.set_xticks([0.5, 1.0, 1.5]); dx.set_ylim(-0.55, 2.85); dx.spines["left"].set_visible(False)
-dx.set_xlabel("median RMSD (Å)"); dx.grid(axis="x", color=GRID, lw=0.6); dx.set_axisbelow(True)
-dx.set_title("D  The top pick stays", loc="left", fontweight="bold", color=INK, x=-0.55, pad=14)
-dx.text(-0.55, 1.015, "5 → 25 samples (small → large)", transform=dx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
-dx.legend(handles=[Line2D([], [], marker="s", ls="", color=MUTED, markersize=5, label="top-ranked"), Line2D([], [], marker="s", ls="", markerfacecolor="white", markeredgecolor=MUTED, markersize=5, label="best")],
-          loc="upper right", bbox_to_anchor=(1.02, 0.99), frameon=False, fontsize=7.2, handletextpad=0.2, borderaxespad=0.1)
+for m in ("boltz", "chai", "af3"):     # slopegraph: 5 samples (seed 42) -> 25 samples (five seeds)
+    t5, t25, b5, b25 = D[m]
+    dx.plot([0, 1], [t5, t25], color=COL[m], lw=1.6, zorder=2); dx.plot([0, 1], [b5, b25], color=COL[m], lw=1.2, ls=(0, (3, 1.5)), zorder=2)
+    for x_, (a_, f_) in ((0, (t5, True)), (1, (t25, True)), (0, (b5, False)), (1, (b25, False))):
+        dx.scatter([x_], [a_], marker=MK[m], s=30, color=COL[m] if f_ else "white", edgecolor=COL[m], lw=1.2, zorder=3)
+dx.axhline(ORACLE, color=MUTED, lw=0.8, ls=(0, (6, 2, 1, 2)), zorder=1); dx.text(0.5, ORACLE - 0.04, "oracle", fontsize=7.2, color=MUTED, ha="center", va="top")
+tops = sorted(((D[m][1], m) for m in ("boltz", "chai", "af3")), reverse=True)
+for k_, (v_, m) in enumerate(tops):
+    dx.text(1.13, v_, NAME[m], fontsize=7.2, color=INK, va="center")
+dx.text(1.13, np.mean([D[m][3] for m in D]), "best sample\n(dashed)", fontsize=7.2, color=MUTED, va="center", fontstyle="italic")
+dx.text(1.13, max(D[m][1] for m in D) + 0.2, "top-ranked\n(solid)", fontsize=7.2, color=MUTED, va="center", fontstyle="italic")
+dx.set_xticks([0, 1]); dx.set_xticklabels(["5", "25"], fontsize=7.6); dx.set_xlim(-0.2, 1.1); dx.set_ylim(0.3, 1.8)
+dx.set_xlabel("samples per site"); dx.set_ylabel("median RMSD (Å)", fontsize=7.6); dx.tick_params(axis="y", labelsize=7.2); dx.grid(axis="y", color=GRID, lw=0.6); dx.set_axisbelow(True)
+dx.set_title("D  The top pick stays", loc="left", fontweight="bold", color=INK, x=-0.42, pad=14)
+dx.text(-0.42, 1.015, "median, oxidised Cys/Met", transform=dx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
 save(fig, "fig4_confidence"); print("ok", {m: [round(v, 2) for v in D[m]] for m in D})

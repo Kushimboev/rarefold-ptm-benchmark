@@ -30,7 +30,7 @@ if MS == "v4":
     REVISION = ""
 else:
     FILES = [f"BIORXIV_1_manuscript_v2.pdf      (figuralar ichida, qator raqamlarisiz, {pages(f'{OUT}/BIORXIV_1_manuscript_v2.pdf')} bet)",
-             f"BIORXIV_2_supplementary_v2.pdf   (Tables S1-S27, {pages(f'{OUT}/BIORXIV_2_supplementary_v2.pdf')} bet)"]
+             f"BIORXIV_2_supplementary_v2.pdf   (Tables S1-S27, Figure S1, {pages(f'{OUT}/BIORXIV_2_supplementary_v2.pdf')} bet)"]
     REVISION = """
 [15] BU — REVIZIYA (bioRxiv v2), YANGI TOPSHIRISH EMAS
   bioRxiv hisobida: BIORXIV/2026/769521 -> "Submit a revision". DOI o'zgarmaydi (10.64898/2026.11.26.769521), v2 qo'shiladi.

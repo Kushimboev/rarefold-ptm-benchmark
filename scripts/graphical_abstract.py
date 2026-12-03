@@ -1,42 +1,82 @@
 #!/usr/bin/env python3
-"""Graphical abstract (v7, 2026-12-03): the Fig. 3C story on its own — AlphaFold 3 model of 9UBF by pLDDT, MHO 67 in the crystal with its
-electron density and the three models' side chains, and the error along the chain. Renders from scripts/fig3_render.py, profile from
-scripts/p51_site_profile.py. Output: paper/figures/graphical_abstract.{png,pdf}"""
-import os, csv, sys
+"""Graphical abstract (v7, 2026-12-03, redrawn after the third visual review): left, one confident failure — AlphaFold 3 model of 9UBF
+coloured by pLDDT and MHO 67 (author 263) in the crystal with its 2mFo-DFc density and the three models' oxygens, labelled directly;
+right, the two cohort numbers of the abstract — distal neighbour atoms vs added oxygens (site medians, Table 1 / R34) and the
+catastrophic rate at pLDDT >= 90 for PTM vs matched canonical atoms (r34 points, same rule as Fig. 4B). No number is typed by hand.
+Renders from scripts/fig3_render.py. Output: paper/figures/graphical_abstract.{png,pdf}"""
+import os, csv, sys, json, collections
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from figstyle import *
 import matplotlib.image as mpimg
 from matplotlib.patches import Rectangle, ConnectionPatch
 from matplotlib.lines import Line2D
-RD = f"{FIG}/render"
+import main_sel as MS
+RD = f"{FIG}/render"; M3 = ("boltz", "chai", "af3")
+# ---- cohort numbers (oxidised Cys/Met hold-out), from the same files as Fig. 1B and Fig. 4B ----
+ci = {(r["model"], r["measure"]): r for r in csv.DictReader(open(f"{BASE}/benchmark/table1_ci.tsv"), delimiter="\t")}
+PTM = {m: float(ci[(m, "median_rmsd_added")]["value"]) for m in M3}
+nb = collections.defaultdict(list)
+for r in csv.DictReader(open(f"{BASE}/benchmark/r34_sites.tsv"), delimiter="\t"):
+    if r["chem"] == "oxidation" and r["neighbour_dplus_median"] not in ("", "None"): nb[r["model"]].append(float(r["neighbour_dplus_median"]))
+NB = {m: float(np.median(nb[m])) for m in M3}
+def rate90(rows):
+    v = [int(r["catastrophic"]) for r in rows if float(r["plddt"]) >= 90]; return 100 * np.mean(v)
+pts = {m: list(csv.DictReader(open(f"{BASE}/benchmark/r34_points_{m}.tsv"), delimiter="\t")) for m in M3}
+HI_P = {m: rate90([r for r in pts[m] if r["kind"] == "ptm" and r["chem"] == "oxidation"]) for m in M3}
+HI_C = {m: rate90([r for r in pts[m] if r["kind"] == "canonical_dplus" and r["chem"] == "oxidation"]) for m in M3}
+print("neighbours", NB, "PTM", PTM, "pLDDT>=90 PTM", HI_P, "canonical", HI_C)
+# ---- renders ----
 def crop(img, pad=25):
     mm = (img[..., :3] < 0.975).any(axis=2); ys, xs = np.where(mm)
     return img[max(ys.min() - pad, 0):ys.max() + pad, max(xs.min() - pad, 0):xs.max() + pad], (max(ys.min() - pad, 0), max(xs.min() - pad, 0))
 ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); zm = mpimg.imread(f"{RD}/mho67_zoom.png"); ZW = zm.shape[0] - 1
 mk = mpimg.imread(f"{RD}/mho67_overview_mask.png"); sel = (mk[..., 0] > 0.8) & (mk[..., 1] < 0.3) & (mk[..., 2] > 0.8); sy, sx = np.where(sel); cy, cx = sy.mean() - oy, sx.mean() - ox
-fig = plt.figure(figsize=(FIGW, 2.9))
-fig.text(0.01, 0.97, "Confident but misplaced: the models put the oxygen where the crystal has none",
-         fontweight="bold", fontsize=9, color=INK, va="top")
-a1 = fig.add_axes([0.0, 0.14, 0.27, 0.70]); a1.imshow(ov); a1.axis("off")
-a2 = fig.add_axes([0.29, 0.14, 0.31, 0.70]); a2.imshow(zm); a2.axis("off")
-r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * r_, fill=False, ec=INK, lw=0.9))
+FS, FL = 10, 9.5                       # body and label font sizes: a graphical abstract is shown small
+fig = plt.figure(figsize=(FIGW * 1.25, 4.0))
+fig.text(0.01, 0.975, "High pLDDT does not verify a modified side chain", fontweight="bold", fontsize=13, color=INK, va="top")
+fig.text(0.01, 0.905, "Oxidised Cys/Met, hold-out crystal structures: neighbours placed right, added oxygens wrong, confidence high",
+         fontsize=FS, color=MUTED, va="top")
+a1 = fig.add_axes([0.0, 0.17, 0.235, 0.62]); a1.imshow(ov); a1.axis("off")
+a2 = fig.add_axes([0.265, 0.07, 0.30, 0.72]); a2.imshow(zm); a2.axis("off")
+r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * r_, fill=False, ec=INK, lw=1.0))
 for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZW))):
-    fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.7, ls=(0, (3, 2))))
-a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=0.9))
-a1.text(0.02, 1.0, "AlphaFold 3, by pLDDT", transform=a1.transAxes, fontsize=7.4, color=INK, va="bottom")
-a2.text(0.0, 1.01, "crystal O in its density; models' O outside", transform=a2.transAxes, fontsize=7.4, color=INK, va="bottom")
-a2.legend(handles=[Line2D([], [], marker="o", ls="", color="#d62728", markersize=5.5, label="crystal")] + [Line2D([], [], marker="o", ls="", color=COL[m], markersize=5.5, label=NAME[m]) for m in ("boltz", "chai", "af3")],
-          loc="upper left", bbox_to_anchor=(-0.03, 0.0), ncol=4, frameon=False, fontsize=7.0, handletextpad=0.05, columnspacing=0.4)
-PR = list(csv.DictReader(open(f"{BASE}/benchmark/site_profile_MHO_9ubf_A_67.tsv"), delimiter="\t"))
-c3 = fig.add_axes([0.70, 0.22, 0.29, 0.52])
-c3.axhspan(0, FLOOR, color="#dfeee6", lw=0, zorder=0); c3.axhline(CATA, color=MUTED, lw=0.8, zorder=1); c3.axvspan(-0.45, 0.45, color=PALE, lw=0, zorder=0)
-for k, m in enumerate(("boltz", "chai", "af3")):
-    dx_ = (k - 1) * 0.22; rows = [r for r in PR if r["model"] == m]
-    sc_ = [(int(r["offset"]) + dx_, float(r["rmsd"])) for r in rows if r["atoms"] == "side_chain" and r["rmsd"]]
-    c3.scatter([x for x, _ in sc_], [y for _, y in sc_], s=10, marker=MK[m], color=COL[m], lw=0, zorder=3, alpha=0.9)
-    ad = [r for r in rows if r["atoms"] == "added"][0]; c3.scatter([dx_], [float(ad["rmsd"])], s=38, marker=MK[m], color=COL[m], edgecolor="white", lw=0.6, zorder=4)
-c3.set_xlim(-8.6, 8.6); c3.set_ylim(0, 3.6); c3.set_yticks([0, 1, 2, 3]); c3.set_xticks([-8, 0, 8]); c3.set_xticklabels(["−8", "PTM", "+8"], fontsize=7.2)
-c3.tick_params(axis="y", labelsize=7.2); c3.set_ylabel("error (Å)", fontsize=7.6); c3.grid(axis="y", color=GRID, lw=0.6); c3.set_axisbelow(True)
-c3.text(0, 3.95, "neighbours right, PTM wrong", ha="center", fontsize=7.4, color=INK, va="bottom")
+    fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.8, ls=(0, (3, 2))))
+a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=1.0))
+pl67 = float([r for r in MS.results_rows("af3") if r["site"] == "MHO_9ubf_A_67"][0]["plddt_mod"])
+a1.text(0.5, 1.02, "AlphaFold 3 model, 9UBF", transform=a1.transAxes, fontsize=FL, color=INK, ha="center", va="bottom")
+a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy + r_ * 0.6), xytext=(0.0, 0.02), textcoords="axes fraction", fontsize=FL, color=INK, ha="left", va="bottom",
+            fontweight="bold", arrowprops=dict(arrowstyle="-", color=INK, lw=0.8))
+a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=8, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
+          loc="upper center", bbox_to_anchor=(0.5, -0.02), ncol=2, frameon=False, fontsize=FL - 0.5, handletextpad=0.1, columnspacing=0.8, title="pLDDT", title_fontsize=FL - 0.5)
+a2.text(0.5, 1.02, "MHO 67 in the crystal", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="bottom")
+a2.text(0.5, -0.01, "crystal oxygen in its density;\nall three models put it outside", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="top")
+zmk = mpimg.imread(f"{RD}/mho67_zoom_mask.png")[..., :3]; pos_ = {}
+for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1))):
+    yy, xx = np.where(np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2))
+    if len(yy): pos_[k] = (xx.mean(), yy.mean())
+ctr_ = np.mean(list(pos_.values()), axis=0)
+for k, lab in (("exp", "crystal O"), ("boltz", "Boltz-2"), ("chai", "Chai-1"), ("af3", "AlphaFold 3")):
+    if k not in pos_: continue
+    x_, y_ = pos_[k]; dv = np.array([x_, y_]) - ctr_; dv = dv / (np.linalg.norm(dv) + 1e-9)
+    if k != "exp": dv = np.array([-1.0, dv[1] * 1.6]); dv /= np.linalg.norm(dv)
+    tx, ty = np.array([x_, y_]) + dv * 360; ha_ = "center" if k == "exp" else "right"   # model labels end left of their atom, clear of the Thr 64 label
+    if k != "exp": tx += 0.45 * 360
+    a2.annotate(lab, xy=(x_, y_), xytext=(tx, ty), fontsize=FL, color=INK, ha=ha_, va="center", fontweight="bold" if k == "exp" else "normal",
+                bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85), arrowprops=dict(arrowstyle="-", color=INK, lw=0.7, shrinkA=0, shrinkB=4))
+# ---- right: the two cohort contrasts, one row per model ----
+def dumbbell(ax, left, right, xlab, fmt, xmax, lab_l, lab_r):
+    for k, m in enumerate(M3):
+        y = 2 - k
+        ax.plot([left[m], right[m]], [y, y], color="#e6e5e0", lw=4, solid_capstyle="round", zorder=1)
+        ax.scatter([left[m]], [y], marker=MK[m], s=55, facecolor="white", edgecolor=COL[m], lw=1.6, zorder=3)
+        ax.scatter([right[m]], [y], marker=MK[m], s=65, color=COL[m], zorder=3)
+        ax.text(right[m] + 0.04 * xmax, y, fmt(right[m]), fontsize=FL, color=INK, va="center")
+    ax.set_yticks([2, 1, 0]); ax.set_yticklabels([NAME[m] for m in M3], fontsize=FL); ax.set_ylim(-0.6, 3.0); ax.set_xlim(0, xmax)
+    ax.tick_params(axis="x", labelsize=FL - 0.5); ax.set_xlabel(xlab, fontsize=FS); ax.grid(axis="x", color=GRID, lw=0.6); ax.set_axisbelow(True)
+    ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
+    ax.text(min(left.values()), 2.55, lab_l, fontsize=FL, color=MUTED, ha="center", va="bottom")
+    ax.text(np.mean(list(right.values())), 2.55, lab_r, fontsize=FL, color=INK, ha="center", va="bottom", fontweight="bold")
+b1 = fig.add_axes([0.70, 0.50, 0.24, 0.27]); dumbbell(b1, NB, PTM, "median error (Å)", lambda v: f"{v:.2f}", 2.0, "neighbours", "added O")
+b2 = fig.add_axes([0.70, 0.08, 0.24, 0.27]); dumbbell(b2, HI_C, HI_P, "wrong by > 2 Å at pLDDT ≥ 90 (%)", lambda v: f"{v:.0f} %", 45, "canonical", "PTM")
 save(fig, "graphical_abstract"); print("ok")

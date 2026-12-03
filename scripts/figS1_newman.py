@@ -64,7 +64,7 @@ for k, m in enumerate(ORDER):
     if m == "exp":
         wheel(axw, [("Cε", E["CE"], "C", False), ("Oδ", E["O"], "O", False), ("", E["lp"], "lp", False)], [], "exp", "Cβ", True)
         caption(axw, [("Crystal", INK, "bold"), (f"density at Oδ {hu(den_exp, 1)}σ", INK, "normal"), ("× lone pair", MUTED, "normal")])
-        title(axw, "A", "MHO 67, PDB 9UBF: where each model puts the oxygen",
+        title(axw, "A", "MHO 67 (author 263), PDB 9UBF: where each model puts the oxygen",
               "Newman projection down Cγ→Sδ, Cβ up; dashed ring: crystal O, dotted ring: crystal Cε; ×, lone pair")
         continue
     a = load(f"{AN}/{site}/{m}.pdb"); P = mho(a); r = res[m][site]
@@ -91,7 +91,7 @@ for k, m in enumerate(ORDER):
     if m == "exp":
         wheel(axw, [("", t, "O", False) for t in E.values()], [], "exp", "Cα", True)
         caption(axw, [("Crystal", INK, "bold"), ("three equivalent O", MUTED, "normal")])
-        title(axw, "B", "OCS 46, PDB 9UBF: the oxygens each model builds", "Newman projection down Cβ→Sγ, Cα up; dashed rings: crystal oxygens; dashed bonds: S–O > 0.15 Å from the crystal")
+        title(axw, "B", "OCS 46 (author 242), PDB 9UBF: the oxygens each model builds", "Newman projection down Cβ→Sγ, Cα up; dashed rings: crystal oxygens; dashed bonds: S–O > 0.15 Å from the crystal")
         continue
     a = load(f"{AN}/{site}/{m}.pdb"); P = ocs(a); r = res[m][site]; so = sol(a)
     bad = [abs(x - SOe) > 0.15 for x in so]

@@ -51,7 +51,7 @@ keys = list(lad)
 for j, k in enumerate(keys):
     f_, o_, m_, n = lad[k]; y = len(keys) - 1 - j; col = EXP if k == "Oxidation" else "#5f5e58"
     cx.plot([o_, m_], [y, y], color=GRID, lw=4, solid_capstyle="round", zorder=1)
-    cx.scatter([f_], [y], marker="o", s=30, facecolor="white", edgecolor=col, lw=1.3, zorder=3)
+    cx.scatter([f_], [y], marker="|", s=90, color=col, lw=1.8, zorder=5)
     cx.scatter([o_], [y], marker="D", s=24, color=col, zorder=4)
     cx.scatter([m_], [y], marker="s", s=30, facecolor="white", edgecolor=col, lw=1.4, zorder=3)
     cx.text(m_ * 1.12, y, f"{m_:.2f} Å ({m_/o_:.0f}×)", va="center", fontsize=7.2, color=INK)
@@ -60,5 +60,5 @@ cx.get_yticklabels()[-1].set_fontweight("bold"); cx.get_yticklabels()[-1].set_co
 cx.set_xscale("log"); cx.set_xlim(0.2, 12); cx.set_xticks([0.2, 0.5, 1, 2, 5, 10]); cx.set_xticklabels(["0.2", "0.5", "1", "2", "5", "10"])
 cx.set_ylim(-0.6, len(keys) - 0.4); cx.grid(axis="x", color=GRID, lw=0.7); cx.set_axisbelow(True)
 cx.set_xlabel("Added-atom RMSD (Å), log scale")
-title(cx, "C", "A near-correct rotamer exists", "○ floor  ◆ oracle  □ guess (× oracle)")
+title(cx, "C", "A near-correct rotamer exists", "| floor  ◆ oracle  □ guess (× oracle)")
 save(fig, "fig2_ruler"); print({k: [round(x, 2) for x in v[:3]] + [v[3]] for k, v in lad.items()}, "pairs", sum(r[4] for r in rows))

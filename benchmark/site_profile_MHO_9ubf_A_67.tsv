@@ -1,52 +1,52 @@
 model	offset	residue	atoms	rmsd	plddt
-boltz	-8	ILE	side_chain	1.105	93.280
-boltz	-7	SER	side_chain	0.040	94.210
-boltz	-6	LEU	side_chain	0.106	97.580
-boltz	-5	PRO	side_chain	0.729	97.280
-boltz	-4	ARG	side_chain	0.549	96.340
-boltz	-3	THR	side_chain	0.034	96.780
-boltz	-2	ALA	side_chain	0.014	98.020
-boltz	-1	GLN	side_chain	0.137	97.590
+boltz	-8	ILE	distal	2.201	93.280
+boltz	-7	SER	distal		94.210
+boltz	-6	LEU	distal	0.138	97.580
+boltz	-5	PRO	distal		97.280
+boltz	-4	ARG	distal	0.642	96.340
+boltz	-3	THR	distal		96.780
+boltz	-2	ALA	distal		98.020
+boltz	-1	GLN	distal	0.174	97.590
 boltz	0	MHO	added	2.662	95.800
-boltz	1	GLN	side_chain	0.119	98.650
-boltz	2	TYR	side_chain	0.239	98.350
-boltz	3	ASP	side_chain	0.430	97.490
-boltz	4	ALA	side_chain	0.060	96.620
-boltz	5	THR	side_chain	0.156	97.370
-boltz	6	GLN	side_chain	2.295	95.160
-boltz	7	HIS	side_chain	0.408	96.770
-boltz	8	LEU	side_chain	2.418	90.930
-chai	-8	ILE	side_chain	0.103	92.960
-chai	-7	SER	side_chain	0.025	93.103
-chai	-6	LEU	side_chain	0.084	95.905
-chai	-5	PRO	side_chain	0.114	95.837
-chai	-4	ARG	side_chain	0.418	89.211
-chai	-3	THR	side_chain	0.065	94.544
-chai	-2	ALA	side_chain	0.035	96.020
-chai	-1	GLN	side_chain	0.059	93.540
+boltz	1	GLN	distal	0.152	98.650
+boltz	2	TYR	distal	0.273	98.350
+boltz	3	ASP	distal	0.565	97.490
+boltz	4	ALA	distal		96.620
+boltz	5	THR	distal		97.370
+boltz	6	GLN	distal	2.666	95.160
+boltz	7	HIS	distal	0.490	96.770
+boltz	8	LEU	distal	3.079	90.930
+chai	-8	ILE	distal	0.165	92.960
+chai	-7	SER	distal		93.103
+chai	-6	LEU	distal	0.096	95.905
+chai	-5	PRO	distal		95.837
+chai	-4	ARG	distal	0.490	89.211
+chai	-3	THR	distal		94.544
+chai	-2	ALA	distal		96.020
+chai	-1	GLN	distal	0.070	93.540
 chai	0	MHO	added	3.155	90.000
-chai	1	GLN	side_chain	0.108	96.663
-chai	2	TYR	side_chain	0.242	95.998
-chai	3	ASP	side_chain	0.380	95.024
-chai	4	ALA	side_chain	0.033	94.958
-chai	5	THR	side_chain	0.086	93.163
-chai	6	GLN	side_chain	1.900	86.393
-chai	7	HIS	side_chain	0.530	91.023
-chai	8	LEU	side_chain	0.192	92.853
-af3	-8	ILE	side_chain	0.089	95.870
-af3	-7	SER	side_chain	0.100	94.040
-af3	-6	LEU	side_chain	0.102	97.560
-af3	-5	PRO	side_chain	0.216	97.340
-af3	-4	ARG	side_chain	0.593	94.040
-af3	-3	THR	side_chain	0.045	96.560
-af3	-2	ALA	side_chain	0.012	97.690
-af3	-1	GLN	side_chain	0.118	96.440
+chai	1	GLN	distal	0.129	96.663
+chai	2	TYR	distal	0.275	95.998
+chai	3	ASP	distal	0.500	95.024
+chai	4	ALA	distal		94.958
+chai	5	THR	distal		93.163
+chai	6	GLN	distal	2.111	86.393
+chai	7	HIS	distal	0.634	91.023
+chai	8	LEU	distal	0.263	92.853
+af3	-8	ILE	distal	0.133	95.870
+af3	-7	SER	distal		94.040
+af3	-6	LEU	distal	0.134	97.560
+af3	-5	PRO	distal		97.340
+af3	-4	ARG	distal	0.697	94.040
+af3	-3	THR	distal		96.560
+af3	-2	ALA	distal		97.690
+af3	-1	GLN	distal	0.151	96.440
 af3	0	MHO	added	2.847	93.300
-af3	1	GLN	side_chain	0.042	98.020
-af3	2	TYR	side_chain	0.205	97.380
-af3	3	ASP	side_chain	0.408	96.610
-af3	4	ALA	side_chain	0.060	97.310
-af3	5	THR	side_chain	0.056	97.440
-af3	6	GLN	side_chain	2.582	88.670
-af3	7	HIS	side_chain	0.304	94.660
-af3	8	LEU	side_chain	0.111	95.430
+af3	1	GLN	distal	0.051	98.020
+af3	2	TYR	distal	0.233	97.380
+af3	3	ASP	distal	0.531	96.610
+af3	4	ALA	distal		97.310
+af3	5	THR	distal		97.440
+af3	6	GLN	distal	3.053	88.670
+af3	7	HIS	distal	0.365	94.660
+af3	8	LEU	distal	0.151	95.430

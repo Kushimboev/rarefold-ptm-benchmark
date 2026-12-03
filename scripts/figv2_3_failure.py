@@ -25,8 +25,8 @@ for m in M:
                [fl(r["rmsd_added"]) for r in R if fl(r["rmsd_added"]) is not None]]
 fig = plt.figure(figsize=(FIGW, 6.75))
 ax = fig.add_axes([0.095, 0.745, 0.455, 0.215]); bx = fig.add_axes([0.745, 0.745, 0.235, 0.215])
-cats = ["neighbours,\nbeyond Cγ", "parent atoms\n(no PTM)", "added atoms\nof the PTM"]
-LO = 0.015
+cats = ["neighbours,\nbeyond Cγ", "parent residue\n(unmodified run)", "added atoms\nof the PTM"]
+LO = 0.012
 for j in range(3):
     if j == 2: ax.axvspan(j - 0.48, j + 0.48, color=PALE, zorder=0, lw=0)
     for i, m in enumerate(M):
@@ -59,7 +59,7 @@ bx.set_ylim(0, 6.1); bx.set_xlim(-0.5, 3.5); bx.set_ylabel("closest approach (Å
 title(bx, "B", "Errors rarely clash", "clashing / catastrophic")
 
 # ---------- C, D: renders (scripts/fig3_render.py) and the error profile around the site (scripts/p51_site_profile.py) ----------
-import matplotlib.image as mpimg
+import matplotlib.image as mpimg, json as _json
 from matplotlib.patches import Rectangle, ConnectionPatch
 RD = f"{FIG}/render"
 def crop(img, pad=25, square=False):
@@ -67,37 +67,61 @@ def crop(img, pad=25, square=False):
     if square:
         cy, cx, h = (y0 + y1) // 2, (x0 + x1) // 2, max(y1 - y0, x1 - x0) // 2; y0, y1, x0, x1 = cy - h, cy + h, cx - h, cx + h
     return img[max(y0 - pad, 0):y1 + pad, max(x0 - pad, 0):x1 + pad], (max(y0 - pad, 0), max(x0 - pad, 0))
-ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); zm = mpimg.imread(f"{RD}/mho67_zoom.png")
+ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); zm = mpimg.imread(f"{RD}/mho67_zoom.png"); ZW = zm.shape[0] - 1
 mk = mpimg.imread(f"{RD}/mho67_overview_mask.png"); sel = (mk[..., 0] > 0.8) & (mk[..., 1] < 0.3) & (mk[..., 2] > 0.8); sy, sx = np.where(sel); cy, cx = sy.mean() - oy, sx.mean() - ox
+HB = _json.load(open(f"{RD}/mho67_zoom_hbonds.json"))
 fig.text(0.02, 0.638, "C  Confidently wrong: no prediction puts the oxygen in the density", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
-fig.text(0.02, 0.619, "MHO 67, PDB 9UBF: the model, the site in the crystal (2mFo−DFc, 1σ) and the error along the chain",
+fig.text(0.02, 0.619, "MHO 67 (author 263), PDB 9UBF: the model, the site in the crystal (2mFo−DFc, 1σ) and the error along the chain",
          fontsize=7.6, color=MUTED, va="bottom")
 a1 = fig.add_axes([0.0, 0.365, 0.255, 0.245]); a1.imshow(ov); a1.axis("off")
-a2 = fig.add_axes([0.275, 0.365, 0.30, 0.245]); a2.imshow(zm); a2.axis("off"); ZW = zm.shape[0] - 1
+a2 = fig.add_axes([0.275, 0.365, 0.30, 0.245]); a2.imshow(zm); a2.axis("off")
 r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * r_, fill=False, ec=INK, lw=0.9))
+pl67 = float([r for r in MS.results_rows("af3") if r["site"] == "MHO_9ubf_A_67"][0]["plddt_mod"])
+a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy), xytext=(0.02, 0.08), textcoords="axes fraction", fontsize=7.3, color=INK, ha="left", va="bottom",
+            arrowprops=dict(arrowstyle="-", color=INK, lw=0.7))
 for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZW))):
     fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.7, ls=(0, (3, 2))))
 a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=0.9))
+# direct labels on the four oxygens (positions from a flat-colour mask of the same view)
+zmk = mpimg.imread(f"{RD}/mho67_zoom_mask.png")[..., :3]
+pos_ = {}
+for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1))):
+    mm_ = np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2); yy, xx = np.where(mm_)
+    if len(yy): pos_[k] = (xx.mean(), yy.mean())
+ctr_ = np.mean(list(pos_.values()), axis=0)
+for k, lab in (("exp", "crystal O"), ("boltz", "Boltz-2"), ("chai", "Chai-1"), ("af3", "AlphaFold 3")):
+    if k not in pos_: continue
+    x_, y_ = pos_[k]; dv = np.array([x_, y_]) - ctr_; dv = dv / (np.linalg.norm(dv) + 1e-9)
+    if k != "exp": dv = np.array([-1.0, dv[1] * 1.6]); dv /= np.linalg.norm(dv)   # model oxygens are labelled to the left, spread vertically
+    tx, ty = np.array([x_, y_]) + dv * 330; ha_ = "center" if k == "exp" else "right"   # model labels end left of their atom, clear of the Thr 64 label
+    if k != "exp": tx += 0.45 * 330
+    a2.annotate(lab, xy=(x_, y_), xytext=(tx, ty), fontsize=7.3, color=INK, ha=ha_, va="center", fontweight="bold" if k == "exp" else "normal",
+                bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85), arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkA=0, shrinkB=4))
 a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=5.5, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
           loc="upper left", bbox_to_anchor=(0.0, 0.03), ncol=2, frameon=False, fontsize=7.2, handletextpad=0.1, columnspacing=0.6, title="AlphaFold 3 pLDDT", title_fontsize=7.2, alignment="left")
-a2.legend(handles=[Line2D([], [], marker="o", ls="", color="#d62728", markersize=6, label="crystal O"), Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density")] +
-          [Line2D([], [], marker="o", ls="", color=COL[m], markersize=6, label=NAME[m]) for m in ("boltz", "chai", "af3")],
-          loc="upper left", bbox_to_anchor=(-0.02, 0.0), ncol=3, frameon=False, fontsize=7.2, handletextpad=0.15, columnspacing=0.6)
+a2.legend(handles=[Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density, 1σ"),
+                   Line2D([], [], ls=(0, (2, 1.5)), color="#333333", lw=1.2, label=f"H-bond to Thr 64 ({HB['hbond_N']:.1f}, {HB['hbond_OG1']:.1f} Å)")],
+          loc="upper left", bbox_to_anchor=(-0.02, 0.0), ncol=1, frameon=False, fontsize=7.2, handletextpad=0.4)
 PR = list(csv.DictReader(open(f"{BASE}/benchmark/site_profile_MHO_9ubf_A_67.tsv"), delimiter="\t"))
 c3 = fig.add_axes([0.675, 0.40, 0.31, 0.165])
 c3.axhspan(0, FLOOR, color="#dfeee6", lw=0, zorder=0); c3.axhline(CATA, color=MUTED, lw=0.8, zorder=1); c3.axvspan(-0.45, 0.45, color=PALE, lw=0, zorder=0)
 for k, m in enumerate(("boltz", "chai", "af3")):
     dx_ = (k - 1) * 0.22; rows = [r for r in PR if r["model"] == m]
-    sc_ = [(int(r["offset"]) + dx_, float(r["rmsd"])) for r in rows if r["atoms"] == "side_chain" and r["rmsd"]]
+    sc_ = [(int(r["offset"]) + dx_, float(r["rmsd"])) for r in rows if r["atoms"] == "distal" and r["rmsd"]]
     c3.scatter([x for x, _ in sc_], [y for _, y in sc_], s=11, marker=MK[m], color=COL[m], lw=0, zorder=3, alpha=0.9)
     ad = [r for r in rows if r["atoms"] == "added"][0]; c3.scatter([dx_], [float(ad["rmsd"])], s=40, marker=MK[m], color=COL[m], edgecolor="white", lw=0.6, zorder=4)
+g73 = [r for r in PR if r["offset"] == "6" and r["model"] == "af3"][0]
+c3.annotate(f"{g73['residue'].capitalize()} {67 + 6}", xy=(6.2, 3.05), xytext=(3.2, 3.35), fontsize=7.2, color=INK, ha="center", va="center",
+            arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6))
 c3.set_xlim(-8.6, 8.6); c3.set_ylim(0, 3.6); c3.set_yticks([0, 1, 2, 3]); c3.set_xticks([-8, -4, 0, 4, 8]); c3.set_xticklabels(["−8", "−4", "MHO 67", "+4", "+8"], fontsize=7.2)
 c3.set_xlabel("residue position", fontsize=7.6); c3.set_ylabel("RMSD (Å)", fontsize=7.6); c3.tick_params(axis="y", labelsize=7.2); c3.grid(axis="y", color=GRID, lw=0.6); c3.set_axisbelow(True)
-c3.text(-8.4, CATA + 0.08, "catastrophic", ha="left", va="bottom", fontsize=7.2, color=MUTED)
+c3.text(-8.4, CATA - 0.06, "catastrophic", ha="left", va="top", fontsize=7.2, color=MUTED); c3.text(-8.4, FLOOR + 0.04, "floor", ha="left", va="bottom", fontsize=7.2, color=MUTED)
+c3.legend(handles=[Line2D([], [], marker=MK[m], ls="", color=COL[m], markersize=4.5, label=NAME[m]) for m in ("boltz", "chai", "af3")], loc="upper center",
+          bbox_to_anchor=(0.45, -0.36), ncol=3, frameon=False, fontsize=7.2, handletextpad=0.1, columnspacing=0.6, title="small: distal atoms; large: added O", title_fontsize=7.2)
 for r in [r for r in PR if r["model"] == "af3"]:
     p_ = float(r["plddt"]); cl = "#0053D6" if p_ > 90 else "#65CBF3" if p_ > 70 else "#FFDB13" if p_ > 50 else "#FF7D45"
     c3.add_patch(Rectangle((int(r["offset"]) - 0.45, 3.85), 0.9, 0.35, color=cl, clip_on=False, lw=0))
-c3.text(-9.1, 4.02, "pLDDT", fontsize=7.2, color=MUTED, va="center", ha="right")
+c3.text(-9.1, 4.02, "AF3 pLDDT", fontsize=7.2, color=MUTED, va="center", ha="right")
 # D: OCS 46, three structures in the same orientation
 fig.text(0.02, 0.232, "D  A dictionary flag deletes an oxygen", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
 fig.text(0.02, 0.213, "OCS 46, PDB 9UBF, same orientation; Boltz-2 omits OD2, the CCD leaving atom, at all its OCS sites", fontsize=7.6, color=MUTED, va="bottom")

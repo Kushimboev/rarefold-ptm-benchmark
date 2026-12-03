@@ -18,6 +18,12 @@ nb = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r34_sites.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation" and r["neighbour_dplus_median"] not in ("", "None"): nb[r["model"]].append(float(r["neighbour_dplus_median"]))
 NB = {m: float(np.median(v)) for m, v in nb.items()}
+nbr = collections.defaultdict(list)
+for r in csv.DictReader(open(f"{BASE}/r44/benchmark/r34_sites.tsv"), delimiter="\t"):
+    if r["site"].split("_")[0] in ("CSO", "CSD") and r["neighbour_dplus_median"] not in ("", "None"): nbr[r["model"]].append(float(r["neighbour_dplus_median"]))
+NBR = {m: float(np.median(v)) for m, v in nbr.items()}
+import json as _json
+ORR = _json.load(open(f"{BASE}/r44/benchmark/r44_cc_stats.json"))["oracle"]   # replication oracle (CSO+CSD, pre-2024 library)
 rep = collections.defaultdict(lambda: collections.defaultdict(list))
 for r in csv.DictReader(open(f"{BASE}/r44/benchmark/r44_cc_sites.tsv"), delimiter="\t"): rep[r["model"]][r["acc"]].append(float(r["added"]))
 rng = np.random.default_rng(42)
@@ -95,8 +101,11 @@ for m, kind, yy in rows:
         md, lo, hi, n, npr = REP[m]
         bx.plot([lo, hi], [yy, yy], color=COL[m], lw=1.3, solid_capstyle="round", zorder=2, ls=(0, (3, 1.5)))
         bx.scatter([md], [yy], marker=MK[m], s=40, facecolor="white", edgecolor=COL[m], lw=1.4, zorder=4)
+        bx.scatter([NBR[m]], [yy - 0.2], marker="|", s=55, color=INK, lw=1.6, zorder=3)
+        bx.plot([ORR, ORR], [yy - 0.22, yy + 0.22], color=MUTED, lw=1.0, ls=(0, (1.5, 1)), zorder=2)
+        if m == "boltz": bx.text(ORR + 0.03, yy + 0.05, f"oracle {ORR:.2f}", fontsize=7.2, color=MUTED, va="bottom", ha="left")
         bx.text(hi + 0.06, yy, f"{md:.2f}", ha="left", va="center", fontsize=7.5, color=INK)
-        labels.append((yy, f"replication ({n})"))
+        labels.append((yy, f"replication CSO+CSD ({n})"))
 bx.set_yticks([l[0] for l in labels]); bx.set_yticklabels([l[1] for l in labels], fontsize=7.6)
 for t, (yy, l) in zip(bx.get_yticklabels(), labels): t.set_color(INK if "hold-out" in l else MUTED)
 bx.set_xlim(0, XMAX); bx.set_ylim(ybot, ytop); bx.spines["left"].set_visible(False); bx.tick_params(axis="y", length=0)
