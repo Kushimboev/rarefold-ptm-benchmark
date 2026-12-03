@@ -28,3 +28,9 @@ release/
 # Bashorat chiqishlari (katta; Zenodo paketida)
 benchmark/run_*/
 release/zenodo_state.json
+
+# R44 takrorlash bazasi: bashoratlar va MSA (katta) repoga kirmaydi
+r44/benchmark/run_*/
+r44/benchmark/msa/*.a3m
+r44/benchmark/msa/*.part
+r44/benchmark/msa/*.tar.gz
