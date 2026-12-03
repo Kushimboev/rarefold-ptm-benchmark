@@ -23,8 +23,8 @@ for m in M:
     nb = [fl(r["neighbour_dplus_median"]) for r in csv.DictReader(open(f"{BASE}/benchmark/r34_sites.tsv"), delimiter="\t") if r["model"] == m and r["chem"] == "oxidation"]
     data[m] = [[x for x in nb if x is not None], [fl(r["rmsd_canon_parent"]) for r in R if fl(r["rmsd_canon_parent"]) is not None],
                [fl(r["rmsd_added"]) for r in R if fl(r["rmsd_added"]) is not None]]
-fig = plt.figure(figsize=(FIGW, 7.35))
-ax = fig.add_axes([0.095, 0.70, 0.455, 0.25]); bx = fig.add_axes([0.745, 0.70, 0.235, 0.25])
+fig = plt.figure(figsize=(FIGW, 6.75))
+ax = fig.add_axes([0.095, 0.745, 0.455, 0.215]); bx = fig.add_axes([0.745, 0.745, 0.235, 0.215])
 cats = ["neighbours,\nbeyond Cγ", "parent atoms\n(no PTM)", "added atoms\nof the PTM"]
 LO = 0.015
 for j in range(3):
@@ -58,100 +58,54 @@ bx.set_xticks(range(4)); bx.set_xticklabels([NAME[m] for m in M], fontsize=7.2, 
 bx.set_ylim(0, 6.1); bx.set_xlim(-0.5, 3.5); bx.set_ylabel("closest approach (Å)"); bx.grid(axis="y", color=GRID, lw=0.6); bx.set_axisbelow(True)
 title(bx, "B", "Errors rarely clash", "clashing / catastrophic")
 
-# ---------- C, D: Newman projections ----------
-AN = f"{FIG}/anatomy"
-def load(f):
-    d = {}
-    for l in open(f):
-        if l.startswith(("ATOM", "HETATM")): d[l[12:16].strip()] = np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])])
-    return d
-def dih(a, b, c, e):
-    b1 = (c - b) / np.linalg.norm(c - b); v = (a - b) - np.dot(a - b, b1) * b1; w = (e - c) - np.dot(e - c, b1) * b1
-    return float(np.degrees(np.arctan2(np.dot(np.cross(b1, v), w), np.dot(v, w))))
-dist = lambda a, b: float(np.linalg.norm(a - b))
-def lone(a, s, subs):   # the free tetrahedral position at s (sulfoxide lone pair)
-    u = sum((a[x] - a[s]) / np.linalg.norm(a[x] - a[s]) for x in subs); return a[s] - 1.5 * u / np.linalg.norm(u)
-dens = {(r["model"], r["site"]): r for r in csv.DictReader(open(f"{BASE}/benchmark/r35_density.tsv"), delimiter="\t")}
-cfg = {(r["model"], r["site"]): r["predicted_vs_crystal"] for r in csv.DictReader(open(f"{BASE}/benchmark/r39_mho_config.tsv"), delimiter="\t")}
-res = {m: {r["site"]: r for r in MS.results_rows(m)} for m in M}
-ORDER = ["exp"] + M
-def pos(th, r): t = np.radians(th); return r * np.sin(t), r * np.cos(t)          # torsion clockwise from the front reference bond (up)
-def atom(axw, xy, fc, letter, ec):
-    axw.scatter([xy[0]], [xy[1]], s=160, color=fc, edgecolor=ec, lw=0.8, zorder=4)
-    axw.text(xy[0], xy[1], letter, ha="center", va="center", fontsize=7.3, color=INK if fc == COL["rarefold"] else "white", fontweight="bold", zorder=5)   # ink on the light orange
-def wheel(axw, back, ghost, col, ref_lab, labels):
-    """Newman projection: back atom = disc; front reference bond (up) inside the disc; back substituents outside at their torsion.
-    back: (label, torsion, kind, broken) with kind O / C / lp."""
-    axw.set_xlim(-2.2, 2.2); axw.set_ylim(-4.6, 2.6); axw.set_aspect("equal"); axw.axis("off")
-    axw.add_patch(plt.Circle((0, 0), 1.0, fc="#f4f3ef", ec=MUTED, lw=0.9, zorder=1))
-    axw.plot([0, 0], [0, 0.97], color="#3a3a3a", lw=2.2, zorder=3, solid_capstyle="butt"); axw.plot(0, 0, "o", ms=3.5, color="#3a3a3a", zorder=4)
-    if labels: axw.text(0.14, 0.6, ref_lab, ha="left", va="center", fontsize=7.2, color=INK, zorder=5)
-    for th, kind in ghost:
-        axw.scatter(*[[c] for c in pos(th, 1.65)], s=150, facecolor="none", edgecolor="#d62728" if kind == "O" else "#555555", lw=1.0,
-                    ls=(0, (2, 1.4)) if kind == "O" else (0, (0.8, 1.2)), zorder=2)
-    for lab, th, kind, broken in back:
-        x0, y0 = pos(th, 1.0); x, y = pos(th, 2.05 if broken and kind == "O" and lab == "O" else 1.65)   # a broken S–O bond is drawn long
-        if kind == "lp":
-            axw.scatter([pos(th, 1.42)[0]], [pos(th, 1.42)[1]], s=18, marker="x", color=MUTED, lw=1.1, zorder=5); continue
-        axw.plot([x0, x], [y0, y], color="#7a7a7a", lw=1.6, zorder=2, solid_capstyle="round", ls=(0, (1.5, 1.5)) if broken else "-")
-        fc = (("#d62728" if col == "exp" else col) if kind == "O" else "#555555")
-        atom(axw, (x, y), fc, "O" if kind == "O" else "C", "#7f0000" if kind == "O" else "#222222")
-        if labels and lab: axw.text(*pos(th, 2.15 + 0.3 * abs(np.sin(np.radians(th)))), lab, ha="center", va="center", fontsize=7.2, color=INK, zorder=5)
-def caption(axw, lines):
-    for k, (t, c, w) in enumerate(lines):
-        axw.text(0, -2.2 - 0.5 * k, t, ha="center", va="top", fontsize=7.3, color=c, fontweight=w)
-W, X0, GAP = 0.192, 0.02, 0.004
-# C: MHO 67 — Newman projection down Cγ→Sδ (front Cγ, reference Cβ; back Sδ with Cε, Oδ and lone pair)
-site = "MHO_9ubf_A_67"; e = load(f"{AN}/{site}/exp_target.pdb")
-def mho(a): return {"CE": dih(a["CB"], a["CG"], a["SD"], a["CE"]), "O": dih(a["CB"], a["CG"], a["SD"], a["OD1"]),
-                    "lp": dih(a["CB"], a["CG"], a["SD"], lone(a, "SD", ("CG", "CE", "OD1"))), "SO": dist(a["SD"], a["OD1"]), "CEO": dist(a["CE"], a["OD1"])}
-E = mho(e); den_exp = float(dens[("af3", site)]["dep_2fofc_mean_sigma"])
-VERD = {"af3": ["carbons as in crystal", "S inverted"], "boltz": ["Cε rotated (χ3)", "S inverted"], "chai": ["Cε rotated (χ3)", "S as in crystal"]}
-for k, m in enumerate(ORDER):
-    axw = fig.add_axes([X0 + k * (W + GAP), 0.315, W, 0.235])
-    if m == "exp":
-        wheel(axw, [("Cε", E["CE"], "C", False), ("Oδ", E["O"], "O", False), ("", E["lp"], "lp", False)], [], "exp", "Cβ", True)
-        caption(axw, [("Crystal", INK, "bold"), (f"density at Oδ {hu(den_exp, 1)}σ", INK, "normal"), ("× lone pair", MUTED, "normal")])
-        title(axw, "C", "Confidently wrong: no prediction puts the oxygen in the density",
-              "MHO 67, PDB 9UBF; Newman projection down Cγ→Sδ, Cβ up; dashed ring: crystal O, dotted ring: crystal Cε")
-        continue
-    a = load(f"{AN}/{site}/{m}.pdb"); P = mho(a); r = res[m][site]
-    assert (cfg[(m, site)] == "inverted") == (m in ("boltz", "af3")), (m, cfg[(m, site)])
-    broken = abs(P["SO"] - E["SO"]) > 0.3; shifted = dist(a["SD"], e["SD"]) > 1.0
-    ghost = [] if shifted else [(E["CE"], "C"), (E["O"], "O")]
-    wheel(axw, [("Cε", P["CE"], "C", False), ("O", P["O"], "O", broken), ("", P["lp"], "lp", False)], ghost, COL[m], "Cβ", False)
-    lines = [(NAME[m], INK, "bold"), (f"{hu(r['rmsd_added'], 2)} Å · pLDDT {hu(r['plddt_mod'], 0)}", INK, "normal"),
-             (f"density at O {hu(dens[(m, site)]['pred_2fofc_mean_sigma'], 1)}σ", INK, "normal")]
-    if m == "rarefold":
-        assert broken and shifted
-        lines += [(f"S–O {P['SO']:.1f} Å, O–Cε {P['CEO']:.2f} Å", MUTED, "normal"), (f"Sδ {dist(a['SD'], e['SD']):.1f} Å off: no rings", MUTED, "normal")]
-    else:
-        assert not broken and not shifted, m
-        lines += [(t, MUTED, "normal") for t in VERD[m]]
-    caption(axw, lines)
-# D: OCS 46 — Newman projection down Cβ→Sγ (front Cβ, reference Cα; back Sγ with its oxygens)
-site = "OCS_9ubf_A_46"; e = load(f"{AN}/{site}/exp_target.pdb")
-def ocs(a): return {o: dih(a["CA"], a["CB"], a["SG"], a[o]) for o in ("OD1", "OD2", "OD3") if o in a}
-def sol(a): return [dist(a["SG"], a[o]) for o in ("OD1", "OD2", "OD3") if o in a]
-E = ocs(e); SOe = float(np.mean(sol(e)))
-for k, m in enumerate(ORDER):
-    axw = fig.add_axes([X0 + k * (W + GAP), 0.012, W, 0.235])
-    if m == "exp":
-        wheel(axw, [("", t, "O", False) for t in E.values()], [], "exp", "Cα", True)
-        caption(axw, [("Crystal", INK, "bold"), ("three equivalent O", MUTED, "normal")])
-        title(axw, "D", "A dictionary flag deletes an oxygen", "OCS 46, PDB 9UBF; Newman projection down Cβ→Sγ, Cα up; dashed rings: crystal oxygens")
-        continue
-    a = load(f"{AN}/{site}/{m}.pdb"); P = ocs(a); r = res[m][site]; so = sol(a)
-    bad = [abs(x - SOe) > 0.15 for x in so]
-    wheel(axw, [("", t, "O", b) for (o, t), b in zip(P.items(), bad)], [(t, "O") for t in E.values()], COL[m], "Cα", False)
-    lines = [(NAME[m], INK, "bold")]
-    if len(P) < 3:
-        assert m == "boltz" and "OD2" not in P
-        ang = float(np.degrees(np.arccos(np.dot(a["CB"] - a["SG"], a["OD1"] - a["SG"]) / np.linalg.norm(a["CB"] - a["SG"]) / np.linalg.norm(a["OD1"] - a["SG"]))))
-        lines += [(f"pLDDT {hu(r['plddt_mod'], 0)} · excluded", INK, "normal"), ("2 of 3 O built (OD2", MUTED, "normal"), ("= CCD leaving atom)", MUTED, "normal"),
-                  (f"Cβ–S–O {ang:.0f}°", MUTED, "normal")]
-    else:
-        lines += [(f"{hu(r['rmsd_added'], 2)} Å · pLDDT {hu(r['plddt_mod'], 0)}", INK, "normal")]
-        lines += [(f"S–O {min(so):.2f}–{max(so):.2f} Å", MUTED, "normal")] if any(bad) else [("three O", MUTED, "normal")]
-    caption(axw, lines)
+# ---------- C, D: renders (scripts/fig3_render.py) and the error profile around the site (scripts/p51_site_profile.py) ----------
+import matplotlib.image as mpimg
+from matplotlib.patches import Rectangle, ConnectionPatch
+RD = f"{FIG}/render"
+def crop(img, pad=25, square=False):
+    mm = (img[..., :3] < 0.975).any(axis=2); ys, xs = np.where(mm); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+    if square:
+        cy, cx, h = (y0 + y1) // 2, (x0 + x1) // 2, max(y1 - y0, x1 - x0) // 2; y0, y1, x0, x1 = cy - h, cy + h, cx - h, cx + h
+    return img[max(y0 - pad, 0):y1 + pad, max(x0 - pad, 0):x1 + pad], (max(y0 - pad, 0), max(x0 - pad, 0))
+ov, (oy, ox) = crop(mpimg.imread(f"{RD}/mho67_overview.png")); zm = mpimg.imread(f"{RD}/mho67_zoom.png")
+mk = mpimg.imread(f"{RD}/mho67_overview_mask.png"); sel = (mk[..., 0] > 0.8) & (mk[..., 1] < 0.3) & (mk[..., 2] > 0.8); sy, sx = np.where(sel); cy, cx = sy.mean() - oy, sx.mean() - ox
+fig.text(0.02, 0.638, "C  Confidently wrong: no prediction puts the oxygen in the density", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
+fig.text(0.02, 0.619, "MHO 67, PDB 9UBF: the model, the site in the crystal (2mFo−DFc, 1σ) and the error along the chain",
+         fontsize=7.6, color=MUTED, va="bottom")
+a1 = fig.add_axes([0.0, 0.365, 0.255, 0.245]); a1.imshow(ov); a1.axis("off")
+a2 = fig.add_axes([0.275, 0.365, 0.30, 0.245]); a2.imshow(zm); a2.axis("off"); ZW = zm.shape[0] - 1
+r_ = 0.09 * ov.shape[1]; a1.add_patch(Rectangle((cx - r_, cy - r_), 2 * r_, 2 * r_, fill=False, ec=INK, lw=0.9))
+for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0, ZW))):
+    fig.add_artist(ConnectionPatch((xa, ya), (xb, yb), "data", "data", axesA=a1, axesB=a2, color=MUTED, lw=0.7, ls=(0, (3, 2))))
+a2.add_patch(Rectangle((0, 0), ZW, ZW, fill=False, ec=INK, lw=0.9))
+a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=5.5, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
+          loc="upper left", bbox_to_anchor=(0.0, 0.03), ncol=2, frameon=False, fontsize=7.2, handletextpad=0.1, columnspacing=0.6, title="AlphaFold 3 pLDDT", title_fontsize=7.2, alignment="left")
+a2.legend(handles=[Line2D([], [], marker="o", ls="", color="#d62728", markersize=6, label="crystal O"), Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density")] +
+          [Line2D([], [], marker="o", ls="", color=COL[m], markersize=6, label=NAME[m]) for m in ("boltz", "chai", "af3")],
+          loc="upper left", bbox_to_anchor=(-0.02, 0.0), ncol=3, frameon=False, fontsize=7.2, handletextpad=0.15, columnspacing=0.6)
+PR = list(csv.DictReader(open(f"{BASE}/benchmark/site_profile_MHO_9ubf_A_67.tsv"), delimiter="\t"))
+c3 = fig.add_axes([0.675, 0.40, 0.31, 0.165])
+c3.axhspan(0, FLOOR, color="#dfeee6", lw=0, zorder=0); c3.axhline(CATA, color=MUTED, lw=0.8, zorder=1); c3.axvspan(-0.45, 0.45, color=PALE, lw=0, zorder=0)
+for k, m in enumerate(("boltz", "chai", "af3")):
+    dx_ = (k - 1) * 0.22; rows = [r for r in PR if r["model"] == m]
+    sc_ = [(int(r["offset"]) + dx_, float(r["rmsd"])) for r in rows if r["atoms"] == "side_chain" and r["rmsd"]]
+    c3.scatter([x for x, _ in sc_], [y for _, y in sc_], s=11, marker=MK[m], color=COL[m], lw=0, zorder=3, alpha=0.9)
+    ad = [r for r in rows if r["atoms"] == "added"][0]; c3.scatter([dx_], [float(ad["rmsd"])], s=40, marker=MK[m], color=COL[m], edgecolor="white", lw=0.6, zorder=4)
+c3.set_xlim(-8.6, 8.6); c3.set_ylim(0, 3.6); c3.set_yticks([0, 1, 2, 3]); c3.set_xticks([-8, -4, 0, 4, 8]); c3.set_xticklabels(["−8", "−4", "MHO 67", "+4", "+8"], fontsize=7.2)
+c3.set_xlabel("residue position", fontsize=7.6); c3.set_ylabel("RMSD (Å)", fontsize=7.6); c3.tick_params(axis="y", labelsize=7.2); c3.grid(axis="y", color=GRID, lw=0.6); c3.set_axisbelow(True)
+c3.text(8.5, CATA + 0.08, "catastrophic", ha="right", va="bottom", fontsize=7.2, color=MUTED)
+c3.text(-8.4, 3.35, "side chains: small; added O: large", fontsize=7.2, color=MUTED, va="center")
+for r in [r for r in PR if r["model"] == "af3"]:
+    p_ = float(r["plddt"]); cl = "#0053D6" if p_ > 90 else "#65CBF3" if p_ > 70 else "#FFDB13" if p_ > 50 else "#FF7D45"
+    c3.add_patch(Rectangle((int(r["offset"]) - 0.45, 3.85), 0.9, 0.35, color=cl, clip_on=False, lw=0))
+c3.text(-9.1, 4.02, "pLDDT", fontsize=7.2, color=MUTED, va="center", ha="right")
+# D: OCS 46, three structures in the same orientation
+fig.text(0.02, 0.232, "D  A dictionary flag deletes an oxygen", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
+fig.text(0.02, 0.213, "OCS 46, PDB 9UBF, same orientation; Boltz-2 omits OD2, the CCD leaving atom, at all its OCS sites", fontsize=7.6, color=MUTED, va="bottom")
+for k, (m, lab) in enumerate((("exp", "Crystal: three O"), ("boltz", "Boltz-2: two O"), ("af3", "AlphaFold 3: three O"))):
+    ad = fig.add_axes([0.04 + k * 0.215, 0.03, 0.165, 0.165]); im, _ = crop(mpimg.imread(f"{RD}/ocs46_{m}.png"), 30, square=True); ad.imshow(im); ad.axis("off")
+    ad.text(0.5, -0.04, lab, transform=ad.transAxes, ha="center", va="top", fontsize=7.4, color=INK, fontweight="bold" if m == "exp" else "normal")
+r46 = {m: [r for r in MS.results_rows(m) if r["site"] == "OCS_9ubf_A_46"][0] for m in ("boltz", "chai", "af3")}
+fig.text(0.685, 0.11, f"Boltz-2 pLDDT {float(r46['boltz']['plddt_mod']):.0f}: incomplete, excluded\nChai-1 and AlphaFold 3 build all three\n({float(r46['chai']['rmsd_added']):.2f} and {float(r46['af3']['rmsd_added']):.2f} Å)",
+         fontsize=7.4, color=INK, va="center", linespacing=1.3)
 save(fig, os.environ.get("FIG3_NAME", "fig3_failure")); print("ok", {m: [round(float(np.median(v)), 2) for v in data[m]] for m in M}, "clash", ncl)

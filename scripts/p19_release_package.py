@@ -91,6 +91,8 @@ for f in glob.glob(f"{BM}/results_*.tsv") + glob.glob(f"{BM}/r33_*.tsv") + glob.
 for f in [x for x in glob.glob(f"{B}/paper/supplement/*") if os.path.isfile(x) and not os.path.basename(x).startswith("captions")] + [f"{B}/paper/supplement/captions_v7.json", f"{B}/paper/RareFold_PTM_supplement_v7.docx"]: cp(f, f"{OUT}/supplement/{os.path.basename(f)}")
 for f in [x for x in glob.glob(f"{B}/paper/figures/*") if os.path.isfile(x) and not re.search(r"_1s\.|fig[1-4]_(modelfree|failure_modes|overconfidence|anatomy|data)\.", x)]: cp(f, f"{OUT}/figures/{os.path.basename(f)}")
 shutil.copytree(f"{B}/paper/figures/anatomy", f"{OUT}/figures/anatomy")
+if os.path.isdir(f"{B}/paper/figures/render"): shutil.copytree(f"{B}/paper/figures/render", f"{OUT}/figures/render")   # Fig. 3C/D renders (fig3_render.py)
+for f in glob.glob(f"{BM}/site_profile_*.tsv"): cp(f, f"{OUT}/results/{os.path.basename(f)}")   # Fig. 3C profile (p51)
 shutil.copy(f"{B}/paper/ZENODO_README.md", f"{OUT}/README.md")
 SKIP_SCRIPTS = {"p37_public_export.py", "p38_clean_sources.py", "sync.sh", "drive_sync.sh", "watch_run.sh",   # ichki/infratuzilma
                 "p19_release_package.py", "p25_zenodo.py", "p36_biorxiv_build.py", "p39_overview_doc.py", "chain_r37_4090.sh", "chain_r37_4090_chai.sh",
