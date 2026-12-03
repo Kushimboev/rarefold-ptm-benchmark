@@ -1,4 +1,4 @@
-# Fig. 3C/D renders (v7, 2026-12-03). Run: pymol -cq scripts/fig3_render.py
+# Fig. 3C/D renders (v7, 2026-12-03). Run: pymol -cq scripts/fig3_render.py   (density mesh on the deposited map grid: finer grids read as a solid patch at print size)
 # C: AlphaFold 3 model of 9UBF coloured by pLDDT inside its transparent molecular surface, MHO 67 as spheres (overview), and a zoom on
 #    MHO 67 in the crystal: transparent surface of the surroundings, neighbouring side chains, the crystal side chain with its 2mFo-DFc
 #    density (1 sigma, map sampled twice as finely) around the sulfoxide oxygen, and the superposed side chains of the three all-atom models
@@ -6,7 +6,8 @@
 # D: OCS 46 of the same crystal with its three oxygens in density, against Boltz-2 (two oxygens) and AlphaFold 3, viewed down Cbeta-Sgamma.
 from pymol import cmd
 import numpy as np, itertools, json, os
-B = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); OUT = f"{B}/paper/figures/render"; AN = f"{B}/paper/figures/anatomy"
+B = os.environ.get("RFPTM_BASE", "/home/md/Desktop/Shavkat_PhD/RareFold_PTM"); OUT = os.environ.get("FIG3_RENDER_OUT", f"{B}/paper/figures/render"); AN = f"{B}/paper/figures/anatomy"
+MESH_DOUBLE = int(os.environ.get("MESH_DOUBLE", "0")); MESH_SKIP = int(os.environ.get("MESH_SKIP", "0"))   # density mesh: grid refinement and line skipping
 CIF = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif"); MAPS = os.environ.get("RFPTM_MAPS", "/home/md/rarefold_db/maps")
 COL = {"boltz": "0x1F4E9C", "chai": "0x2CA25F", "af3": "0xB03A84"}
 AF3 = f"{B}/benchmark/run_af3_s5/MHO_9ubf_A_67/mod/model.cif.p5.pdb"
@@ -46,7 +47,9 @@ cmd.load(f"{CIF}/9ubf.cif.gz", "xtal"); cmd.remove("xtal and (hydro or solvent o
 SITE = "byres (xtal within 0.4 of (exp and name CA))"
 cmd.load(f"{AN}/MHO_9ubf_A_67/exp_target.pdb", "exp")
 for m in COL: cmd.load(f"{AN}/MHO_9ubf_A_67/{m}.pdb", m)
-cmd.load(f"{MAPS}/9ubf.ccp4", "map2"); cmd.map_double("map2"); cmd.hide("everything")
+cmd.load(f"{MAPS}/9ubf.ccp4", "map2")
+for _ in range(MESH_DOUBLE): cmd.map_double("map2")
+cmd.set("mesh_skip", MESH_SKIP); cmd.hide("everything")
 cmd.create("env", f"xtal and not ({SITE}) and byres (xtal within 11 of exp)"); cmd.hide("everything", "env")
 cmd.show("surface", "env"); cmd.set("surface_color", "grey90", "env"); cmd.set("transparency", 0.78, "env")
 nb = f"xtal and not ({SITE}) and byres (xtal within 4.6 of (exp and not name N+C+O+CA))"
