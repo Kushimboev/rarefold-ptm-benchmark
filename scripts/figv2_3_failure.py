@@ -103,7 +103,7 @@ a2.annotate(LAB["exp"], xy=(x_, y_), xytext=(x_, y_ + 0.22 * ZW), fontsize=7.3, 
 if "t64" in pos_: a2.text(pos_["t64"][0], pos_["t64"][1] - 0.07 * ZW, "Thr 64", fontsize=7.3, color=MUTED, ha="center", va="bottom")
 a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=5.5, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
           loc="upper left", bbox_to_anchor=(0.0, 0.03), ncol=2, frameon=False, fontsize=7.2, handletextpad=0.1, columnspacing=0.6, title="AlphaFold 3 pLDDT", title_fontsize=7.2, alignment="left")
-a2.legend(handles=[Line2D([], [], marker="$\u25A6$", ls="", color="#555555", markersize=7, label="electron density, mesh at 1σ;\nvalue at each oxygen in the labels"),
+a2.legend(handles=[Line2D([], [], marker="s", ls="", color="#9EBFE3", markeredgecolor="#7f9fc4", markersize=8, label="electron density at 1σ (cloud);\nvalue at each oxygen in the labels"),
                    Line2D([], [], ls=(0, (2, 1.5)), color="#333333", lw=1.2, label=f"H-bond to Thr 64 ({HB['hbond_N']:.1f}, {HB['hbond_OG1']:.1f} Å)")],
           loc="upper left", bbox_to_anchor=(-0.02, 0.0), ncol=1, frameon=False, fontsize=7.2, handletextpad=0.4)
 PR = list(csv.DictReader(open(f"{BASE}/benchmark/site_profile_MHO_9ubf_A_67.tsv"), delimiter="\t"))

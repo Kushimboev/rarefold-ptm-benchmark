@@ -59,7 +59,16 @@ T64 = f"(xtal and resi 64) and (bychain ({SITE}))"                       # the h
 cmd.show("sticks", f"{T64} and name N+CA+CB+OG1"); cmd.set("stick_radius", 0.10, "xtal"); cmd.color("grey70", "xtal")
 # density carved the same way around the crystal side chain and every predicted oxygen (one helper object: PyMOL does not carve across objects)
 cmd.create("carvezone", "(exp and not name N+C+O+CA) or ((" + " or ".join(COL) + ") and name OD1)"); cmd.hide("everything", "carvezone")
-cmd.isomesh("dens", "map2", 1.0, "carvezone", carve=1.6); cmd.color("0x8c8c8c", "dens"); cmd.set("mesh_width", 0.6)
+ZDENS = os.environ.get("ZDENS", "cloud")
+if ZDENS == "mesh":
+    cmd.isomesh("dens", "map2", 1.0, "carvezone", carve=1.6); cmd.color("0x8c8c8c", "dens"); cmd.set("mesh_width", 0.6)
+else:            # translucent 1-sigma isosurface computed by scripts/fig3_density_surface.py (same carve), drawn as a CGO
+    from pymol.cgo import BEGIN, TRIANGLES, END, NORMAL, VERTEX, COLOR, ALPHA
+    S_ = np.load(f"{OUT}/mho67_density_surface.npz"); rgb = [int(os.environ.get("CLOUD", "9EBFE3")[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    obj = [ALPHA, float(os.environ.get("CALPHA", "0.30")), BEGIN, TRIANGLES, COLOR] + rgb
+    for tri, nr in zip(S_["tri"], S_["nrm"]):
+        for v__, n__ in zip(tri, nr): obj += [NORMAL] + [float(x) for x in n__] + [VERTEX] + [float(x) for x in v__]
+    obj.append(END); cmd.load_cgo(obj, "dens"); cmd.set("two_sided_lighting", 1); cmd.set("cgo_transparency", 0)
 cmd.show("sticks", "exp and not name N+C+O"); cmd.set("stick_radius", 0.20, "exp"); cmd.color("grey35", "exp and elem C"); cmd.color("yellow", "exp and elem S"); cmd.color("0xd62728", "exp and elem O")
 cmd.show("spheres", "exp and name OD1"); cmd.set("sphere_scale", 0.32, "exp")
 for m, c in COL.items():          # each model: only its S–O bond and oxygen; its carbons lie on the crystal ones and only add clutter

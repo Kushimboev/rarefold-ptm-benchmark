@@ -50,7 +50,7 @@ a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy + r_ * 0.6), xytext=(0.
 a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=8, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
           loc="upper center", bbox_to_anchor=(0.5, -0.02), ncol=2, frameon=False, fontsize=FL - 0.5, handletextpad=0.1, columnspacing=0.8, title="pLDDT", title_fontsize=FL - 0.5)
 a2.text(0.5, 1.02, "MHO 67 in the crystal", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="bottom")
-a2.text(0.5, -0.01, "mesh: electron density at 1σ; each label gives\nthe density at that oxygen", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="top")
+a2.text(0.5, -0.01, "blue cloud: electron density at 1σ; each label\ngives the density at that oxygen", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="top")
 pos_ = {}
 for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1)), ("t64", (0, 1, 1))):
     yy, xx = np.where(np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2))
