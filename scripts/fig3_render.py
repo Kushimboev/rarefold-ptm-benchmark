@@ -73,7 +73,8 @@ cmd.show("sticks", "exp and not name N+C+O"); cmd.set("stick_radius", 0.20, "exp
 cmd.show("spheres", "exp and name OD1"); cmd.set("sphere_scale", 0.32, "exp")
 for m, c in COL.items():          # each model: only its S–O bond and oxygen; its carbons lie on the crystal ones and only add clutter
     cmd.show("sticks", f"{m} and name SD+OD1"); cmd.set("stick_radius", 0.09, m); cmd.color(c, m)
-    cmd.show("spheres", f"{m} and name OD1"); cmd.set("sphere_scale", 0.30, m)
+    cmd.show("spheres", f"{m} and name OD1+SD"); cmd.set("sphere_scale", 0.30, m)
+    cmd.set("sphere_scale", 0.17, f"{m} and name SD")   # the model's own sulfur as a small bead: its S–O bond starts there, not at the crystal S
 X = {k: np.array(cmd.get_coords(s))[0] for k, s in (("Oe", "exp and name OD1"), ("S", "exp and name SD"), ("CB", "exp and name CB"), ("CE", "exp and name CE"))}
 Om = [np.array(cmd.get_coords(f"{m} and name OD1"))[0] for m in COL]
 others = [np.array(p) for p in cmd.get_coords(f"(exp or {' or '.join(COL)}) and not name N+C+O")]
