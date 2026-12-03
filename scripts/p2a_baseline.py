@@ -141,9 +141,11 @@ print(f"nishon sayt: {len(targets)}", flush=True)
 # 2026-12-02 (3-raund): avval baseline pairs_verified dagi 212 saytda hisoblangan (yakuniy 176 bilan 49 tasi umumiy).
 # P2A_TARGETS=holdout (sukut) -> yakuniy 176 hold-out saytning o'zida; P2A_TARGETS=pairs -> eski 212 sayt, chiqish *_pairs fayllarga.
 TMODE = os.environ.get("P2A_TARGETS", "holdout")   # 2026-12-02: sukut = yakuniy hold-out saytlar; eski usul P2A_TARGETS=pairs
-SUF = "" if TMODE == "holdout" else "_pairs"
-if TMODE == "holdout":
-    fin = {l.split("\t")[0] for l in open(f"{BASE}/benchmark/results_boltz_s5.tsv").read().splitlines()[1:]}
+SUF = "" if TMODE in ("holdout", "verified") else "_pairs"
+if TMODE in ("holdout", "verified"):
+    # R44b: "verified" — saytlar target_verify.tsv dan (ok=1), p5 dan OLDIN yurishi uchun (r44 bazasi); "holdout" — avvalgidek
+    fin = ({l.split("\t")[0] for l in open(f"{BASE}/benchmark/results_boltz_s5.tsv").read().splitlines()[1:]} if TMODE == "holdout" else
+           {l.split("\t")[0] for l in open(f"{BASE}/benchmark/target_verify.tsv").read().splitlines()[1:] if l.split("\t")[1] == "1"})
     targets = {}
     with open(f"{BASE}/dataset/holdout_sites_annot.tsv") as f:
         h = f.readline().rstrip("\n").split("\t")

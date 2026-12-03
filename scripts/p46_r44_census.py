@@ -26,7 +26,8 @@ with open(f"{BASE}/dataset/residues.tsv") as f:
     h = f.readline().rstrip("\n").split("\t")
     for l in f:
         r = dict(zip(h, l.rstrip("\n").split("\t")))
-        try: allres.append((r["pdb_id"], r["chain"], int(r["res_num"]), r["code"], int(r["release"]), float(r["res"])))
+        # R44b: SIFTS va poly_seq auth_asym_id bo'yicha kalitlangan — label asym ("chain") emas (tashqi taqriz 39: 7os5 chain=A, auth=AAA)
+        try: allres.append((r["pdb_id"], r.get("auth_chain") or r["chain"], int(r["res_num"]), r["code"], int(r["release"]), float(r["res"])))
         except (ValueError, KeyError): pass
 meth = {}
 for fp in glob.glob(f"{BASE}/dataset/raw/b_*.experiment.json"):
@@ -108,6 +109,11 @@ for (acc, pos, code), (pdb, ch, rn, _c, rel, res) in sorted(best.items()):
     reps.append(dict(site=site, pdb=pdb, chain=ch, res_num=str(rn), code=code, group=grp(code), chain_len=str(len(seq)), resol=str(res), acc=acc, unp_pos=str(pos)))
     rows.append(dict(site=site, pdb=pdb, chain=ch, res_num=rn, code=code, group=grp(code), release=rel, resol=res, acc=acc, unp_pos=pos,
                      chain_len=len(seq), le256=int(len(seq) <= 256), leak="clean", clean=1))
+# R44b: yangi census da yo'q eski sayt papkalari sites2_dropped/ ga ko'chiriladi (p2j sites2 ni to'liq o'qiydi)
+keep = {r["site"] for r in rows}
+for d0 in sorted(os.listdir(SD)):
+    if d0 not in keep:
+        os.makedirs(f"{R44}/benchmark/sites2_dropped", exist_ok=True); shutil.move(f"{SD}/{d0}", f"{R44}/benchmark/sites2_dropped/{d0}"); print("  chiqarildi:", d0)
 open(f"{M}/jobs.txt", "w").write("\n".join(jobs) + "\n")
 json.dump(groups, open(f"{M}/groups2.json", "w"), indent=1)
 json.dump(reps, open(f"{R44}/dataset/target_reps.json", "w"), indent=1)
