@@ -20,7 +20,7 @@ def rate(rows, lo, hi, nmin=5):
     return (100 * np.mean(v) if len(v) >= nmin else np.nan), len(v)
 fig = plt.figure(figsize=(FIGW, 6.9))
 # ---------------- A: small multiples ----------------
-AX = {}; L, B_, Wd, Ht, gx, gy = 0.085, 0.585, 0.19, 0.135, 0.03, 0.085
+AX = {}; L, B_, Wd, Ht, gx, gy = 0.085, 0.585, 0.19, 0.128, 0.03, 0.088
 for k, m in enumerate(M):
     r_, c_ = divmod(k, 2)
     a = fig.add_axes([L + c_ * (Wd + gx), B_ + (1 - r_) * (Ht + gy), Wd, Ht]); AX[m] = a
@@ -30,8 +30,8 @@ for k, m in enumerate(M):
     a.plot(range(3), yc, ls=(0, (3, 1.6)), color=COL[m], lw=1.2, marker=MK[m], markersize=4, markerfacecolor="white", markeredgecolor=COL[m])
     a.plot(range(3), [y for y, _ in yp], ls="-", color=COL[m], lw=2.0, marker=MK[m], markersize=5)
     for j, (y, n) in enumerate(yp):
-        if np.isnan(y): a.text(j, 93, "n < 5", ha="center", va="center", fontsize=7.0, color=MUTED, fontstyle="italic")
-    a.set_xticks(range(3)); a.set_xticklabels([f"{b}\n({n})" for (b, _, _), (_, n) in zip(BINS, yp)], fontsize=7.0)
+        if np.isnan(y): a.text(j, 93, "n < 5", ha="center", va="center", fontsize=7.2, color=MUTED, fontstyle="italic")
+    a.set_xticks(range(3)); a.set_xticklabels([f"{b}\n({n})" for (b, _, _), (_, n) in zip(BINS, yp)], fontsize=7.2)
     a.set_xlim(-0.35, 2.35); a.set_ylim(0, 100); a.set_yticks([0, 50, 100]); a.tick_params(axis="y", labelsize=7.2); a.grid(axis="y", color=GRID, lw=0.6); a.set_axisbelow(True)
     a.set_title(NAME[m], loc="left", fontsize=7.4, fontweight="bold", color=INK, pad=2)
     if c_ == 1: a.set_yticklabels([])
@@ -68,8 +68,8 @@ for y, (grp, m, p, c, n, q, lo, hi) in zip(ys, rowsB):
     bx.text(-2, y, NAME[m], va="center", ha="right", fontsize=7.2, color=INK)
 for grp in dict.fromkeys(r[0] for r in rowsB):
     y0 = ys[[r[0] for r in rowsB].index(grp)] + 0.72
-    bx.text(0.5, y0, grp, ha="left", va="center", fontsize=7.0, color=MUTED, fontstyle="italic")
-bx.text(52, max(ys) + 0.72, "ratio [95 % CI]", fontsize=7.0, color=MUTED, va="center", clip_on=False)
+    bx.text(0.5, y0, grp, ha="left", va="center", fontsize=7.2, color=MUTED, fontstyle="italic")
+bx.text(52, max(ys) + 0.72, "ratio [95 % CI]", fontsize=7.2, color=MUTED, va="center", clip_on=False)
 bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 85); bx.set_xticks([0, 20, 40]); bx.spines["bottom"].set_bounds(0, 50); bx.set_ylim(min(ys) - 0.7, max(ys) + 1.3)
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)", x=0.30); bx.set_axisbelow(True)
 for gx_ in (20, 40): bx.plot([gx_, gx_], [min(ys) - 0.7, max(ys) + 1.3], color=GRID, lw=0.6, zorder=0)
@@ -117,14 +117,14 @@ for k, m in enumerate(("boltz", "chai", "af3")):
     y = 2 - k; t5, t25, b5, b25 = D[m]
     for (a5, a25), dy, filled in (((t5, t25), 0.17, True), ((b5, b25), -0.17, False)):
         dx.annotate("", xy=(a25, y + dy), xytext=(a5, y + dy), arrowprops=dict(arrowstyle="-|>", color=COL[m], lw=1.3, mutation_scale=8, shrinkA=3, shrinkB=3))
-        dx.scatter([a5], [y + dy], marker=MK[m], s=30, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.2, zorder=3)
-        dx.scatter([a25], [y + dy], marker=MK[m], s=30, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.2, zorder=3)
-dx.axvline(ORACLE, color=MUTED, lw=0.8, ls=(0, (6, 2, 1, 2))); dx.text(ORACLE + 0.03, -0.42, "oracle", fontsize=7.0, color=MUTED, va="center")
+        dx.scatter([a5], [y + dy], marker=MK[m], s=13, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.0, zorder=3)     # 5 samples: small
+        dx.scatter([a25], [y + dy], marker=MK[m], s=40, color=COL[m] if filled else "white", edgecolor=COL[m], lw=1.3, zorder=4)   # 25 samples: large
+dx.axvline(ORACLE, color=MUTED, lw=0.8, ls=(0, (6, 2, 1, 2))); dx.text(ORACLE + 0.03, -0.42, "oracle", fontsize=7.2, color=MUTED, va="center")
 dx.set_yticks([2, 1, 0]); dx.set_yticklabels([NAME[m] for m in ("boltz", "chai", "af3")], fontsize=7.2); dx.tick_params(axis="y", length=0)
 dx.set_xlim(0.2, 1.8); dx.set_xticks([0.5, 1.0, 1.5]); dx.set_ylim(-0.55, 2.85); dx.spines["left"].set_visible(False)
 dx.set_xlabel("median RMSD (Å)"); dx.grid(axis="x", color=GRID, lw=0.6); dx.set_axisbelow(True)
 dx.set_title("D  The top pick stays", loc="left", fontweight="bold", color=INK, x=-0.55, pad=14)
-dx.text(-0.55, 1.015, "5 → 25 samples (5 seeds)", transform=dx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
-dx.legend(handles=[Line2D([], [], marker="o", ls="", color=MUTED, markersize=5, label="top-ranked"), Line2D([], [], marker="o", ls="", markerfacecolor="white", markeredgecolor=MUTED, markersize=5, label="best")],
-          loc="upper right", bbox_to_anchor=(1.02, 0.99), frameon=False, fontsize=7.0, handletextpad=0.2, borderaxespad=0.1)
+dx.text(-0.55, 1.015, "5 → 25 samples (small → large)", transform=dx.transAxes, fontsize=7.6, color=MUTED, va="bottom")
+dx.legend(handles=[Line2D([], [], marker="s", ls="", color=MUTED, markersize=5, label="top-ranked"), Line2D([], [], marker="s", ls="", markerfacecolor="white", markeredgecolor=MUTED, markersize=5, label="best")],
+          loc="upper right", bbox_to_anchor=(1.02, 0.99), frameon=False, fontsize=7.2, handletextpad=0.2, borderaxespad=0.1)
 save(fig, "fig4_confidence"); print("ok", {m: [round(v, 2) for v in D[m]] for m in D})

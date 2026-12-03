@@ -35,16 +35,16 @@ for j in range(3):
         ax.scatter(x + rng.uniform(-0.05, 0.05, len(v)), v, s=11, color=COL[m], alpha=0.6, lw=0, zorder=2, marker=MK[m])
         md = np.median(v); ax.plot([x - 0.085, x + 0.085], [md, md], color=COL[m], lw=2.8, solid_capstyle="round", zorder=4)
         ax.plot([x - 0.085, x + 0.085], [md, md], color="white", lw=4.4, solid_capstyle="round", zorder=3)
-        if j == 2: ax.text(x, 9.6 if i % 2 == 0 else 6.4, f"{md:.2f}", ha="center", fontsize=7.2, color=INK)
-ax.text(2.0, 15.5, "site medians", ha="center", fontsize=7.2, color=MUTED)
-ax.set_yscale("log"); ax.set_ylim(LO, 24); ax.set_yticks([0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5]); ax.set_yticklabels(["0.02", "0.05", "0.1", "0.2", "0.5", "1", "2", "5"])
+        if j == 2: ax.text(x, 10.5 if i % 2 == 0 else 7.2, f"{md:.2f}", ha="center", fontsize=7.3, color=INK)
+ax.text(2.0, 17.5, "site medians", ha="center", fontsize=7.3, color=MUTED)
+ax.set_yscale("log"); ax.set_ylim(LO, 28); ax.set_yticks([0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5]); ax.set_yticklabels(["0.02", "0.05", "0.1", "0.2", "0.5", "1", "2", "5"])
 for v, lab, ls, dy in ((FLOOR, "floor", (0, (4, 2)), 1.0), (CATA, "catastrophic", "-", 0.84), (GUESS, "guess", (0, (1, 2)), 1.18)):
     ax.axhline(v, color=MUTED, lw=0.8, ls=ls, zorder=1); ax.text(2.53, v * dy, lab, fontsize=7.2, color=MUTED, va="center")
 ax.set_xticks(range(3)); ax.set_xticklabels(cats, fontsize=7.6); ax.tick_params(axis="x", length=0); ax.set_xlim(-0.5, 2.5)
 ax.set_ylabel("RMSD to crystal, local frame (Å)"); ax.grid(axis="y", color=GRID, lw=0.6); ax.set_axisbelow(True)
 title(ax, "A", "All-atom models err at the added atoms", "dots: sites; bars: medians; RareFold errs everywhere")
 ax.legend(handles=[Line2D([], [], marker=MK[m], ls="", color=COL[m], markersize=5, label=NAME[m]) for m in ("rarefold", "chai", "boltz", "af3")],
-          loc="lower left", ncol=2, frameon=False, fontsize=7.2, handletextpad=0.2, columnspacing=0.8)   # column-major fill: rows read RareFold, Boltz-2 / Chai-1, AlphaFold 3
+          loc="upper left", ncol=2, frameon=False, fontsize=7.3, handletextpad=0.2, columnspacing=0.8)   # column-major fill: rows read RareFold, Boltz-2 / Chai-1, AlphaFold 3
 cl = [r for r in csv.DictReader(open(f"{BASE}/benchmark/r28_clash.tsv"), delimiter="\t") if r["chem"] == "oxidation" and float(r["rmsd_added"]) > 2]
 bx.axhspan(0, 2.2, facecolor="#eeeeee", edgecolor="#cfcfcf", hatch="\\\\\\", lw=0, zorder=0); bx.text(3.45, 1.1, "clash\n< 2.2 Å", fontsize=7.2, color=MUTED, ha="right", va="center")
 ncl = {}
@@ -77,12 +77,12 @@ res = {m: {r["site"]: r for r in MS.results_rows(m)} for m in M}
 ORDER = ["exp"] + M
 def pos(th, r): t = np.radians(th); return r * np.sin(t), r * np.cos(t)          # torsion clockwise from the front reference bond (up)
 def atom(axw, xy, fc, letter, ec):
-    axw.scatter([xy[0]], [xy[1]], s=150, color=fc, edgecolor=ec, lw=0.8, zorder=4)
-    axw.text(xy[0], xy[1], letter, ha="center", va="center", fontsize=7.0, color="white", fontweight="bold", zorder=5)
+    axw.scatter([xy[0]], [xy[1]], s=160, color=fc, edgecolor=ec, lw=0.8, zorder=4)
+    axw.text(xy[0], xy[1], letter, ha="center", va="center", fontsize=7.3, color=INK if fc == COL["rarefold"] else "white", fontweight="bold", zorder=5)   # ink on the light orange
 def wheel(axw, back, ghost, col, ref_lab, labels):
     """Newman projection: back atom = disc; front reference bond (up) inside the disc; back substituents outside at their torsion.
     back: (label, torsion, kind, broken) with kind O / C / lp."""
-    axw.set_xlim(-2.2, 2.2); axw.set_ylim(-4.6, 2.35); axw.set_aspect("equal"); axw.axis("off")
+    axw.set_xlim(-2.2, 2.2); axw.set_ylim(-4.6, 2.6); axw.set_aspect("equal"); axw.axis("off")
     axw.add_patch(plt.Circle((0, 0), 1.0, fc="#f4f3ef", ec=MUTED, lw=0.9, zorder=1))
     axw.plot([0, 0], [0, 0.97], color="#3a3a3a", lw=2.2, zorder=3, solid_capstyle="butt"); axw.plot(0, 0, "o", ms=3.5, color="#3a3a3a", zorder=4)
     if labels: axw.text(0.14, 0.6, ref_lab, ha="left", va="center", fontsize=7.2, color=INK, zorder=5)
@@ -99,7 +99,7 @@ def wheel(axw, back, ghost, col, ref_lab, labels):
         if labels and lab: axw.text(*pos(th, 2.15 + 0.3 * abs(np.sin(np.radians(th)))), lab, ha="center", va="center", fontsize=7.2, color=INK, zorder=5)
 def caption(axw, lines):
     for k, (t, c, w) in enumerate(lines):
-        axw.text(0, -2.2 - 0.5 * k, t, ha="center", va="top", fontsize=7.2, color=c, fontweight=w)
+        axw.text(0, -2.2 - 0.5 * k, t, ha="center", va="top", fontsize=7.3, color=c, fontweight=w)
 W, X0, GAP = 0.192, 0.02, 0.004
 # C: MHO 67 — Newman projection down Cγ→Sδ (front Cγ, reference Cβ; back Sδ with Cε, Oδ and lone pair)
 site = "MHO_9ubf_A_67"; e = load(f"{AN}/{site}/exp_target.pdb")

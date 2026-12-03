@@ -59,6 +59,6 @@ cx.set_yticks(range(len(keys))); cx.set_yticklabels([f"{k} ({lad[k][3]})" for k 
 cx.get_yticklabels()[-1].set_fontweight("bold"); cx.get_yticklabels()[-1].set_color(EXP)
 cx.set_xscale("log"); cx.set_xlim(0.2, 12); cx.set_xticks([0.2, 0.5, 1, 2, 5, 10]); cx.set_xticklabels(["0.2", "0.5", "1", "2", "5", "10"])
 cx.set_ylim(-0.6, len(keys) - 0.4); cx.grid(axis="x", color=GRID, lw=0.7); cx.set_axisbelow(True)
-cx.set_xlabel("Added-atom RMSD to the crystal (Å), log scale")
+cx.set_xlabel("Added-atom RMSD (Å), log scale")
 title(cx, "C", "A near-correct rotamer exists", "○ floor  ◆ oracle  □ guess (× oracle)")
 save(fig, "fig2_ruler"); print({k: [round(x, 2) for x in v[:3]] + [v[3]] for k, v in lad.items()}, "pairs", sum(r[4] for r in rows))
