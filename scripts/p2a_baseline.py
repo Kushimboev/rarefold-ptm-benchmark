@@ -41,7 +41,7 @@ CIF  = os.environ.get("RFPTM_CIF", "/home/md/rarefold_db/cif")
 OUT  = f"{BASE}/benchmark"
 BB   = {"N", "CA", "C", "O", "OXT"}
 GAMMA = ["CG", "CG1", "OG", "OG1", "SG", "CG2"]
-CUTOFF = 20250701          # hold-out sanasi (REJA §3)
+CUTOFF = int(os.environ.get("P2A_CUTOFF", "20250701"))   # hold-out sanasi (REJA §3); R44a: P2A_CUTOFF=20240102 (takrorlash oynasidan oldingi kutubxona)
 MAXRES = 2.0
 LIBCAP = 120               # kod bo'yicha kutubxona a'zolari chegarasi (tezlik uchun)
 random.seed(0)
