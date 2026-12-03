@@ -82,7 +82,7 @@ elif sys.argv[1] == "analyse":
                     rows.append(dict(model=m, site=s, seed=seed, sample=k, score=sc, top=int(top), rmsd=v, main=float(r["rmsd_added"])))
     with open(f"{BM}/r37_samples.tsv", "w") as o:
         o.write("model\tsite\tseed\tsample\town_score\ttop_within_seed\trmsd_added\tmain_rmsd\n")
-        for x in rows: o.write(f"{x['model']}\t{x['site']}\t{x['seed']}\t{x['sample']}\t{x['score']:.4f}\t{x['top']}\t{x['rmsd']}\t{x['main']}\n")
+        for x in rows: o.write(f"{x['model']}\t{x['site']}\t{x['seed']}\t{x['sample']}\t{x['score']:.8f}\t{x['top']}\t{x['rmsd']}\t{x['main']}\n")
     for m in ("boltz", "chai", "af3"):
         by = {}
         for x in rows:

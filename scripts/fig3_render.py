@@ -57,6 +57,7 @@ for _ in range(MESH_DOUBLE): cmd.map_double("map2")
 cmd.set("mesh_skip", MESH_SKIP); cmd.hide("everything")
 T64 = f"(xtal and resi 64) and (bychain ({SITE}))"                       # the hydrogen-bond partner of the crystal oxygen, the only neighbour drawn
 cmd.show("sticks", f"{T64} and name N+CA+CB+OG1"); cmd.set("stick_radius", 0.10, "xtal"); cmd.color("grey70", "xtal")
+cmd.color("0x7f9ccf", f"{T64} and name N"); cmd.color("0xd98c8c", f"{T64} and name OG1")   # the two H-bond partners, backbone N and side-chain Oγ1, in muted element colours
 # density carved the same way around the crystal side chain and every predicted oxygen (one helper object: PyMOL does not carve across objects)
 cmd.create("carvezone", "(exp and not name N+C+O+CA) or ((" + " or ".join(COL) + ") and name OD1)"); cmd.hide("everything", "carvezone")
 ZDENS = os.environ.get("ZDENS", "cloud")

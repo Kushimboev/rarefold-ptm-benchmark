@@ -43,15 +43,15 @@ LLP_9cf4_A_290	LLP (secondary)	Q1QTY7	2025-03-12	1.499	0.0	yes	pass	pass	pass	ot
 LLP_9cg8_A_269	LLP (secondary)	K4FW35	2024-10-16	1.9	0.207	yes	pass	pass	pass	other chain	same protein or ≥ 90 % identical before cut-off
 LLP_9cgs_A_44	LLP (secondary)	Q95460	2024-11-27	2.0	0.009	yes	pass	pass	pass	other chain	same protein or ≥ 90 % identical before cut-off
 LLP_9d2q_A_81	LLP (secondary)	P04968	2025-04-09	1.87	0.0	yes	pass	pass	pass	none	same protein or ≥ 90 % identical before cut-off
-LLP_9eaf_A_43	LLP (secondary)	A7VSG2	2025-02-12	1.41	0.0	yes	pass	pass	pass	ligand,other_chain	homologue 30–90 % only
+LLP_9eaf_A_43	LLP (secondary)	A7VSG2	2025-02-12	1.41	0.0	yes	pass	pass	pass	ligand, other chain	homologue 30–90 % only
 LLP_9ijl_A_193	LLP (secondary)	A0AAV2WF13	2024-12-25	1.6	0.0	yes	pass	pass	pass	none	homologue 30–90 % only
 LLP_9ive_A_193	LLP (secondary)	V5X927	2024-12-25	1.93	0.0	yes	pass	pass	pass	ligand	homologue 30–90 % only
 LLP_9iz5_A_202	LLP (secondary)	Q9X0Z7	2025-01-15	1.7	0.0	yes	pass	pass	pass	other chain	homologue 30–90 % only
 LLP_9j0v_A_137	LLP (secondary)	K0NPP0	2024-09-18	1.79	0.0	yes	fail	pass	fail	none	homologue 30–90 % only
-LLP_9j2k_A_286	LLP (secondary)	Q9I6J2	2025-06-04	1.76	0.0	yes	pass	pass	pass	ligand,other_chain	homologue 30–90 % only
+LLP_9j2k_A_286	LLP (secondary)	Q9I6J2	2025-06-04	1.76	0.0	yes	pass	pass	pass	ligand, other chain	homologue 30–90 % only
 LLP_9j3u_A_257	LLP (secondary)	J7TAF3	2025-04-23	1.83	0.011	yes	pass	pass	pass	other chain	same protein or ≥ 90 % identical before cut-off
 LLP_9jqf_A_41	LLP (secondary)	A0A5Z1H273	2024-11-06	1.7	0.0	yes	pass	pass	pass	none	no homologue ≥ 30 %
-LLP_9kau_A_230	LLP (secondary)	A0A9X7GT53	2024-11-20	1.88	0.094	yes	pass	pass	pass	ligand,other_chain	same protein or ≥ 90 % identical before cut-off
+LLP_9kau_A_230	LLP (secondary)	A0A9X7GT53	2024-11-20	1.88	0.094	yes	pass	pass	pass	ligand, other chain	same protein or ≥ 90 % identical before cut-off
 OCS_8jcs_A_152	OCS (secondary)	A0A0A0Q2K8	2024-05-22	1.25	0.0	yes	incomplete (OD2 omitted)	pass	pass	none	homologue 30–90 % only
 OCS_8qjz_A_12	OCS (secondary)	A0A066QL39	2024-04-17	1.35	0.225	no: modification only in alternate conformer B or C	excluded	excluded	excluded		
 OCS_8qz5_A_242	OCS (secondary)	P01009	2024-11-06	1.69	0.212	yes	incomplete (OD2 omitted)	pass	pass	crystal lattice only	same protein or ≥ 90 % identical before cut-off

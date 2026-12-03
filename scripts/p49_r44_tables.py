@@ -39,7 +39,7 @@ with open(f"{SUP}/S24_r44_census.tsv", "w") as o:
         inc = "yes" if v.get("ok") == "1" else ("no: modification only in alternate conformer B or C" if q.get("qc_ok") == "0" else "no")
         rel = a["release"]; rel = f"{rel[:4]}-{rel[4:6]}-{rel[6:]}" if len(rel) == 8 else rel
         o.write("\t".join([s, stratum(a["code"]), a["acc"], rel, a["resol"], a.get("rsa", ""), inc, gate("boltz", s), gate("chai", s), gate("af3", s),
-                           CON.get(con.get(s, ""), con.get(s, "")), novelty(s, "af3")]) + "\n")
+                           ", ".join(CON.get(c_, c_) for c_ in con.get(s, "").split(",")) if con.get(s, "") else "", novelty(s, "af3")]) + "\n")
 # ---------- S25: verdict statistics ----------
 ST = {t: json.load(open(f"{R}/benchmark/r44_{t}_stats.json")) for t in ("cc", "ocs", "llp")}
 K25 = ["stratum / analysis", "model", "sites (proteins)", "added atoms, site median (Å)", "added atoms, UniProt median (Å)", "2 × oracle (Å)",
@@ -98,13 +98,16 @@ with open(f"{SUP}/S26_pooled_primary_r44.tsv", "w") as o:
             S = [x for base, a, codes in parts for x in sites(base, a, m, codes)]
             if not S: continue
             cat = float(np.mean([x["y"] for x in S])); lo, hi = cl_boot(S, "acc", lambda q: float(np.mean([x["y"] for x in q])), 10000, 3)
+            if lab.startswith("primary: all"):   # the primary rows repeat Table 1: take its interval (p18, seed 42) so both tables print the same numbers
+                T1 = {(r["model"], r["measure"]): r for r in csv.DictReader(open(f"{B}/benchmark/table1_ci.tsv"), delimiter="\t")}
+                lo, hi = float(T1[(m, "catastrophic_pct")]["ci_lo"]) / 100, float(T1[(m, "catastrophic_pct")]["ci_hi"]) / 100
             P_ = [x for base, a, codes in parts for x in pts(base, m, codes)]
             Pt = [x for x in P_ if x["kind"] == "ptm" and float(x["plddt"]) >= 90]; Ct = [x for x in P_ if x["kind"] == "canonical_dplus" and float(x["plddt"]) >= 90]
             extra = ["", "", ""]; rr = None
             if len(Pt) >= 5 and Ct:
                 Q = [dict(x, k="p", y=x["catastrophic"] == "1") for x in Pt] + [dict(x, k="c", y=x["catastrophic"] == "1") for x in Ct]
                 r0 = ratio(Q); rl, rh = cl_boot(Q, "acc", ratio, 2000, 1); rr = [round(float(r0), 2), round(float(rl), 2), round(float(rh), 2)]
-                extra = [f"{100*np.mean([x['y'] for x in Q if x['k']=='p']):.0f} ({len(Pt)})", f"{100*np.mean([x['y'] for x in Q if x['k']=='c']):.1f} ({len(Ct)})", f"{r0:.1f} [{rl:.1f}, {rh:.1f}]"]
+                extra = [f"{100*np.mean([x['y'] for x in Q if x['k']=='p']):.0f} ({len(Pt)})", f"{100*np.mean([x['y'] for x in Q if x['k']=='c']):.1f} ({len(Ct)})", f"{r0:.2f} [{rl:.2f}, {rh:.2f}]"]
             o.write("\t".join([lab, NAME[m], f"{len(S)} ({len({x['acc'] for x in S})})", f"{100*cat:.0f} [{100*lo:.0f}–{100*hi:.0f}]"] + extra) + "\n")
             KEY["pooled"].setdefault(lab, {})[m] = dict(sites=len(S), prot=len({x["acc"] for x in S}), cat=round(cat, 3), lo=round(float(lo), 3), hi=round(float(hi), 3), r34b=rr)
 # ---------- S27: descriptive controls (CSO+CSD) ----------

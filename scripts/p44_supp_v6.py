@@ -59,9 +59,8 @@ wr("S23b_canonical_by_chemistry.tsv", ["model", "matched distal canonical atoms"
 # ---- modellar aro moslik (R43) ----
 A = {m: {s: float(r["rmsd_added"]) for s, r in R[m].items() if r["code"] in OX} for m in ("boltz", "chai", "af3")}
 common = sorted(set.intersection(*(set(v) for v in A.values())))
-def spearman(x, y):
-    rk = lambda v: {i: r for r, i in enumerate(sorted(range(len(v)), key=lambda j: v[j]))}
-    rx, ry = rk(x), rk(y); n = len(x); return 1 - 6 * sum((rx[i] - ry[i]) ** 2 for i in range(n)) / (n * (n * n - 1))
+def spearman(x, y):   # scipy: average ranks for ties (two tied values among the 32 common sites)
+    from scipy.stats import spearmanr; return float(spearmanr(x, y)[0])
 conc = {"n_common": len(common), "rho": {f"{a}-{b}": round(spearman([A[a][s] for s in common], [A[b][s] for s in common]), 2) for a, b in combinations(A, 2)},
         "catastrophic_in_all_three": [s for s in common if all(A[m][s] > 2 for m in A)], "catastrophic_in_none": sum(all(A[m][s] <= 2 for m in A) for s in common)}
 json.dump(conc, open(f"{BASE}/benchmark/r43_concordance.json", "w"), indent=1)

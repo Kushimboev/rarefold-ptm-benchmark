@@ -111,6 +111,6 @@ for t, (yy, l) in zip(bx.get_yticklabels(), labels): t.set_color(INK if "hold-ou
 bx.set_xlim(0, XMAX); bx.set_ylim(ybot, ytop); bx.spines["left"].set_visible(False); bx.tick_params(axis="y", length=0)
 bx.set_xlabel("Added-atom RMSD to the crystal structure (Å), oxidised Cys/Met")
 bx.set_title("B  The all-atom models land between the oracle and the guess", loc="left", fontweight="bold", color=INK, x=-0.31, pad=14)
-bx.text(-0.31, 1.02, "median, 95 % UniProt-clustered CI; filled: hold-out; open: replication 2024–25; |: canonical neighbours",
+bx.text(-0.31, 1.02, "median, 95 % UniProt-clustered CI; filled: hold-out; open: replication 2024–25; |: distal canonical neighbours",
         transform=bx.transAxes, fontsize=7.3, color=MUTED, va="bottom")
 save(fig, "fig1_overview"); print("ok", {m: [round(x, 2) for x in REP[m][:3]] + list(REP[m][3:]) for m in REP}, {m: round(v, 2) for m, v in NB.items()})

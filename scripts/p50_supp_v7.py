@@ -7,14 +7,16 @@ K = json.load(open(f"{B}/benchmark/r44_keynumbers.json")); PR = K["primary"]
 f2 = lambda x: f"{x:.2f}"
 cap = json.load(open(f"{S}/captions_v6.json"))
 cap["intro"] = (cap["intro"] + " Tables S24–S27 (scripts/p46–p49) report the independent replication set (rules R44–R44b; main text Sections 2.6 and 3.5). In this version three "
-                "code errors were corrected and every table regenerated (main text Section 2.5): census chains matched to SIFTS by author identifier, solvent accessibility read from "
-                "the residue identified by author numbering, and rotamer-library entries looked up by author chain.")
+                "code errors were corrected and every table regenerated (main text Section 2.5): census chains matched to SIFTS by author identifier, solvent accessibility mapped "
+                "explicitly from the label to the author residue number (it had looked up the label number among author numbers), and rotamer-library entries looked up by author chain.")
 for t in cap["tables"]:
     t["caption"] = t["caption"].replace("176-site hold-out", "173-site hold-out").replace("Per-site values for all 176 sites", "Per-site values for all hold-out sites")
 for t in cap["tables"]:
     if t["title"].startswith("Table S1. "):
         t["caption"] += " The replication set (Tables S24–S27) used the same versions and settings."
 rows = [l.split("\t") for l in open(f"{S}/S10_decision_rules.tsv").read().splitlines()]
+rows = [[c.replace("176 valid sites → proceed", "176 valid sites (173 after the chain-key correction of 2026-12-03) → proceed")
+          .replace("Leakage of the 176 hold-out sites", "Leakage of the 176 hold-out sites (173 after the chain-key correction of 2026-12-03)") for c in r] for r in rows]
 R30 = {(r["model"], r["cls"]): r for r in csv.DictReader(open(f"{B}/benchmark/r30_allclass.tsv"), delimiter="\t")}
 ab = (float(R30[("boltz", "adduct")]["added_u"]), 2 * float(R30[("boltz", "adduct")]["oracle"]))
 for r in rows:
@@ -63,7 +65,7 @@ cap["tables"] += [
      "caption": "Independent replication set (R44–R44b): every census site (code_PDB_chain_residue, chain by author identifier) with its stratum, UniProt entry, release date, "
                 "resolution, relative accessibility, inclusion, backbone gate in each all-atom model (incomplete: OD2 of OCS omitted by Boltz-2; not run: the 1235-residue chain exceeded "
                 "Boltz-2's memory), crystal contacts within 5 Å and novelty relative to the AlphaFold 3 training cut-off (rule of Table S22).",
-     "widths": [1.7, 1.2, 1.1, 0.9, 0.7, 0.8, 1.6, 0.9, 0.8, 0.9, 1.1, 1.8]},
+     "widths": [1.7, 1.1, 1.1, 0.9, 1.05, 1.25, 1.2, 0.9, 0.8, 0.9, 1.1, 1.7]},   # resolution and accessibility headers no longer break mid-word
     {"title": "Table S25. ", "file": "S25_r44_verdict.tsv", "size": 14,
      "caption": "Replication verdict by the pre-set rule (R44b) for the primary CSO+CSD stratum, its pre-specified sensitivity analyses and the secondary OCS and LLP strata. "
                 "Sensitivity rows for one code use that code's oracle. d: added-atom RMSD minus the median RMSD of matched distal canonical neighbours. The pre-set identity measure (identical positions "
@@ -72,7 +74,7 @@ cap["tables"] += [
                 "The pre-2024 LLP library (the 120 best-resolved conformations, not clustered) is dominated by one rotamer, which raises the LLP oracle of this set.",
      "widths": [2.6, 1.0, 0.9, 1.0, 1.0, 0.8, 1.2, 1.6, 1.2, 1.8]},
     {"title": "Table S26. ", "file": "S26_pooled_primary_r44.tsv", "size": 15,
-     "caption": "Primary, replication and pooled sets, reported beside and never instead of the separate results: catastrophic fraction with UniProt-clustered 95 % CI and, "
+     "caption": "Primary, replication and pooled sets, reported beside and never instead of the separate results: catastrophic fraction with UniProt-clustered 95 % CI, and "
                 "the rate of catastrophic placements at pLDDT ≥ 90 against matched distal canonical atoms (rule R34b). Pooled A includes the replication's OCS sites, which Boltz-2 lacks "
                 "(OD2 omitted); pooled B combines all primary oxidation sites with the replication's CSO and CSD sites, the same strata for all three models; pooled C uses CSO and CSD only in both sets.",
      "widths": [2.2, 1.0, 1.0, 1.2, 1.4, 1.8, 1.2]},

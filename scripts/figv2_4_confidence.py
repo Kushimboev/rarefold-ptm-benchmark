@@ -30,7 +30,7 @@ for k, m in enumerate(M):
     a.plot([x + 0.05 for x in range(3)], yc, ls=(0, (3, 1.6)), color=COL[m], lw=1.2, marker=MK[m], markersize=4, markerfacecolor="white", markeredgecolor=COL[m])
     a.plot([x - 0.05 for x in range(3)], [y for y, _ in yp], ls="-", color=COL[m], lw=2.0, marker=MK[m], markersize=5)   # small dodge: PTM and canonical markers never hide each other
     for j, (y, n) in enumerate(yp):
-        if np.isnan(y): a.text(j, 93, "n < 5", ha="center", va="center", fontsize=7.2, color=MUTED, fontstyle="italic")
+        if np.isnan(y): a.text(j, 93, "PTM n < 5", ha="center", va="center", fontsize=7.2, color=MUTED, fontstyle="italic")
     a.set_xticks(range(3)); a.set_xticklabels([f"{b}\n({n})" for (b, _, _), (_, n) in zip(BINS, yp)], fontsize=7.2)
     a.set_xlim(-0.35, 2.35); a.set_ylim(0, 100); a.set_yticks([0, 50, 100]); a.tick_params(axis="y", labelsize=7.2); a.grid(axis="y", color=GRID, lw=0.6); a.set_axisbelow(True)
     a.set_title(NAME[m], loc="left", fontsize=7.4, fontweight="bold", color=INK, pad=2)
@@ -113,10 +113,10 @@ for m in ("boltz", "chai", "af3"):
     best5 = np.median([min(float(x["rmsd_added"]) for x in v) for v in by.values()])
     assert len(by) == int(SUM[m]["sites"]), (m, len(by))
     D[m] = (top5, float(SUM[m]["top25_median"]), best5, float(SUM[m]["best25_median"]))
-for m in ("boltz", "chai", "af3"):     # slopegraph: 5 samples (seed 42) -> 25 samples (five seeds)
-    t5, t25, b5, b25 = D[m]
-    dx.plot([0, 1], [t5, t25], color=COL[m], lw=1.6, zorder=2); dx.plot([0, 1], [b5, b25], color=COL[m], lw=1.2, ls=(0, (3, 1.5)), zorder=2)
-    for x_, (a_, f_) in ((0, (t5, True)), (1, (t25, True)), (0, (b5, False)), (1, (b25, False))):
+for m in ("boltz", "chai", "af3"):     # slopegraph: 5 samples (seed 42) -> 25 samples (five seeds); small dodge so close markers (0.48, 0.49 Å) stay visible
+    t5, t25, b5, b25 = D[m]; o_ = {"boltz": 0.0, "chai": -0.035, "af3": 0.035}[m]
+    dx.plot([o_, 1 + o_], [t5, t25], color=COL[m], lw=1.6, zorder=2); dx.plot([o_, 1 + o_], [b5, b25], color=COL[m], lw=1.2, ls=(0, (3, 1.5)), zorder=2)
+    for x_, (a_, f_) in ((o_, (t5, True)), (1 + o_, (t25, True)), (o_, (b5, False)), (1 + o_, (b25, False))):
         dx.scatter([x_], [a_], marker=MK[m], s=30, color=COL[m] if f_ else "white", edgecolor=COL[m], lw=1.2, zorder=3)
 dx.axhline(ORACLE, color=MUTED, lw=0.8, ls=(0, (6, 2, 1, 2)), zorder=1); dx.text(0.5, ORACLE - 0.04, "oracle", fontsize=7.2, color=MUTED, ha="center", va="top")
 tops = sorted(((D[m][1], m) for m in ("boltz", "chai", "af3")), reverse=True)

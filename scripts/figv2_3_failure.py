@@ -128,7 +128,7 @@ for r in [r for r in PR if r["model"] == "af3"]:
 c3.text(-9.1, 4.02, "AF3 pLDDT", fontsize=7.2, color=MUTED, va="center", ha="right")
 # D: OCS 46, three structures in the same orientation
 fig.text(0.02, 0.232, "D  A dictionary flag deletes an oxygen", fontweight="bold", fontsize=9.5, color=INK, va="bottom")
-fig.text(0.02, 0.213, "OCS 46, PDB 9UBF, same orientation; Boltz-2 omits OD2, the CCD leaving atom, at all its OCS sites", fontsize=7.6, color=MUTED, va="bottom")
+fig.text(0.02, 0.213, "OCS 46 (author 242), PDB 9UBF, same orientation; Boltz-2 omits OD2, the CCD leaving atom, at all its OCS sites", fontsize=7.6, color=MUTED, va="bottom")
 for k, (m, lab) in enumerate((("exp", "Crystal: three O"), ("boltz", "Boltz-2: two O"), ("af3", "AlphaFold 3: three O"))):
     ad = fig.add_axes([0.04 + k * 0.215, 0.03, 0.165, 0.165]); im, _ = crop(mpimg.imread(f"{RD}/ocs46_{m}.png"), 30, square=True); ad.imshow(im); ad.axis("off")
     ad.text(0.5, -0.04, lab, transform=ad.transAxes, ha="center", va="top", fontsize=7.4, color=INK, fontweight="bold" if m == "exp" else "normal")

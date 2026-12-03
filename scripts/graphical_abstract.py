@@ -45,12 +45,12 @@ for (xa, ya), (xb, yb) in (((cx + r_, cy - r_), (0, 0)), ((cx + r_, cy + r_), (0
 a2.add_patch(Rectangle((0, 0), ZW, ZH, fill=False, ec=INK, lw=1.0))
 pl67 = float([r for r in MS.results_rows("af3") if r["site"] == "MHO_9ubf_A_67"][0]["plddt_mod"])
 a1.text(0.5, 1.02, "AlphaFold 3 model, 9UBF", transform=a1.transAxes, fontsize=FL, color=INK, ha="center", va="bottom")
-a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy + r_ * 0.6), xytext=(0.0, 0.02), textcoords="axes fraction", fontsize=FL, color=INK, ha="left", va="bottom",
+a1.annotate(f"MHO 67\npLDDT {pl67:.0f}", xy=(cx - r_, cy + r_ * 0.6), xytext=(-0.02, -0.06), textcoords="axes fraction", fontsize=FL, color=INK, ha="left", va="bottom",
             fontweight="bold", arrowprops=dict(arrowstyle="-", color=INK, lw=0.8))
 a1.legend(handles=[Line2D([], [], marker="s", ls="", color=c_, markersize=8, label=l) for c_, l in (("#0053D6", "> 90"), ("#65CBF3", "70–90"), ("#FFDB13", "50–70"), ("#FF7D45", "< 50"))],
           loc="upper center", bbox_to_anchor=(0.5, -0.02), ncol=2, frameon=False, fontsize=FL - 0.5, handletextpad=0.1, columnspacing=0.8, title="pLDDT", title_fontsize=FL - 0.5)
 a2.text(0.5, 1.02, "MHO 67 in the crystal", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="bottom")
-a2.text(0.5, -0.01, "blue cloud: electron density at 1σ; each label\ngives the density at that oxygen", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="top")
+a2.text(0.5, -0.01, "cloud: electron density at 1σ\ndashes: H-bonds to Thr 64\nlabels: density at each oxygen", transform=a2.transAxes, fontsize=FL, color=INK, ha="center", va="top")
 pos_ = {}
 for k, rgb in (("exp", (1, 0, 0)), ("boltz", (0, 1, 0)), ("chai", (0, 0, 1)), ("af3", (1, 0, 1)), ("t64", (0, 1, 1))):
     yy, xx = np.where(np.all(np.abs(zmk - np.array(rgb)) < 0.25, axis=2))
@@ -76,12 +76,12 @@ def dumbbell(ax, left, right, xlab, fmt, xmax, lab_l, lab_r):
         ax.plot([left[m], right[m]], [y, y], color="#e6e5e0", lw=4, solid_capstyle="round", zorder=1)
         ax.scatter([left[m]], [y], marker=MK[m], s=55, facecolor="white", edgecolor=COL[m], lw=1.6, zorder=3)
         ax.scatter([right[m]], [y], marker=MK[m], s=65, color=COL[m], zorder=3)
-        ax.text(right[m] + 0.04 * xmax, y, fmt(right[m]), fontsize=FL, color=INK, va="center")
+        ax.text(right[m] + 0.07 * xmax, y, fmt(right[m]), fontsize=FL, color=INK, va="center")
     ax.set_yticks([2, 1, 0]); ax.set_yticklabels([NAME[m] for m in M3], fontsize=FL); ax.set_ylim(-0.6, 3.0); ax.set_xlim(0, xmax)
     ax.tick_params(axis="x", labelsize=FL - 0.5); ax.set_xlabel(xlab, fontsize=FS); ax.grid(axis="x", color=GRID, lw=0.6); ax.set_axisbelow(True)
     ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
     ax.text(min(left.values()), 2.55, lab_l, fontsize=FL, color=MUTED, ha="center", va="bottom")
     ax.text(np.mean(list(right.values())), 2.55, lab_r, fontsize=FL, color=INK, ha="center", va="bottom", fontweight="bold")
-b1 = fig.add_axes([0.70, 0.50, 0.24, 0.27]); dumbbell(b1, NB, PTM, "median error (Å)", lambda v: f"{v:.2f}", 2.0, "neighbours", "added O")
-b2 = fig.add_axes([0.70, 0.08, 0.24, 0.27]); dumbbell(b2, HI_C, HI_P, "wrong by > 2 Å at pLDDT ≥ 90 (%)", lambda v: f"{v:.0f} %", 45, "canonical", "PTM")
+b1 = fig.add_axes([0.70, 0.50, 0.24, 0.27]); dumbbell(b1, NB, PTM, "median error (Å)", lambda v: f"{v:.2f}", 2.15, "neighbours", "added O")
+b2 = fig.add_axes([0.70, 0.08, 0.24, 0.27]); dumbbell(b2, HI_C, HI_P, "wrong by > 2 Å at pLDDT ≥ 90 (%)", lambda v: f"{v:.0f} %", 50, "canonical", "PTM")
 save(fig, "graphical_abstract"); print("ok")

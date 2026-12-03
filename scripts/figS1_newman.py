@@ -101,7 +101,7 @@ for k, m in enumerate(ORDER):
         assert m == "boltz" and "OD2" not in P
         ang = float(np.degrees(np.arccos(np.dot(a["CB"] - a["SG"], a["OD1"] - a["SG"]) / np.linalg.norm(a["CB"] - a["SG"]) / np.linalg.norm(a["OD1"] - a["SG"]))))
         lines += [(f"pLDDT {hu(r['plddt_mod'], 0)} · excluded", INK, "normal"), ("2 of 3 O built (OD2", MUTED, "normal"), ("= CCD leaving atom)", MUTED, "normal"),
-                  (f"Cβ–S–O {ang:.0f}°", MUTED, "normal")]
+                  (f"Cβ–S–O {hu(ang, 0)}°", MUTED, "normal")]
     else:
         lines += [(f"{hu(r['rmsd_added'], 2)} Å · pLDDT {hu(r['plddt_mod'], 0)}", INK, "normal")]
         lines += [(f"S–O {min(so):.2f}–{max(so):.2f} Å", MUTED, "normal")] if any(bad) else [("three O", MUTED, "normal")]
