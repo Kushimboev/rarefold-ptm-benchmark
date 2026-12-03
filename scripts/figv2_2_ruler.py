@@ -27,16 +27,16 @@ for k in ["Cys/Met oxidation", "Phosphorylation", "Lys methyl/acetyl", "Other"]:
     g = lambda col: [fl(r[col]) for r in sites if fl(r[col]) is not None]
     lad[k] = (np.median(g("floor_added")), np.median(g("oracle_added")), np.median(g("modal_added")))
 fig = plt.figure(figsize=(7.4, 5.4))
-ax = fig.add_axes([0.07, 0.08, 0.36, 0.80]); bx = fig.add_axes([0.58, 0.50, 0.40, 0.38]); cx = fig.add_axes([0.58, 0.08, 0.40, 0.27])
+ax = fig.add_axes([0.10, 0.08, 0.33, 0.80]); bx = fig.add_axes([0.58, 0.50, 0.40, 0.38]); cx = fig.add_axes([0.58, 0.08, 0.40, 0.27])
 for i, (c, m, a, b, n) in enumerate(rows):
     col = EXP if c in OX else "#a9a8a2"
     ax.plot([a, b], [i, i], color=col, lw=1.8, solid_capstyle="round", zorder=2)
-    ax.scatter([m], [i], s=26, color=col, edgecolor="white", lw=1.2, zorder=3)
-ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows], fontsize=7.6)
+    ax.scatter([m], [i], s=24, color=col, lw=0, zorder=3)
+ax.set_yticks(range(len(rows))); ax.set_yticklabels([f"{r[0]} ({r[4]})" for r in rows], fontsize=7.3)
 for t, r in zip(ax.get_yticklabels(), rows): t.set_color(EXP if r[0] in OX else MUTED); t.set_fontweight("bold" if r[0] in OX else "normal")
 ax.set_xlim(0, 3.4); ax.grid(axis="x", color=GRID, lw=0.7); ax.set_axisbelow(True)
 ax.set_xlabel("Added-atom RMSD, crystal vs crystal (Å)")
-title(ax, "A", "Small PTMs reproduce to 0.2–0.3 Å", "median and IQR per code; oxidised Cys/Met in purple")
+title(ax, "A", "Small PTMs reproduce to 0.2–0.3 Å", "median and IQR per code (pairs); oxidised Cys/Met in purple")
 for i, (c, same, diff, n1, n2, q) in enumerate(s2):
     col = EXP if c in OX else "#a9a8a2"
     bx.plot([same, diff], [i, i], color=GRID if c not in OX else "#bdbcb6", lw=3, solid_capstyle="round", zorder=1)
@@ -44,7 +44,7 @@ for i, (c, same, diff, n1, n2, q) in enumerate(s2):
     if q >= 2.4: bx.text(diff + 0.07, i, f"{q:.1f}×", va="center", fontsize=7.2, color=INK)
 bx.set_yticks(range(len(s2))); bx.set_yticklabels([r[0] for r in s2], fontsize=7.4)
 for t, r in zip(bx.get_yticklabels(), s2): t.set_color(EXP if r[0] in OX else MUTED); t.set_fontweight("bold" if r[0] in OX else "normal")
-bx.set_xlim(0, 3.0); bx.grid(axis="x", color=GRID, lw=0.7); bx.set_axisbelow(True); bx.set_xlabel("Added-atom RMSD (Å)")
+bx.set_xlim(0, 3.0); bx.grid(axis="x", color=GRID, lw=0.7); bx.set_axisbelow(True); bx.set_xlabel("Added-atom RMSD, crystal vs crystal (Å)")
 title(bx, "B", "Long side chains vary with crystal form", "● same crystal form   ○ different form")
 keys = list(lad)
 for j, k in enumerate(keys):

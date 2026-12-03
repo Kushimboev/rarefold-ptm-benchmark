@@ -17,7 +17,7 @@ def rate(rows, lo, hi, nmin=5):
     v = [int(r["catastrophic"]) for r in rows if lo <= float(r["plddt"]) < hi]
     return (100 * np.mean(v) if len(v) >= nmin else np.nan), len(v)
 fig = plt.figure(figsize=(7.4, 6.6))
-ax = fig.add_axes([0.08, 0.60, 0.40, 0.32]); bx = fig.add_axes([0.66, 0.60, 0.32, 0.32]); cx = fig.add_axes([0.08, 0.07, 0.90, 0.36])
+ax = fig.add_axes([0.08, 0.60, 0.40, 0.32]); bx = fig.add_axes([0.66, 0.60, 0.17, 0.32]); cx = fig.add_axes([0.08, 0.07, 0.90, 0.36])
 for m in M:
     for kind, ls in (("ptm", "-"), ("canonical", "--")):
         rows = [r for r in pts[m] if r["kind"] == kind and r["chem"] == "oxidation"]
@@ -37,14 +37,14 @@ def _ci(s):   # "2.3 [1.1–4.0]" -> (2.3, 1.1, 4.0)
     a, b = s.split(" [", 1); lo, hi = b.rstrip("]").split("–"); return float(a), float(lo), float(hi)
 rowsB = []
 for grp, f, src in (("oxidised Cys/Met", lambda r: r["chem"] == "oxidation", "oxidised Cys/Met"), ("all PTM classes", lambda r: True, "all classes"),
-                    ("no methyl-lysine (post hoc)", lambda r: r["chem"] != "methyl", None)):
+                    ("all classes except\nmethyl-lysine (post hoc)", lambda r: r["chem"] != "methyl", None)):
     for m in M[1:]:
         p, npn = rate([r for r in pts[m] if r["kind"] == "ptm" and f(r)], 90, 101)
         c, ncn = rate([r for r in pts[m] if r["kind"] == "canonical" and f(r)], 90, 101)
         if src: q, lo, hi = _ci(S14[(NAME[m], src)][10])
         else: x = R42[m]["A2"]["no_methyl"]; q, lo, hi = x["ratio"], x["ratio_ci"][0], x["ratio_ci"][1]
         rowsB.append((grp, m, p, c, npn, q, lo, hi))
-GAP = 0.7; ys = []
+GAP = 0.85; ys = []
 for k, row in enumerate(rowsB):
     g = [r[0] for r in rowsB].index(row[0]) // 3
     ys.append(len(rowsB) - 1 - k - g * GAP)
@@ -54,14 +54,15 @@ for y, (grp, m, p, c, n, q, lo, hi) in zip(ys, rowsB):
     bx.scatter([c], [y], marker=MK[m], s=30, facecolor="white", edgecolor=COL[m], lw=1.3, zorder=3, alpha=1 if sig else 0.55)
     bx.scatter([p], [y], marker=MK[m], s=36, color=COL[m], zorder=3, alpha=1 if sig else 0.55)
     _f = lambda v: f"{v:.2f}" if 0.95 < v < 1.05 else f"{v:.1f}"
-    bx.text(max(p, c) + 2.0, y, f"{p:.0f} %  {q:.1f}× [{_f(lo)}–{hi:.1f}]", va="center", fontsize=6.6, color=col)
+    bx.text(52, y, f"{q:.1f}× [{_f(lo)}–{hi:.1f}]", va="center", fontsize=6.6, color=col, clip_on=False)   # v7: alohida ustun, markerlar bilan to'qnashmaydi
     bx.text(-1.5, y, NAME[m], va="center", ha="right", fontsize=7.2, color=INK)
 for gi, grp in enumerate(dict.fromkeys(r[0] for r in rowsB)):
-    y0 = ys[gi * 3] + 0.55
+    y0 = ys[gi * 3] + (0.85 if "\n" in grp else 0.55)
     bx.text(-1.5, y0, grp, ha="right", va="center", fontsize=6.9, color=MUTED, fontstyle="italic")
-bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 80); bx.set_ylim(min(ys) - 0.7, max(ys) + 0.9)
+bx.set_yticks([]); bx.spines["left"].set_visible(False); bx.set_xlim(0, 50); bx.set_xticks([0, 20, 40]); bx.set_ylim(min(ys) - 0.7, max(ys) + 0.9)
 bx.set_xlabel("catastrophic at pLDDT ≥ 90 (%)"); bx.grid(axis="x", color=GRID, lw=0.6); bx.set_axisbelow(True)
-title(bx, "B", "Catastrophic placements at pLDDT ≥ 90", "○ canonical  ● PTM; ratio [95 % CI], faded if CI includes 1")
+title(bx, "B", "More PTM failures at pLDDT ≥ 90", "○ canonical  ● PTM; right: ratio [95 % CI]")
+bx.text(52, max(ys) + 0.75, "ratio", fontsize=6.6, color=MUTED, va="center", clip_on=False)
 S = collections.defaultdict(list)
 for r in csv.DictReader(open(f"{BASE}/benchmark/r31_samples.tsv"), delimiter="\t"):
     if r["chem"] == "oxidation": S[(r["model"], r["site"])].append((int(r["top"]), float(r["rmsd_added"])))
