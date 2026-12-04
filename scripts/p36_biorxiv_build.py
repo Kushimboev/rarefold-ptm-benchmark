@@ -47,7 +47,7 @@ backbone gate is computed on the scored prediction.
 sites modified before the cut-off (now excluded; 173 sites analysed); solvent accessibility and the pre-cut-off rotamer library are matched by
 author chain (model-free guess 2.52 A). RareFold now lies beyond the model-free guess; the other verdicts are unchanged.
 (4) Post hoc analyses, marked as such: leakage against each model's own training cut-off, alternate conformers, confidence by class,
-contact types, covalent geometry of pyridoxal-lysine. Supporting Information now has Tables S1-S27; data package version 2 at Zenodo.
+contact types, covalent geometry of pyridoxal-lysine. Supporting Information now has Tables S1-S27 and Figure S1; data package version 2 at Zenodo (10.5281/zenodo.24820531).
 """
 meta = f"""bioRxiv TOPSHIRISH — KO'CHIRIB QO'YISH UCHUN MAYDONLAR
 =========================================================
